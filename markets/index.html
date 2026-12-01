@@ -1,67 +1,26 @@
 ---
 layout: null
+title: Infrastructure Atlas
 ---
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Infrastructure Atlas</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400..800;1,400..800&display=swap"
-      rel="stylesheet"
-    />
-    <script>
-      (function () {
-        var key = "sbangalore-theme";
-        var saved = localStorage.getItem(key);
-        var theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day");
-        document.documentElement.dataset.theme = theme;
-        document.documentElement.style.colorScheme = theme === "night" ? "dark" : "light";
-        window.setTheme = function (next) {
-          document.documentElement.dataset.theme = next;
-          document.documentElement.style.colorScheme = next === "night" ? "dark" : "light";
-          localStorage.setItem(key, next);
-          document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
-            button.querySelector("[data-theme-toggle-icon]").textContent = next === "night" ? "◐" : "☀";
-            button.querySelector("[data-theme-toggle-label]").textContent = next === "night" ? "Dark" : "Light";
-            button.setAttribute("aria-label", next === "night" ? "Dark theme, switch to light mode" : "Light theme, switch to dark mode");
-            button.setAttribute("aria-pressed", next === "night");
-          });
-        };
-        addEventListener("DOMContentLoaded", function () {
-          window.setTheme(document.documentElement.dataset.theme);
-          document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
-            button.addEventListener("click", function () {
-              window.setTheme(document.documentElement.dataset.theme === "night" ? "day" : "night");
-            });
-          });
-        });
-      })();
-    </script>
-    <link rel="stylesheet" href="./styles.css?v=20261201-compute-map" />
+    {% include head.html %}
+    <link rel="stylesheet" href="./styles.css?v={{ site.time | date: '%Y%m%d%H%M' }}" />
   </head>
-  <body>
+  <body class="page--wide">
     <a class="skip-link" href="#directoryMain">Skip to directory</a>
-    <header class="topbar">
-      <div class="brand-row">
-        <a class="brand-link" href="/">Sean Bangalore</a>
-        <button class="theme-toggle" type="button" data-theme-toggle>
-          <span class="theme-toggle-icon" data-theme-toggle-icon aria-hidden="true">☀</span>
-          <span data-theme-toggle-label>Light</span>
-        </button>
-      </div>
-      <div class="topbar__copy">
-        <p id="mapKicker" class="context-label">AI infrastructure stack</p>
-        <h1 id="mapTitle">AI infra map</h1>
-        <p id="mapLede" class="lede">
-          A map of compute, models, data/context, agent runtimes, serving, evaluation, security, and application infrastructure.
-        </p>
-      </div>
-      <div class="topbar__side">
-        <div id="mapSwitcher" class="map-switcher" aria-label="Select map"></div>
+    {% include site-header.html %}
+    <header class="atlas-head shell">
+      <nav id="mapSwitcher" class="tabs map-switcher" aria-label="Select map"></nav>
+      <div class="atlas-head__body">
+        <div class="atlas-head__copy">
+          <p id="mapKicker" class="context-label">AI infrastructure stack</p>
+          <h1 id="mapTitle">AI infra map</h1>
+          <p id="mapLede" class="lede">
+            A map of compute, models, data/context, agent runtimes, serving, evaluation, security, and application infrastructure.
+          </p>
+        </div>
         <div class="stats" aria-label="Directory statistics">
           <div><strong id="statEntries">0</strong><span>Entries</span></div>
           <div><strong id="statSegments">0</strong><span>Segments</span></div>
@@ -71,15 +30,19 @@ layout: null
       </div>
     </header>
 
-    <main id="directoryMain">
-      <nav id="viewSwitcher" class="view-switcher" aria-label="Atlas view">
+    <main id="directoryMain" class="shell">
+      <nav id="viewSwitcher" class="tabs view-switcher" aria-label="Atlas view">
         <button type="button" data-view-key="overview">Overview</button>
         <button type="button" data-view-key="matrix">Matrix</button>
         <button type="button" data-view-key="directory">Directory</button>
         <button type="button" data-view-key="research">Research</button>
       </nav>
 
-      <section class="legend-panel" aria-label="Reading the map">
+      <nav id="sectionIndex" class="section-index" data-view-section="overview" aria-label="On this page"></nav>
+
+      <details class="legend">
+        <summary>How to read the map</summary>
+        <div class="legend-panel">
         <div>
           <span class="legend-dot legend-dot--segment"></span>
           <strong>Segment</strong>
@@ -100,9 +63,10 @@ layout: null
           <strong id="verticalLegendLabel">Vertical</strong>
           <p id="verticalLegendCopy">Which buyer market or industrial constraint this touches.</p>
         </div>
-      </section>
+        </div>
+      </details>
 
-      <section class="flow-strip" data-view-section="overview matrix" aria-label="Capital and data flows">
+      <section id="flowShell" class="flow-strip" data-index-label="Flows" data-view-section="overview matrix" aria-label="Capital and data flows">
         <div class="flow-card">
           <div class="flow-card__head">
             <span id="primaryFlowLabel">Supply flow</span>
@@ -131,7 +95,7 @@ layout: null
         <div id="verticalMaturityGrid" class="vertical-maturity-grid"></div>
       </section>
 
-      <section id="marketStructureShell" class="market-structure-shell" data-view-section="overview" aria-labelledby="marketStructureTitle" hidden>
+      <section data-compact id="marketStructureShell" class="market-structure-shell" data-view-section="overview" aria-labelledby="marketStructureTitle" hidden>
         <div class="section-heading">
           <div>
             <p class="context-label">Market structure</p>
@@ -141,9 +105,10 @@ layout: null
         </div>
         <p id="marketStructureDescription" class="section-copy"></p>
         <div id="marketStructureGrid" class="market-structure-grid"></div>
+        <button class="detail-toggle" type="button" data-detail-toggle aria-expanded="false">Show full detail</button>
       </section>
 
-      <section class="matrix-shell" data-view-section="overview matrix" aria-labelledby="matrixTitle">
+      <section id="matrixShell" class="matrix-shell" data-view-section="overview matrix" aria-labelledby="matrixTitle">
         <div class="section-heading">
           <div>
             <p class="context-label">Matrix view</p>
@@ -201,7 +166,7 @@ layout: null
         </div>
       </section>
 
-      <section id="primeBrokerShell" class="analysis-shell" data-view-section="overview research" data-analysis="prime_brokerage" aria-labelledby="primeBrokerTitle" hidden>
+      <section data-compact id="primeBrokerShell" class="analysis-shell" data-view-section="overview research" data-analysis="prime_brokerage" aria-labelledby="primeBrokerTitle" hidden>
         <div class="section-heading">
           <div>
             <p class="context-label">Hypothesis test</p>
@@ -212,9 +177,10 @@ layout: null
         <p id="primeBrokerVerdict" class="analysis-verdict"></p>
         <div id="primeBrokerGrid" class="analysis-grid"></div>
         <p id="primeBrokerExclusions" class="analysis-note"></p>
+        <button class="detail-toggle" type="button" data-detail-toggle aria-expanded="false">Show full detail</button>
       </section>
 
-      <section id="gapsShell" class="analysis-shell" data-view-section="overview research" data-analysis="missing_capabilities" aria-labelledby="gapsTitle" hidden>
+      <section data-compact id="gapsShell" class="analysis-shell" data-view-section="overview research" data-analysis="missing_capabilities" aria-labelledby="gapsTitle" hidden>
         <div class="section-heading">
           <div>
             <p class="context-label">Missing or immature capabilities</p>
@@ -224,6 +190,7 @@ layout: null
         </div>
         <p id="gapsDescription" class="section-copy"></p>
         <div id="gapsGrid" class="analysis-grid"></div>
+        <button class="detail-toggle" type="button" data-detail-toggle aria-expanded="false">Show full detail</button>
       </section>
 
       <section id="launchShell" class="analysis-shell" data-view-section="overview research" data-analysis="launch_tracker" aria-labelledby="launchTitle" hidden>
@@ -324,7 +291,7 @@ layout: null
         <div id="noGoGrid" class="analysis-grid"></div>
       </section>
 
-      <section class="unbuilt-shell" data-view-section="overview research" aria-labelledby="unbuiltTitle">
+      <section data-compact id="unbuiltShell" class="unbuilt-shell" data-view-section="overview research" aria-labelledby="unbuiltTitle">
         <div class="section-heading">
           <div>
             <p id="unbuiltLabel" class="context-label">Open opportunities</p>
@@ -334,6 +301,7 @@ layout: null
         </div>
         <p id="unbuiltDescription" class="section-copy"></p>
         <div id="unbuiltGrid" class="unbuilt-grid"></div>
+        <button class="detail-toggle" type="button" data-detail-toggle aria-expanded="false">Show full detail</button>
       </section>
     </main>
 
@@ -342,7 +310,9 @@ layout: null
       <div id="detailRoot"></div>
     </dialog>
 
+    {% include site-footer.html %}
     <script src="./app.js?v=20261201-compute-map"></script>
-  {% include analytics.html %}
-</body>
+    <script src="./overview.js?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
+    {% include analytics.html %}
+  </body>
 </html>

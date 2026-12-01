@@ -1,0 +1,12 @@
+- key: ai
+  label: AI infrastructure
+  url: /markets/?map=ai
+  blurb: Compute, models, data and context, agent runtimes, serving, evaluation, security and application infrastructure.
+- key: finance
+  label: Financial markets
+  url: /markets/?map=finance
+  blurb: Venues, brokers, data rails, analytics, asset managers and post-trade plumbing across traditional, crypto and event markets.
+- key: compute
+  label: Compute markets
+  url: /markets/?map=compute
+  blurb: How GPU capacity is procured, contracted, financed, priced and settled, compared function by function with financial markets.

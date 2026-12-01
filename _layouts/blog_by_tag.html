@@ -1,69 +1,21 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>{{ page.tag }} – {{ site.name }} – {{ site.description }}</title>
-    {% include meta.html %}
-
-    <!--[if lt IE 9]>
-      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
-    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
-    <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
-    
-    <script type="text/x-mathjax-config">
-    MathJax.Hub.Config({
-      tex2jax: {
-        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-        inlineMath: [['$','$']]
-      }
-    });
-    </script>
-    <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
-  </head>
-
-  <body>
-    <div class="wrapper-masthead">
-      <div class="container">
-        <header class="masthead clearfix">
-          <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" /></a>
-
-          <div class="site-info">
-            <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
-            <p class="site-description">{{ site.description }}</p>
-          </div>
-
-          <nav>
-            <a href="{{ site.baseurl }}/">Blog</a>
-            <a href="{{ site.baseurl }}/about">About</a>
-          </nav>
-        </header>
-      </div>
-    </div>
-	<div id="main" role="main" class="container">
-      <h1>Articles by tag: {{ page.tag }}</h1>
-      <div>
-          {% if site.tags[page.tag] %}
-            <ul style="list-style-type:none">
-              {% for post in site.tags[page.tag] %}
-                <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-              	&nbsp; {{ post.date | date: "%B %e, %Y" }}
-              {% endfor %}
-        	</ul>
-          {% else %}
-              <p>There are no posts for this tag.</p>
-          {% endif %}
-      </div>
-    </div>
-    
-    <div class="wrapper-footer">
-      <div class="container">
-        <footer class="footer">
-          {% include svg-icons.html %}
-        </footer>
-      </div>
-    </div>
-
-    {% include analytics.html %}
-  </body>
-</html>
+---
+layout: default
+---
+{% assign tag = site.data.tags | where: "slug", page.tag | first %}
+<header class="page-head">
+  <p class="kicker">Archive series</p>
+  <h1>{{ tag.name | default: page.tag }}</h1>
+</header>
+{% if site.tags[page.tag] %}
+<ul class="link-list link-list--quiet">
+  {% for post in site.tags[page.tag] %}
+  <li>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>There are no posts in this series.</p>
+{% endif %}
+<p style="margin-top: var(--space-5)"><a class="more-link" href="{{ site.baseurl }}/writing/#archive">← Writing archive</a></p>

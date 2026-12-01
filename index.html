@@ -1,453 +1,86 @@
 ---
-layout: null
+layout: default
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sean Bangalore</title>
-    <meta
-      name="description"
-      content="Sean Bangalore builds infrastructure for intelligence, markets, and expensive decisions."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400..800;1,400..800&display=swap"
-      rel="stylesheet"
-    />
-    <script>
-      (function () {
-        var key = "sbangalore-theme";
-        var saved = localStorage.getItem(key);
-        var theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day");
-        document.documentElement.dataset.theme = theme;
-        document.documentElement.style.colorScheme = theme === "night" ? "dark" : "light";
-        window.setTheme = function (next) {
-          document.documentElement.dataset.theme = next;
-          document.documentElement.style.colorScheme = next === "night" ? "dark" : "light";
-          localStorage.setItem(key, next);
-          document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
-            button.querySelector("[data-theme-toggle-icon]").textContent = next === "night" ? "◐" : "☀";
-            button.querySelector("[data-theme-toggle-label]").textContent = next === "night" ? "Dark" : "Light";
-            button.setAttribute("aria-label", next === "night" ? "Dark theme, switch to light mode" : "Light theme, switch to dark mode");
-            button.setAttribute("aria-pressed", next === "night");
-          });
-        };
-        addEventListener("DOMContentLoaded", function () {
-          window.setTheme(document.documentElement.dataset.theme);
-          document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
-            button.addEventListener("click", function () {
-              window.setTheme(document.documentElement.dataset.theme === "night" ? "day" : "night");
-            });
-          });
-        });
-      })();
-    </script>
-    <style>
-      :root {
-        color-scheme: light;
-        --ink: #101411;
-        --muted: #5d665f;
-        --paper: #f6f7f1;
-        --card: #ffffff;
-        --line: #d9ddd2;
-        --signal: #315cff;
-        --green: #0f8b6f;
-        --social-bg: #ffffff;
-      }
+{% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
+<header class="page-head">
+  <p class="kicker">Infrastructure for intelligence</p>
+  <h1>Make the hidden machinery legible.</h1>
+  <p class="lede">
+    I build and map the systems underneath expensive decisions: model-serving platforms, market structure,
+    capital rails, and the operational layers that make intelligence usable.
+  </p>
+  <div class="button-row">
+    <a class="button" href="/Sean_Bangalore_Resume.pdf">Resume</a>
+    <a class="button" href="mailto:bsudarshan@outlook.com">Email</a>
+  </div>
+</header>
 
-      :root[data-theme="night"] {
-        --ink: #f3f6ee;
-        --muted: #aab4ad;
-        --paper: #0d100f;
-        --card: #171c19;
-        --line: #303832;
-        --signal: #8ea4ff;
-        --green: #39c69f;
-      }
+<section class="block" aria-labelledby="atlas">
+  <div class="block__head">
+    <h2 id="atlas">Infrastructure Atlas</h2>
+    <p>Three maps of who builds what, where the gaps are, and what the research says.</p>
+  </div>
+  <div class="card-row">
+    {% for map in site.data.atlas_maps %}
+    <a class="card" href="{{ map.url }}">
+      <p class="kicker">Map</p>
+      <h3>{{ map.label }}</h3>
+      <p>{{ map.blurb }}</p>
+      <span class="card__go">Open map →</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
 
-      * {
-        box-sizing: border-box;
-      }
+<section class="block" aria-labelledby="research">
+  <div class="block__head">
+    <h2 id="research">Latest research</h2>
+    <a class="more-link" href="/writing/">All writing →</a>
+  </div>
+  <ul class="link-list">
+    {% for note in notes limit: 3 %}
+    <li>
+      <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
+      <a href="{{ note.url }}">{{ note.title }}</a>
+      {% if note.summary %}<p>{{ note.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 
-      body {
-        margin: 0;
-        background: var(--paper);
-        color: var(--ink);
-        font: 17px/1.5 "Instrument Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-      }
+<section class="block" aria-label="Proof points">
+  <dl class="stat-row">
+    <div><dt>7M+</dt><dd>daily queries through low-latency ML systems</dd></div>
+    <div><dt>$10M+</dt><dd>annual infrastructure savings from serving optimization</dd></div>
+    <div><dt>40%</dt><dd>GPU inference eliminated through caching architecture</dd></div>
+    <div><dt>3</dt><dd>domains: ML systems, markets, distributed products</dd></div>
+  </dl>
+</section>
 
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
+<section class="block" aria-labelledby="believe">
+  <div class="block__head">
+    <h2 id="believe">What I believe</h2>
+    <p>
+      The useful work is usually upstream of the demo: latency budgets, cost curves, failure modes, incentives,
+      and maps that show where the category is actually moving.
+    </p>
+  </div>
+  <dl class="principles">
+    <div><dt>Against</dt><dd>Glossy interfaces over systems nobody understands.</dd></div>
+    <div><dt>For</dt><dd>Tools that expose the constraint, price the tradeoff, and make the next decision clearer.</dd></div>
+    <div><dt>Method</dt><dd>Build the smallest artifact that changes the conversation, then let reality argue with it.</dd></div>
+  </dl>
+</section>
 
-      a:hover {
-        color: var(--signal);
-      }
-
-      main {
-        width: min(1180px, calc(100% - 36px));
-        margin: 0 auto;
-      }
-
-      nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 18px;
-        padding: 24px 0;
-      }
-
-      .brand {
-        font-weight: 800;
-      }
-
-      .nav-links,
-      .actions,
-      .tiles,
-      .beliefs {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-      }
-
-      .nav-links a,
-      .theme-toggle,
-      .button {
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        padding: 9px 13px;
-        background: color-mix(in srgb, var(--card) 78%, transparent);
-      }
-
-      .theme-toggle {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        color: inherit;
-        font: inherit;
-        font-weight: 700;
-        cursor: pointer;
-      }
-
-      .theme-toggle-icon {
-        width: 22px;
-        text-align: center;
-      }
-
-      .nav-links .social-link {
-        display: inline-grid;
-        width: 40px;
-        height: 40px;
-        place-items: center;
-        padding: 0;
-      }
-
-      .social-link img {
-        width: 18px;
-        height: 18px;
-        object-fit: contain;
-      }
-
-      .nav-links .social-link {
-        background: var(--social-bg);
-      }
-
-      .social-link--x img {
-        width: 26px;
-        height: 26px;
-      }
-
-      .button--primary {
-        border-color: var(--signal);
-        background: var(--signal);
-        color: #fff;
-      }
-
-      .hero {
-        min-height: 66vh;
-        display: grid;
-        align-items: center;
-        padding: 36px 0 64px;
-      }
-
-      .eyebrow {
-        color: var(--green);
-        font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 13px;
-        font-weight: 700;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        max-width: 1040px;
-        margin: 18px 0 22px;
-        font-size: clamp(50px, 9vw, 116px);
-        line-height: 0.92;
-        letter-spacing: -0.04em;
-      }
-
-      .lede {
-        max-width: 760px;
-        color: var(--muted);
-        font-size: clamp(20px, 2.4vw, 28px);
-      }
-
-      .actions {
-        margin-top: 30px;
-      }
-
-      section {
-        border-top: 1px solid var(--line);
-        padding: 42px 0;
-      }
-
-      .section-head {
-        display: grid;
-        grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.8fr);
-        gap: 28px;
-      }
-
-      h2 {
-        margin: 0;
-        font-size: clamp(28px, 4vw, 50px);
-        line-height: 1.04;
-        letter-spacing: -0.025em;
-      }
-
-      .section-copy {
-        margin: 0;
-        color: var(--muted);
-        font-size: 20px;
-      }
-
-      .beliefs,
-      .tiles {
-        margin-top: 30px;
-      }
-
-      .belief,
-      .tile {
-        flex: 1 1 260px;
-        min-height: 210px;
-        border: 1px solid var(--line);
-        border-radius: 18px;
-        background: var(--card);
-        padding: 22px;
-      }
-
-      .belief strong,
-      .tile strong {
-        display: block;
-        margin-bottom: 42px;
-        color: var(--green);
-        font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 13px;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-      }
-
-      .belief p,
-      .tile p {
-        margin: 0;
-        color: var(--muted);
-      }
-
-      .tile h3 {
-        margin: 0 0 10px;
-        font-size: 24px;
-        line-height: 1.05;
-      }
-
-      .strip {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        border: 1px solid var(--line);
-        border-radius: 18px;
-        overflow: hidden;
-        background: var(--card);
-      }
-
-      .stat {
-        padding: 20px;
-        border-right: 1px solid var(--line);
-      }
-
-      .stat:last-child {
-        border-right: 0;
-      }
-
-      .stat b {
-        display: block;
-        font-size: 34px;
-        line-height: 1;
-      }
-
-      .stat span {
-        color: var(--muted);
-        font-size: 14px;
-      }
-
-      footer {
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-        padding: 44px 0 56px;
-        color: var(--muted);
-      }
-
-      @media (max-width: 760px) {
-        nav,
-        footer,
-        .section-head {
-          display: block;
-        }
-
-        .nav-links,
-        .actions {
-          margin-top: 14px;
-        }
-
-        .strip {
-          grid-template-columns: 1fr 1fr;
-        }
-
-        .stat:nth-child(2) {
-          border-right: 0;
-        }
-
-        .stat:nth-child(-n + 2) {
-          border-bottom: 1px solid var(--line);
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <nav>
-        <a class="brand" href="/">Sean Bangalore</a>
-        <div class="nav-links">
-          <a href="/markets/?map=finance">Atlas</a>
-          <a href="/writing/">Writing</a>
-          <a href="/about/">About</a>
-          <button class="theme-toggle" type="button" data-theme-toggle>
-            <span class="theme-toggle-icon" data-theme-toggle-icon aria-hidden="true">☀</span>
-            <span data-theme-toggle-label>Light</span>
-          </button>
-          <a class="social-link" href="https://github.com/sbangalore" aria-label="GitHub">
-            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="" />
-          </a>
-          <a class="social-link" href="https://www.linkedin.com/in/sbangalore" aria-label="LinkedIn">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1280px-LinkedIn_icon.svg.png" alt="" />
-          </a>
-          <a class="social-link social-link--x" href="https://x.com/seanbangalore" aria-label="X">
-            <img src="https://images.icon-icons.com/4029/PNG/512/twitter_x_new_logo_x_rounded_icon_256078.png" alt="" />
-          </a>
-        </div>
-      </nav>
-
-      <header class="hero">
-        <div>
-          <div class="eyebrow">Infrastructure for intelligence</div>
-          <h1>Make the hidden machinery legible.</h1>
-          <p class="lede">
-            I build and map the systems underneath expensive decisions: model-serving platforms, market structure,
-            capital rails, and the operational layers that make intelligence usable.
-          </p>
-          <div class="actions">
-            <a class="button button--primary" href="/markets/?map=finance">Open the atlas</a>
-            <a class="button" href="/Sean_Bangalore_Resume.pdf">Resume</a>
-            <a class="button" href="mailto:bsudarshan@outlook.com">Email</a>
-          </div>
-        </div>
-      </header>
-
-      <section aria-label="Operating belief">
-        <div class="section-head">
-          <h2>What I believe</h2>
-          <p class="section-copy">
-            The useful work is usually upstream of the demo: latency budgets, cost curves, failure modes, incentives,
-            and maps that show where the category is actually moving.
-          </p>
-        </div>
-        <div class="beliefs">
-          <article class="belief">
-            <strong>Against</strong>
-            <p>Glossy interfaces over systems nobody understands.</p>
-          </article>
-          <article class="belief">
-            <strong>For</strong>
-            <p>Tools that expose the constraint, price the tradeoff, and make the next decision clearer.</p>
-          </article>
-          <article class="belief">
-            <strong>Method</strong>
-            <p>Build the smallest artifact that changes the conversation, then let reality argue with it.</p>
-          </article>
-        </div>
-      </section>
-
-      <section aria-label="Proof points">
-        <div class="strip">
-          <div class="stat"><b>7M+</b><span>daily queries through low-latency ML systems</span></div>
-          <div class="stat"><b>$10M+</b><span>annual infrastructure savings from serving optimization</span></div>
-          <div class="stat"><b>40%</b><span>GPU inference eliminated through caching architecture</span></div>
-          <div class="stat"><b>3</b><span>domains: ML systems, markets, distributed products</span></div>
-        </div>
-      </section>
-
-      <section aria-label="Artifacts">
-        <div class="section-head">
-          <h2>Artifacts</h2>
-          <p class="section-copy">A few public surfaces for how I think: maps, notes, products, and older writing.</p>
-        </div>
-        <div class="tiles">
-          <a class="tile" href="/markets/?map=finance">
-            <strong>Map</strong>
-            <h3>Infrastructure Atlas</h3>
-            <p>AI and financial-market infrastructure across layers, mechanisms, adapter shapes, and open opportunities.</p>
-          </a>
-          <a class="tile" href="/markets/?map=finance&view=research">
-            <strong>Research</strong>
-            <h3>Paper-to-product feed</h3>
-            <p>Literature, unbuilt markets, and the places where theory is still waiting for a product form.</p>
-          </a>
-          <a class="tile" href="/writing/">
-            <strong>Archive</strong>
-            <h3>Writing</h3>
-            <p>Older notes on finance, software, quantitative methods, and learning loops.</p>
-          </a>
-          <a class="tile" href="https://cleartau.com">
-            <strong>Site</strong>
-            <h3>ClearTau</h3>
-            <p>Applied systems work at the edge of markets, data, and intelligence.</p>
-          </a>
-          <a class="tile" href="https://octomil.com">
-            <strong>Site</strong>
-            <h3>Octomil</h3>
-            <p>Infrastructure and product work for operating, mapping, and reasoning over complex systems.</p>
-          </a>
-          <a class="tile" href="https://empirehoods.com">
-            <strong>Site</strong>
-            <h3>Empire Hoods</h3>
-            <p>A small business surface outside the software bubble.</p>
-          </a>
-          <a class="tile" href="https://getloadline.com">
-            <strong>Site</strong>
-            <h3>Loadline</h3>
-            <p>Research for miner-to-HPC conversion, power sites, and AI-ready capacity.</p>
-          </a>
-        </div>
-      </section>
-
-      <footer>
-        <span>New York</span>
-        <span>Build the system. Map the market. Name the constraint.</span>
-      </footer>
-    </main>
-  {% include analytics.html %}
-</body>
-</html>
+<section class="block" aria-labelledby="projects">
+  <div class="block__head">
+    <h2 id="projects">Other projects</h2>
+  </div>
+  <ul class="link-list">
+    <li><span class="meta">cleartau.com</span><a href="https://cleartau.com">ClearTau</a><p>Applied systems work at the edge of markets, data, and intelligence.</p></li>
+    <li><span class="meta">octomil.com</span><a href="https://octomil.com">Octomil</a><p>Infrastructure and product work for operating, mapping, and reasoning over complex systems.</p></li>
+    <li><span class="meta">getloadline.com</span><a href="https://getloadline.com">Loadline</a><p>Research for miner-to-HPC conversion, power sites, and AI-ready capacity.</p></li>
+    <li><span class="meta">empirehoods.com</span><a href="https://empirehoods.com">Empire Hoods</a><p>A small business surface outside the software bubble.</p></li>
+    <li><span class="meta">2019–2021</span><a href="/writing/#archive">Writing archive</a><p>Older notes on finance, software, quantitative methods, and learning loops.</p></li>
+  </ul>
+</section>

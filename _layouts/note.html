@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="note">
+  <header class="page-head">
+    <p class="kicker">Research note · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.kind %} · {{ page.kind }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  </header>
+  {% capture back_links %}
+  <ul class="back-links">
+    {% for key in page.maps %}{% assign map = site.data.atlas_maps | where: "key", key | first %}
+    <li><a href="{{ site.baseurl }}{{ map.url }}&amp;view=research">← {{ map.label }} map</a></li>
+    {% endfor %}
+    <li><a href="{{ site.baseurl }}/writing/">All research notes</a></li>
+  </ul>
+  {% endcapture %}
+  <nav aria-label="Back to the atlas">{{ back_links }}</nav>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <nav aria-label="Back to the atlas" style="margin-top: var(--space-7)">{{ back_links }}</nav>
+</article>

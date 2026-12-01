@@ -4,7 +4,7 @@ published: true
 ---
 {% assign post = page %}
 {% if post.tags.size > 0 %}
-    {% capture tags_content %}Series in {% if post.tags.size == 1 %}<i class="fa fa-tag"></i>{% else %}<i class="fa fa-tags"></i>{% endif %}: {% endcapture %}
+    {% capture tags_content %}Series: {% endcapture %}
     {% for post_tag in post.tags %}
         {% for data_tag in site.data.tags %}
             {% if data_tag.slug == post_tag %}
@@ -20,19 +20,24 @@ published: true
     {% assign tags_content = '' %}
 {% endif %}
 
-<article class="post">
-  <header class="post-header">
-    <p class="post-kicker">{{ page.date | date: "%B %e, %Y" }}</p>
+{% assign post_year = page.date | date: "%Y" | plus: 0 %}
+<article>
+  <header class="page-head">
+    <p class="kicker">{% if post_year < site.data.archive.before_year %}Archive · {% endif %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
     <h1>{{ page.title }}</h1>
     {% if tags_content != '' %}
-      <p class="post-meta">{{ tags_content }}</p>
+      <p class="lede" style="font-size: var(--type-small)">{{ tags_content }}</p>
     {% endif %}
   </header>
+  {% if post_year < site.data.archive.before_year %}
+  <p class="notice">From the 2019–2021 archive. Written before my current work and kept as it was published. <a href="{{ site.baseurl }}/writing/">Current research →</a></p>
+  {% endif %}
 
-  <div class="entry">
+  <div class="prose">
     {% include toc.html html=content %}
     {{ content }}
   </div>
 
+  <p style="margin-top: var(--space-6)"><a class="more-link" href="{{ site.baseurl }}/writing/#archive">← Writing archive</a></p>
   {% include disqus.html %}
 </article>
