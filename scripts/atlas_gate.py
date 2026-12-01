@@ -1,0 +1,202 @@
+"""Decide which reviewer proposals may publish without a human, and apply them.
+
+The model proposes; this module decides. Nothing here calls the network or the model.
+"""
+
+from __future__ import annotations
+
+import re
+import urllib.parse
+from dataclasses import dataclass, field
+from datetime import date, timedelta
+from typing import Any
+
+AUTO, REVIEW, SKIP = "auto", "review", "skip"
+
+SOCIAL_HOSTS = {"x.com", "twitter.com", "reddit.com", "linkedin.com", "facebook.com", "youtube.com", "medium.com", "substack.com", "t.me"}
+# Registries and wire services that carry the issuer's own words.
+PRIMARY_HOSTS = {"sec.gov", "cftc.gov", "federalregister.gov", "bis.gov", "businesswire.com", "prnewswire.com", "globenewswire.com", "github.com", "ycombinator.com"}
+TWO_PART_SUFFIXES = {"co.uk", "com.au", "co.jp", "com.sg", "co.in", "com.br"}
+EVENT_KINDS = {"formation", "launch", "contract", "funding", "financing", "access", "regulatory"}
+MAX_NOTE, MAX_BLURB, MIN_QUOTE = 240, 260, 20
+EVENT_WINDOW_DAYS = 60
+
+
+@dataclass
+class Verdict:
+    tier: str
+    reasons: list[str] = field(default_factory=list)
+    op: dict[str, Any] | None = None
+
+
+def site(url: str) -> str:
+    """Registrable domain of a URL, e.g. https://investors.coreweave.com/x -> coreweave.com."""
+    host = (urllib.parse.urlsplit(url).hostname or "").lower().removeprefix("www.")
+    labels = host.split(".")
+    if len(labels) >= 3 and ".".join(labels[-2:]) in TWO_PART_SUFFIXES:
+        return ".".join(labels[-3:])
+    return ".".join(labels[-2:])
+
+
+def _norm(text: str) -> str:
+    text = text.lower().translate(str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", " ": " "}))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def quote_supported(quote: str, page_text: str) -> bool:
+    quote = _norm(quote)
+    return len(quote) >= MIN_QUOTE and quote in _norm(page_text)
+
+
+def _name_token(name: str) -> str:
+    return _norm(re.sub(r"\(.*?\)", "", name)).split(" ")[0]
+
+
+def slugify(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def _source_checks(proposal: dict[str, Any], subject_name: str, own_url: str, page_text: str | None) -> list[str]:
+    """Reasons this source cannot support an unattended change (empty = it can)."""
+    reasons = []
+    url = proposal.get("source_url") or ""
+    if not url.startswith("https://"):
+        return ["source is not an https URL"]
+    source_site = site(url)
+    if source_site in SOCIAL_HOSTS:
+        reasons.append("social source")
+    elif source_site not in PRIMARY_HOSTS and source_site != site(own_url):
+        reasons.append("source is not the company's own site or a primary registry")
+    if page_text is None:
+        reasons.append("source could not be fetched")
+    else:
+        if not quote_supported(proposal.get("source_quote") or "", page_text):
+            reasons.append("quote not found in fetched source")
+        if _name_token(subject_name) not in _norm(page_text):
+            reasons.append("entity name not found in fetched source")
+    return reasons
+
+
+def _keys(taxonomy: dict[str, Any], name: str) -> set[str]:
+    return {item["key"] for item in taxonomy.get(name, [])}
+
+
+def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, Any]], taxonomy: dict[str, Any],
+             events: list[dict[str, Any]], page_text: str | None, today: date) -> Verdict:
+    decision = proposal.get("decision")
+    by_id = {entry["id"]: entry for entry in entries}
+    source = {"title": (proposal.get("source_title") or proposal.get("source_url") or "")[:120], "url": proposal.get("source_url"),
+              "provenance": "read", "observed_date": today.isoformat()}
+
+    if decision == "needs_judgment":
+        return Verdict(REVIEW, ["reviewer flagged a judgment call"], {"type": "note", "map": map_key, "entry_id": proposal.get("entry_id"), "note": proposal.get("judgment_note", "")})
+
+    if decision in ("no_change", "update_entry"):
+        entry = by_id.get(proposal.get("entry_id") or "")
+        if not entry:
+            return Verdict(SKIP, ["unknown entry id"])
+        fields: dict[str, Any] = {}
+        if decision == "update_entry":
+            status, name, url = proposal.get("new_status"), (proposal.get("new_name") or "").strip(), (proposal.get("new_url") or "").strip()
+            if status and status != entry.get("status", "active"):
+                if status not in _keys(taxonomy, "statuses"):
+                    return Verdict(SKIP, [f"status {status!r} not in taxonomy"])
+                fields["status"] = status
+            if name and name != entry["name"]:
+                fields["name"] = name[:80]
+            if url and url != entry["url"]:
+                if not url.startswith("https://"):
+                    return Verdict(SKIP, ["new url is not https"])
+                fields["url"] = url
+            note = (proposal.get("note") or "").strip()
+            if note:
+                fields["note"] = note[:MAX_NOTE]
+            if not fields:
+                decision = "no_change"
+        op = {"type": "update_entry" if decision == "update_entry" else "verify_entry", "map": map_key, "entry_id": entry["id"], "fields": fields, "source": source}
+        reasons = _source_checks(proposal, fields.get("name", entry["name"]), entry["url"], page_text)
+        if decision == "no_change":
+            return Verdict(AUTO, [], op) if not reasons else Verdict(SKIP, reasons)
+        return Verdict(REVIEW if reasons else AUTO, reasons, op)
+
+    if decision == "add_entry":
+        new = proposal.get("new_entry") or {}
+        name, url = (new.get("name") or "").strip(), (new.get("url") or "").strip()
+        entry_id = slugify(name)
+        if not entry_id or not url.startswith("https://"):
+            return Verdict(SKIP, ["new entry needs a name and https url"])
+        if entry_id in by_id or any(_norm(e["name"]) == _norm(name) or site(e["url"]) == site(url) for e in entries):
+            return Verdict(SKIP, ["entry already exists"])
+        bad = [f"{kind} {value!r}" for kind, values, allowed in (
+            ("segment", [new.get("segment")], _keys(taxonomy, "segments")),
+            ("layer", new.get("layers") or [None], _keys(taxonomy, "layers")),
+            ("asset", new.get("asset_classes") or [None], _keys(taxonomy, "asset_classes")),
+            ("region", [new.get("region")], _keys(taxonomy, "regions")),
+        ) for value in values if value not in allowed]
+        if bad:
+            return Verdict(SKIP, ["not in taxonomy: " + ", ".join(bad)])
+        entry = {"id": entry_id, "name": name[:80], "url": url, "blurb": (new.get("blurb") or "").strip()[:MAX_BLURB], "segment": new["segment"],
+                 "layers": new["layers"], "asset_classes": new["asset_classes"], "region": new["region"], "access": [], "cost_tier": "enterprise",
+                 "status": "active", "tags": ["auto-added"], "is_new": True, "verified_at": today.isoformat(), "sources": [source]}
+        if re.fullmatch(r"[A-Z]{2}", new.get("country") or ""):
+            entry["country"] = new["country"]
+        reasons = _source_checks(proposal, name, url, page_text)
+        return Verdict(REVIEW if reasons else AUTO, reasons, {"type": "add_entry", "map": map_key, "entry": entry})
+
+    if decision == "add_event":
+        event = proposal.get("event") or {}
+        if map_key != "compute":
+            return Verdict(SKIP, ["only the compute map has a launch tracker"])
+        try:
+            when = date.fromisoformat(event.get("date") or "")
+        except ValueError:
+            return Verdict(SKIP, ["event date is not ISO"])
+        if event.get("kind") not in EVENT_KINDS:
+            return Verdict(SKIP, ["unknown event kind"])
+        if any(existing.get("url") == proposal.get("source_url") for existing in events):
+            return Verdict(SKIP, ["event already tracked"])
+        entity = by_id.get(proposal.get("entry_id") or "")
+        op = {"type": "add_event", "map": map_key, "event": {"date": when.isoformat(), "kind": event["kind"], "summary": (event.get("summary") or "").strip()[:MAX_NOTE],
+              "url": proposal.get("source_url"), "provenance": "Read", "entity": entity["id"] if entity else None}}
+        reasons = _source_checks(proposal, entity["name"] if entity else (event.get("summary") or " "), entity["url"] if entity else proposal.get("source_url", ""), page_text)
+        if when > today or when < today - timedelta(days=EVENT_WINDOW_DAYS):
+            reasons.append("event date outside the recent window")
+        return Verdict(REVIEW if reasons else AUTO, reasons, op)
+
+    return Verdict(SKIP, [f"unknown decision {decision!r}"])
+
+
+def cap_auto(verdicts: list[Verdict], *, max_changes: int, max_new_entries: int) -> None:
+    """Demote auto verdicts beyond the per-run caps to review, in place. Verification stamps are free."""
+    changes = new_entries = 0
+    for verdict in verdicts:
+        if verdict.tier != AUTO or verdict.op["type"] == "verify_entry":
+            continue
+        is_new = verdict.op["type"] == "add_entry"
+        if changes >= max_changes or (is_new and new_entries >= max_new_entries):
+            verdict.tier, verdict.reasons = REVIEW, ["over the per-run auto-publish cap"]
+            continue
+        changes += 1
+        new_entries += is_new
+
+
+def apply_op(op: dict[str, Any], *, entries: list[dict[str, Any]], events: list[dict[str, Any]]) -> None:
+    kind = op["type"]
+    if kind == "add_entry":
+        entries.append(op["entry"])
+    elif kind == "add_event":
+        events.append(op["event"])
+    elif kind in ("update_entry", "verify_entry"):
+        entry = next(e for e in entries if e["id"] == op["entry_id"])
+        fields = dict(op["fields"])
+        note = fields.pop("note", None)
+        if "name" in fields:
+            note = f"Formerly {entry['name']}. {note or ''}".strip()
+        entry.update(fields)
+        if note:
+            stamped = f"[{op['source']['observed_date']}] {note}"
+            entry["notes"] = f"{entry['notes']} {stamped}" if entry.get("notes") else stamped
+        entry["verified_at"] = op["source"]["observed_date"]
+        sources = entry.setdefault("sources", [])
+        if not any(existing.get("url") == op["source"]["url"] for existing in sources):
+            sources.append(op["source"])

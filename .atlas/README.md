@@ -1,11 +1,13 @@
-# Atlas review inbox
+# Atlas automation state
 
-`candidate_inbox.json` is generated evidence for review. It is not loaded by the public Markets atlas and must never be copied into public datasets without checking the underlying source.
+Nothing in this folder is loaded by the public site.
 
-Promotion rules:
+| File | Written by | Purpose |
+|---|---|---|
+| `candidate_inbox.json` | collector | This week's leads from feeds, paper indexes and page watches. |
+| `page_state.json` | collector | Last-seen hash of each watched page. |
+| `review_log.json` | reviewer | What was decided for each lead and each re-checked entry, with reasons. |
+| `pending_review.json` | reviewer | Edits waiting for a human. Emptied by the review PR. |
+| `last_review.md` | reviewer | Summary of the latest run; becomes the body of the auto-merged PR. |
 
-1. Verify the claim at the linked primary source or paper.
-2. Decide whether it changes an entity, literature signal, market-structure score, or unbuilt opportunity.
-3. Record the source URL and observation date in the public record.
-4. Treat X and other social sources as leads only.
-5. Make public atlas changes in a separate, human-reviewable commit.
+See `markets/SOURCES.md` for what may publish without review.
