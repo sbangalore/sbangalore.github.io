@@ -140,7 +140,8 @@
         "url": "https://www.prnewswire.com/news-releases/bloomberg-to-acquire-canoe-intelligence-taking-a-defining-step-in-its-mission-to-transform-private-markets-investing-302837466.html",
         "provenance": "Read",
         "entity": null,
-        "target_url": "https://canoeintelligence.com"
+        "target_url": "https://canoeintelligence.com",
+        "note": "Completed on 2026-10-01."
       },
       {
         "date": "2026-07-23",
@@ -154,7 +155,8 @@
         "url": "https://www.nasdaq.com/newsroom/nasdaq-to-acquire-dasseti-expanding-evestments-institutional-network",
         "provenance": "Read",
         "entity": null,
-        "target_url": "https://www.dasseti.com"
+        "target_url": "https://www.dasseti.com",
+        "note": "Completed on 2026-09-02."
       }
     ]
   }
