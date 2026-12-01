@@ -8,12 +8,82 @@
   },
   "lanes": {
     "ai": {
-      "keywords": ["inference", "serving", "on-device", "edge ai", "edge device", "local model", "quantization", "agent", "evaluation", "benchmark", "retrieval", "model context protocol", "llama.cpp"],
-      "targets": ["entries", "literature", "market_structure", "unbuilt"]
+      "keywords": [
+        "inference",
+        "serving",
+        "on-device",
+        "edge ai",
+        "edge device",
+        "local model",
+        "quantization",
+        "agent",
+        "evaluation",
+        "benchmark",
+        "retrieval",
+        "model context protocol",
+        "llama.cpp"
+      ],
+      "targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ]
     },
     "finance": {
-      "keywords": ["prediction market", "event contract", "market structure", "market microstructure", "clearing", "settlement", "exchange", "derivative", "arbitrage", "benchmark", "market data", "collateral", "liquidity"],
-      "targets": ["entries", "literature", "market_structure", "unbuilt"]
+      "keywords": [
+        "prediction market",
+        "event contract",
+        "market structure",
+        "market microstructure",
+        "clearing",
+        "settlement",
+        "exchange",
+        "derivative",
+        "arbitrage",
+        "benchmark",
+        "market data",
+        "collateral",
+        "liquidity"
+      ],
+      "targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ]
+    },
+    "compute": {
+      "keywords": [
+        "gpu",
+        "compute",
+        "h100",
+        "h200",
+        "b200",
+        "gb200",
+        "blackwell",
+        "neocloud",
+        "reserved",
+        "resale",
+        "rental index",
+        "compute futures",
+        "gpu-backed",
+        "credit facility",
+        "delayed draw",
+        "gpu cloud",
+        "neocloud",
+        "compute market",
+        "compute exchange",
+        "gpu lease",
+        "gpu financing"
+      ],
+      "targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ]
     }
   },
   "sources": [
@@ -84,6 +154,214 @@
       "promotion_policy": "eligible",
       "endpoint": "https://api.github.com/repos/microsoft/onnxruntime/releases",
       "homepage": "https://github.com/microsoft/onnxruntime"
+    },
+    {
+      "id": "cftc-press-compute",
+      "name": "CFTC press releases (compute lane)",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "regulator",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+      "homepage": "https://www.cftc.gov/PressRoom/PressReleases"
+    },
+    {
+      "id": "nodal-exchange-news",
+      "name": "Nodal Exchange news",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "venue",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://www.nodalexchange.com/feed/",
+      "homepage": "https://www.nodalexchange.com/"
+    },
+    {
+      "id": "sfcompute-news",
+      "name": "SF Compute news",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "official_product",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://sfcompute.com/news/rss.xml",
+      "homepage": "https://sfcompute.com/news"
+    },
+    {
+      "id": "runpod-blog",
+      "name": "Runpod blog",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "official_product",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://www.runpod.io/blog/rss.xml",
+      "homepage": "https://www.runpod.io/blog"
+    },
+    {
+      "id": "semianalysis-feed",
+      "name": "SemiAnalysis",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "industry_research",
+      "authority": "research",
+      "promotion_policy": "corroborate",
+      "endpoint": "https://semianalysis.com/feed/",
+      "homepage": "https://semianalysis.com/"
+    },
+    {
+      "id": "dcd-news",
+      "name": "DatacenterDynamics news",
+      "lane": "compute",
+      "kind": "feed",
+      "source_class": "trade_press",
+      "authority": "secondary",
+      "promotion_policy": "corroborate",
+      "endpoint": "https://www.datacenterdynamics.com/en/rss/",
+      "homepage": "https://www.datacenterdynamics.com/"
+    },
+    {
+      "id": "openalex-compute",
+      "name": "OpenAlex: compute pricing and markets research",
+      "lane": "compute",
+      "kind": "openalex",
+      "source_class": "research_index",
+      "authority": "research",
+      "promotion_policy": "corroborate",
+      "endpoint": "https://api.openalex.org/works",
+      "homepage": "https://openalex.org/",
+      "query": "GPU compute pricing futures market cloud capacity"
+    },
+    {
+      "id": "github-skypilot",
+      "name": "SkyPilot releases",
+      "lane": "compute",
+      "kind": "github_releases",
+      "source_class": "official_product",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://api.github.com/repos/skypilot-org/skypilot/releases",
+      "homepage": "https://github.com/skypilot-org/skypilot"
+    },
+    {
+      "id": "github-dstack",
+      "name": "dstack releases",
+      "lane": "compute",
+      "kind": "github_releases",
+      "source_class": "official_product",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://api.github.com/repos/dstackai/dstack/releases",
+      "homepage": "https://github.com/dstackai/dstack"
+    },
+    {
+      "id": "watch-aws-ri-marketplace",
+      "name": "AWS Reserved Instance Marketplace rules",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-market-general.html",
+      "homepage": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-market-general.html",
+      "watch_reason": "Only provider-run secondary market for compute reservations; watch eligibility, fee and seller caps."
+    },
+    {
+      "id": "watch-aws-capacity-blocks",
+      "name": "AWS EC2 Capacity Blocks for ML",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
+      "homepage": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
+      "watch_reason": "Watch cancellation, sharing and transfer rules for GPU reservations."
+    },
+    {
+      "id": "watch-azure-reservation-exchange",
+      "name": "Azure reservation exchange and refund",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations",
+      "homepage": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations",
+      "watch_reason": "Watch refund cap, exchange cutoff and transfer limits."
+    },
+    {
+      "id": "watch-gcp-cud",
+      "name": "Google Cloud committed use discounts",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://docs.cloud.google.com/compute/docs/instances/committed-use-discounts-overview",
+      "homepage": "https://docs.cloud.google.com/compute/docs/instances/committed-use-discounts-overview",
+      "watch_reason": "Watch cancellation and cross-billing-account sharing for GPU CUDs."
+    },
+    {
+      "id": "watch-sfcompute-terms",
+      "name": "SF Compute marketplace terms",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://sfcompute.com/legal",
+      "homepage": "https://sfcompute.com/legal",
+      "watch_reason": "Watch resale authorization and downtime refund terms."
+    },
+    {
+      "id": "watch-coreweave-terms",
+      "name": "CoreWeave terms of service",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://docs.coreweave.com/policies/terms-of-service",
+      "homepage": "https://docs.coreweave.com/policies/terms-of-service",
+      "watch_reason": "Watch transferability and authorized-reseller clauses."
+    },
+    {
+      "id": "watch-nebius-agreement",
+      "name": "Nebius services agreement",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://docs.nebius.com/legal/agreement",
+      "homepage": "https://docs.nebius.com/legal/agreement",
+      "watch_reason": "Watch assignment and committed-volume terms."
+    },
+    {
+      "id": "watch-lambda-terms",
+      "name": "Lambda cloud terms",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://lambda.com/legal/terms-of-service",
+      "homepage": "https://lambda.com/legal/terms-of-service",
+      "watch_reason": "Watch assignment consent and refund terms."
+    },
+    {
+      "id": "watch-ornn-index-docs",
+      "name": "Ornn index API docs",
+      "lane": "compute",
+      "kind": "page_watch",
+      "source_class": "official_terms",
+      "authority": "primary",
+      "promotion_policy": "eligible",
+      "endpoint": "https://index.ornn.com/docs",
+      "homepage": "https://index.ornn.com/docs",
+      "watch_reason": "Watch newly accessible compute index products and settlement references."
     },
     {
       "id": "x-curated-portfolios",

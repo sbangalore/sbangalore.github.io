@@ -24,3 +24,11 @@ Every new or materially changed public claim should include:
 Entity facts should be supported by primary evidence. Literature signals should link to the paper. Market-structure scores and unbuilt opportunities require at least one primary or research source plus an explicit explanation of the inference.
 
 The source registry is [`sources.json`](sources.json). It defines collection endpoints, product lanes, authority, and promotion policy. The Monday workflow opens or updates a review PR; publication remains a separate decision.
+
+## Page watches
+
+Sources with `kind: "page_watch"` hash the visible text of a page (for example, a provider's resale or assignment terms). The first run records a baseline in `.atlas/page_state.json`; later runs add a "Changed:" candidate to the inbox when the text differs. A change is a prompt to re-read the page, not a claim.
+
+## Compute lane
+
+The compute map (`?map=compute`) has its own lane: exchange, regulator and provider feeds, OpenAlex, orchestration releases, and page watches on reservation and resale terms. Its analysis sections (lifecycle, capability matrix, prime-brokerage test, missing capabilities, launch tracker, discovery questions, decision record) live in `markets/data/compute/analysis.json`.

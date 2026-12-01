@@ -19,6 +19,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY_PATH = ROOT / "markets" / "sources.json"
 INBOX_PATH = ROOT / ".atlas" / "candidate_inbox.json"
+PAGE_STATE_PATH = ROOT / ".atlas" / "page_state.json"
 USER_AGENT = "sbangalore-markets-atlas/1.0 (https://sbangalore.github.io/markets/)"
 
 
@@ -105,6 +106,28 @@ def _github_items(source: dict[str, Any]) -> list[dict[str, Any]]:
     return rows
 
 
+def _page_text(source: dict[str, Any]) -> str:
+    document = _get(source["endpoint"], accept="text/html, text/plain").decode("utf-8", "replace")
+    document = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", document, flags=re.I | re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", document))).strip()
+
+
+def _page_watch_items(source: dict[str, Any], page_state: dict[str, Any], now: datetime) -> list[dict[str, Any]]:
+    """Emit one candidate when a watched page's text changes; the first observation only records a baseline."""
+    digest = hashlib.sha256(_page_text(source).encode()).hexdigest()
+    previous = page_state.get(source["id"], {}).get("sha256")
+    page_state[source["id"]] = {"sha256": digest, "observed_at": now.isoformat()}
+    if previous is None or previous == digest:
+        return []
+    return [{
+        "title": f"Changed: {source['name']}",
+        "url": source["homepage"],
+        "published_at": now.isoformat(),
+        "summary": source.get("watch_reason", ""),
+        "always_match": True,
+    }]
+
+
 def validate_registry(registry: dict[str, Any]) -> None:
     required = {"id", "name", "lane", "kind", "source_class", "authority", "promotion_policy", "endpoint", "homepage"}
     ids: set[str] = set()
@@ -119,7 +142,8 @@ def validate_registry(registry: dict[str, Any]) -> None:
             raise ValueError(f"{source['id']} discovery-only sources must be lead-only")
 
 
-def collect(registry: dict[str, Any], now: datetime) -> dict[str, Any]:
+def collect(registry: dict[str, Any], now: datetime, page_state: dict[str, Any] | None = None) -> dict[str, Any]:
+    page_state = {} if page_state is None else page_state
     policy = registry["policy"]
     since = now - timedelta(days=int(policy["freshness_days"]))
     candidates: list[dict[str, Any]] = []
@@ -135,6 +159,8 @@ def collect(registry: dict[str, Any], now: datetime) -> dict[str, Any]:
                 rows = _openalex_items(source, since)
             elif source["kind"] == "github_releases":
                 rows = _github_items(source)
+            elif source["kind"] == "page_watch":
+                rows = _page_watch_items(source, page_state, now)
             else:
                 raise ValueError(f"unsupported source kind: {source['kind']}")
             lane = registry["lanes"][source["lane"]]
@@ -147,7 +173,9 @@ def collect(registry: dict[str, Any], now: datetime) -> dict[str, Any]:
                 haystack = haystack.lower()
                 matches = [term for term in lane["keywords"] if term.lower() in haystack]
                 minimum_matches = 2 if source["source_class"] == "research_index" else 1
-                if len(matches) < minimum_matches:
+                if row.get("always_match"):
+                    matches = matches or ["page changed"]
+                elif len(matches) < minimum_matches:
                     continue
                 url = row.get("url") or source["homepage"]
                 key = hashlib.sha256(f"{source['id']}|{url}|{row.get('title', '')}".encode()).hexdigest()[:16]
@@ -192,12 +220,14 @@ def main() -> int:
     if args.validate_only:
         print(f"validated {len(registry['sources'])} atlas sources")
         return 0
-    inbox = collect(registry, datetime.now(timezone.utc))
+    page_state = _read_json(PAGE_STATE_PATH) if PAGE_STATE_PATH.exists() else {}
+    inbox = collect(registry, datetime.now(timezone.utc), page_state)
     if args.dry_run:
         print(json.dumps(inbox, indent=2, sort_keys=True))
         return 0
     INBOX_PATH.parent.mkdir(parents=True, exist_ok=True)
     INBOX_PATH.write_text(json.dumps(inbox, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    PAGE_STATE_PATH.write_text(json.dumps(page_state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"wrote {inbox['candidate_count']} candidates to {INBOX_PATH.relative_to(ROOT)}")
     return 0
 

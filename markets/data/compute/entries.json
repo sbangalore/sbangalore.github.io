@@ -1,0 +1,3888 @@
+[
+  {
+    "id": "constellation-energy",
+    "name": "Constellation Energy",
+    "url": "https://www.constellationenergy.com",
+    "blurb": "Nuclear generator selling long-dated power to hyperscalers, including a 20-year virtual PPA with Meta for the Clinton plant.",
+    "segment": "energy_power",
+    "layers": [
+      "physical_production",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "ppa",
+      "nuclear"
+    ],
+    "lifecycle": [
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Meta–Constellation PPA coverage",
+        "url": "https://www.utilitydive.com/news/meta-constellation-ppa-could-be-first-of-many-deals-for-existing-reactors/750567/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US",
+    "founded": 2022
+  },
+  {
+    "id": "talen-energy",
+    "name": "Talen Energy",
+    "url": "https://www.talenenergy.com",
+    "blurb": "Generator with a 1.92 GW, 17-year nuclear PPA to AWS at Susquehanna.",
+    "segment": "energy_power",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "ppa",
+      "nuclear"
+    ],
+    "lifecycle": [
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "AWS–Talen PPA",
+        "url": "https://www.datacenterdynamics.com/en/news/aws-talen-sign-ppa-for-192gw-of-power-from-pennsylvania-nuclear-plant/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "bloom-energy",
+    "name": "Bloom Energy",
+    "url": "https://www.bloomenergy.com",
+    "blurb": "On-site fuel-cell power for AI datacenters; $5B behind-the-meter partnership with Brookfield (2025-10-13).",
+    "segment": "energy_power",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "behind the meter"
+    ],
+    "lifecycle": [
+      "energy_hardware_financing",
+      "capacity_production"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Brookfield–Bloom partnership",
+        "url": "https://www.bloomberg.com/news/articles/2025-10-13/bloom-energy-shares-soar-on-5-billion-brookfield-ai-partnership",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "terawulf",
+    "name": "TeraWulf",
+    "url": "https://www.terawulf.com",
+    "blurb": "Former bitcoin miner leasing HPC capacity to Fluidstack with Google backstopping lease obligations.",
+    "segment": "capacity_owners",
+    "layers": [
+      "physical_production",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "datacenter_power",
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "miner conversion",
+      "google backstop"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "energy_hardware_financing",
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease"
+    ],
+    "sources": [
+      {
+        "title": "TeraWulf–Fluidstack JV and Google backstop",
+        "url": "https://www.barchart.com/story/news/35725892/terawulf-expands-strategic-partnership-with-fluidstack-through-new-168-mw-ai-compute-joint-venture",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "cipher-mining",
+    "name": "Cipher Mining",
+    "url": "https://www.ciphermining.com",
+    "blurb": "Miner turned HPC landlord: Fluidstack lease with a Google backstop and a 15-year AWS lease.",
+    "segment": "capacity_owners",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "miner conversion"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease"
+    ],
+    "sources": [
+      {
+        "title": "Cipher–Fluidstack hosting agreement",
+        "url": "https://www.nasdaq.com/press-release/cipher-mining-signs-additional-56-mw-10-year-ai-hosting-agreement-fluidstack-2025-11",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "hut-8",
+    "name": "Hut 8",
+    "url": "https://hut8.com",
+    "blurb": "245 MW River Bend campus leased for 15 years to Fluidstack for Anthropic, with a Google backstop; financed by bank debt up to 85% of cost.",
+    "segment": "capacity_owners",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "miner conversion"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease"
+    ],
+    "sources": [
+      {
+        "title": "Hut 8 River Bend lease",
+        "url": "https://www.barchart.com/story/news/36663812/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value-of-7-0-billion",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "iren",
+    "name": "IREN",
+    "url": "https://iren.com",
+    "blurb": "Former miner running an AI cloud; $9.7B five-year Microsoft contract with 20% prepayment, funded by a $3.65B investment-grade GPU financing.",
+    "segment": "capacity_owners",
+    "layers": [
+      "physical_production",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "datacenter_power"
+    ],
+    "region": "apac",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "miner conversion",
+      "investment grade"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "capacity_production",
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "IREN $3.65bn investment-grade GPU financing",
+        "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-closes-365bn-investment-grade-gpu-financing",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "IREN–Microsoft contract",
+        "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-secures-97bn-ai-cloud-contract-microsoft",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "AU"
+  },
+  {
+    "id": "meta-hyperion-jv",
+    "name": "Meta–Blue Owl Hyperion JV",
+    "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/",
+    "blurb": "Off-balance-sheet datacenter JV: Blue Owl funds 80%, Meta leases the campus and guarantees residual value for 16 years.",
+    "segment": "capacity_owners",
+    "layers": [
+      "physical_production",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "spv",
+      "residual value guarantee"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "energy_hardware_financing",
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease",
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Meta announcement",
+        "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "coreweave",
+    "name": "CoreWeave",
+    "url": "https://www.coreweave.com",
+    "blurb": "Largest independent GPU cloud; funds fleets through SPV delayed-draw term loans secured by GPUs and customer contracts.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud",
+      "ddtl"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "capacity_production",
+      "reservation_contracting",
+      "workload_execution",
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "reserved_contract",
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "CoreWeave DDTL 4.0, first investment-grade GPU-backed financing",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "CoreWeave terms of service",
+        "url": "https://docs.coreweave.com/policies/terms-of-service",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms say the customer licence is non-transferable; resale only through an authorized partner program.",
+    "country": "US",
+    "founded": 2017
+  },
+  {
+    "id": "lambda",
+    "name": "Lambda",
+    "url": "https://lambda.ai",
+    "blurb": "GPU cloud and hardware seller; funds GPUs leased to Microsoft and NVIDIA with secured loans and private placements.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "reservation_contracting",
+      "workload_execution",
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "on_demand",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Lambda $1B senior secured facility",
+        "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-credit-facility",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Lambda terms",
+        "url": "https://lambda.com/legal/terms-of-service",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Right of use is non-transferable; assignment needs written consent.",
+    "country": "US",
+    "founded": 2012
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius",
+    "url": "https://nebius.com",
+    "blurb": "Amsterdam-based GPU cloud with a $17.4B Microsoft agreement and a first GPU-secured facility.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "emea",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "reservation_contracting",
+      "workload_execution",
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Nebius first secured financing",
+        "url": "https://nebius.com/newsroom/nebius-raises-775-million-in-first-secured-debt-financing-to-accelerate-global-buildout",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Nebius services agreement",
+        "url": "https://docs.nebius.com/legal/agreement",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Agreement (effective 2026-10-22) bars transfer or assignment without consent.",
+    "country": "NL"
+  },
+  {
+    "id": "crusoe",
+    "name": "Crusoe",
+    "url": "https://crusoe.ai",
+    "blurb": "Vertically integrated AI datacenter developer and cloud, from power siting to GPU rental.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud",
+      "energy"
+    ],
+    "lifecycle": [
+      "infra_ownership",
+      "capacity_production",
+      "workload_execution",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Crusoe terms (resale prohibited)",
+        "url": "https://legal.crusoe.ai/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Brookfield credit facility",
+        "url": "https://crusoe.ai/newsroom/crusoe-secures-usd750-million-credit-facility-from-brookfield-to-accelerate/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms prohibit selling or reselling the services.",
+    "country": "US",
+    "founded": 2018
+  },
+  {
+    "id": "fluidstack",
+    "name": "Fluidstack",
+    "url": "https://fluidstack.io",
+    "blurb": "London-based builder and operator of large clusters for labs, leasing converted miner sites with Google backstops.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "emea",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "workload_execution",
+      "reservation_contracting",
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Macquarie GPU-secured facility",
+        "url": "https://www.macquarie.com/us/en/insights/accelerating-investment-in-compute-infrastructure-for-fluidstack-a-leading-ai-cloud-platform.html",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker.",
+    "country": "GB"
+  },
+  {
+    "id": "nscale",
+    "name": "Nscale",
+    "url": "https://nscale.com",
+    "blurb": "UK neocloud financing sites through SPV delayed-draw loans, one rated Baa1.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "emea",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud",
+      "spv"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "capacity_financing",
+      "infra_ownership"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Nscale ~$3B SPV financing",
+        "url": "https://www.lightreading.com/ai-machine-learning/nscale-closes-approximately-3b-in-financing-for-ward-county-texas-and-madison-north-carolina-ai-deployments",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker.",
+    "country": "GB"
+  },
+  {
+    "id": "runpod",
+    "name": "RunPod",
+    "url": "https://www.runpod.io",
+    "blurb": "Developer GPU cloud: pods, serverless and clusters billed per second. Raised $100M at a $1B valuation (2026-06-24).",
+    "segment": "gpu_clouds",
+    "layers": [
+      "connectivity_execution",
+      "physical_production"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api",
+      "web_console",
+      "cli_sdk"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "serverless gpu"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "workload_execution",
+      "spot_forward"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "RunPod $100M round",
+        "url": "https://www.runpod.io/press/runpod-raises-100m-summit-partners",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "RunPod terms",
+        "url": "https://www.runpod.io/legal/terms-of-service",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms prohibit reselling purchased credits without consent.",
+    "country": "US"
+  },
+  {
+    "id": "together-ai",
+    "name": "Together AI",
+    "url": "https://www.together.ai",
+    "blurb": "Inference platform that also rents GPU clusters; $800M Series C (2026-07-01).",
+    "segment": "gpu_clouds",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "gpu clusters"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "workload_execution",
+      "reservation_contracting"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Together AI Series C",
+        "url": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker.",
+    "country": "US"
+  },
+  {
+    "id": "voltage-park",
+    "name": "Voltage Park (Lightning AI)",
+    "url": "https://www.voltagepark.com",
+    "blurb": "Nonprofit-originated H100 cloud, merged with Lightning AI in January 2026.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "physical_production"
+    ],
+    "asset_classes": [
+      "hopper"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "acquired",
+    "tags": [
+      "neocloud"
+    ],
+    "lifecycle": [
+      "capacity_production",
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Lightning AI–Voltage Park merger",
+        "url": "https://www.businesswire.com/news/home/20260121371691/en",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Sells its own capacity. Not classified as a broker or prime broker.",
+    "country": "US"
+  },
+  {
+    "id": "aws-capacity-blocks",
+    "name": "AWS EC2 Capacity Blocks",
+    "url": "https://aws.amazon.com/ec2/capacity-blocks/",
+    "blurb": "Hyperscaler GPU reservations up to 8 weeks ahead; no cancellation, shareable only inside the buyer's AWS Organization.",
+    "segment": "gpu_clouds",
+    "layers": [
+      "connectivity_execution",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "custom_accelerators"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "hyperscaler"
+    ],
+    "lifecycle": [
+      "reservation_contracting",
+      "capacity_production"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Capacity Blocks docs",
+        "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Capacity Block sharing",
+        "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/capacity-blocks-share.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "A native reservation product. It substitutes for financial hedging of availability but cannot be transferred outside the purchasing organization.",
+    "country": "US",
+    "founded": 2023
+  },
+  {
+    "id": "sf-compute",
+    "name": "SF Compute",
+    "url": "https://sfcompute.com",
+    "blurb": "Marketplace and cloud where tenants buy dated GPU capacity and sell unused contract time back through an order book.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "connectivity_execution",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "resale",
+      "order book"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "reservation_contracting",
+      "spot_forward",
+      "secondary_transfer",
+      "workload_execution",
+      "usage_reconciliation"
+    ],
+    "pb_functions": [
+      "pb_transferable",
+      "pb_secondary",
+      "pb_billing"
+    ],
+    "market_mechanisms": [
+      "spot_auction",
+      "resale",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "SF Compute marketplace terms",
+        "url": "https://sfcompute.com/legal",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Series A",
+        "url": "https://sfcompute.com/news/sf-compute-series-a",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Named resale customers",
+        "url": "https://sfcompute.com/news/scaling-with-gpu-resale",
+        "provenance": "read",
+        "observed_date": "2026-11-09"
+      }
+    ],
+    "pb_note": "Terms let a customer resell an unused portion of an accepted contract with SF Compute's authorization: the clearest provider-approved secondary transfer in GPUs. Principal vs agent status is ambiguous in the terms.",
+    "country": "US",
+    "founded": 2023
+  },
+  {
+    "id": "vast-ai",
+    "name": "Vast.ai",
+    "url": "https://vast.ai",
+    "blurb": "Peer marketplace where independent hosts rent GPUs on-demand, interruptible (bid) or reserved.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu"
+    ],
+    "region": "global",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "marketplace",
+      "interruptible"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward",
+      "reservation_contracting",
+      "workload_execution",
+      "usage_reconciliation",
+      "market_data"
+    ],
+    "pb_functions": [
+      "pb_billing"
+    ],
+    "market_mechanisms": [
+      "spot_auction",
+      "on_demand",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Vast.ai terms",
+        "url": "https://vast.ai/terms",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Bills users for host-supplied compute. Reserved credits are locked to an instance; not transferable. Not a prime broker."
+  },
+  {
+    "id": "nvidia-dgx-cloud-lepton",
+    "name": "NVIDIA DGX Cloud Lepton",
+    "url": "https://developer.nvidia.com/blog/introducing-nvidia-dgx-cloud-lepton-a-unified-ai-platform-built-for-developers",
+    "blurb": "NVIDIA-run marketplace routing developers to partner clouds (CoreWeave, Crusoe, Lambda, Nebius, AWS, Azure) with bring-your-own-capacity.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "workload_portability"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "supplier-run marketplace"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "procurement",
+      "workload_execution"
+    ],
+    "pb_functions": [
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [
+      "on_demand",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Lepton introduction",
+        "url": "https://developer.nvidia.com/blog/introducing-nvidia-dgx-cloud-lepton-a-unified-ai-platform-built-for-developers",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Aggregates partner capacity; buyers purchase from participating providers. Billing and contract terms are not public.",
+    "country": "US",
+    "founded": 2025
+  },
+  {
+    "id": "akash",
+    "name": "Akash Network",
+    "url": "https://akash.network",
+    "blurb": "Decentralized compute marketplace with reverse auctions; announced migration to Solana (2026-11-02).",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu",
+      "cpu_cloud"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain",
+      "cli_sdk"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "depin"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward",
+      "workload_execution",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "decentralized_network",
+      "spot_auction"
+    ],
+    "sources": []
+  },
+  {
+    "id": "io-net",
+    "name": "io.net",
+    "url": "https://io.net",
+    "blurb": "Decentralized GPU network aggregating independent and datacenter supply, settled in tokens.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain",
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "depin"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward",
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "decentralized_network"
+    ],
+    "sources": []
+  },
+  {
+    "id": "hyperbolic",
+    "name": "Hyperbolic",
+    "url": "https://hyperbolic.ai",
+    "blurb": "GPU marketplace and inference service; publishes proof-of-sampling research on verifying remote inference.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "verification"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward",
+      "workload_execution",
+      "delivery_verification"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "spot_auction"
+    ],
+    "sources": [
+      {
+        "title": "Proof of sampling paper",
+        "url": "https://arxiv.org/abs/2405.00295",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "prime-intellect",
+    "name": "Prime Intellect",
+    "url": "https://www.primeintellect.ai",
+    "blurb": "Aggregated GPU marketplace and decentralized training; developed TOPLOC verification of inference.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "aggregator",
+      "verification"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "workload_execution",
+      "delivery_verification"
+    ],
+    "pb_functions": [
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "TOPLOC paper",
+        "url": "https://arxiv.org/abs/2501.16007",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Aggregates providers; no contract, credit or billing consolidation verified.",
+    "country": "US"
+  },
+  {
+    "id": "lium",
+    "name": "Lium",
+    "url": "https://lium.io",
+    "blurb": "GPU rental on Bittensor subnet 51 (formerly Celium).",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "depin",
+      "bittensor"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "decentralized_network"
+    ],
+    "sources": []
+  },
+  {
+    "id": "tensordock",
+    "name": "TensorDock",
+    "url": "https://tensordock.com",
+    "blurb": "Marketplace of independent GPU hosts.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "marketplace"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "on_demand"
+    ],
+    "sources": [],
+    "country": "US"
+  },
+  {
+    "id": "architect-liquid-inference",
+    "name": "Architect (Liquid Inference)",
+    "url": "https://architect.co/insights/press/architect-launches-liquid-inference/",
+    "blurb": "Trading-technology firm running a per-request auction among inference providers; plans compute futures on an acquired regulated venue.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "auction",
+      "inference"
+    ],
+    "lifecycle": [
+      "spot_forward",
+      "brokerage",
+      "derivatives_hedging"
+    ],
+    "pb_functions": [
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [
+      "spot_auction"
+    ],
+    "sources": [
+      {
+        "title": "Liquid Inference launch",
+        "url": "https://architect.co/insights/press/architect-launches-liquid-inference/",
+        "provenance": "read",
+        "observed_date": "2026-11-09"
+      },
+      {
+        "title": "Launch coverage",
+        "url": "https://cryptobriefing.com/architect-liquid-inference-ai-auction-marketplace/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Futures are planned, pending regulatory approval; no hedging product verified live.",
+    "country": "US",
+    "founded": 2023
+  },
+  {
+    "id": "liquid-compute",
+    "name": "Liquid Compute (formerly Pluto)",
+    "url": "https://liquidcompute.com",
+    "blurb": "Physical compute marketplace, OTC desk and daily Liquid Compute Index; a CFTC-regulated exchange and clearinghouse (PMEX Markets) is pending DCM designation and DCO registration.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "venue_liquidity",
+      "connectivity_execution",
+      "data_feeds",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "yc w25",
+      "otc desk",
+      "pending dcm"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "spot_forward",
+      "market_data",
+      "benchmarks",
+      "derivatives_hedging",
+      "capacity_financing",
+      "secondary_transfer"
+    ],
+    "pb_functions": [
+      "pb_price_risk",
+      "pb_reservation_finance",
+      "pb_credit",
+      "pb_transferable"
+    ],
+    "market_mechanisms": [
+      "broker_rfq",
+      "index_publication",
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Liquid Compute site",
+        "url": "https://liquidcompute.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "YC profile (formerly Pluto)",
+        "url": "https://www.ycombinator.com/companies/pluto",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "$15M seed",
+        "url": "https://pulse2.com/liquid-compute-raises-15-million-seed-round/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Closest public match to the prime-brokerage hypothesis on paper: hedging desk, lending against contracted compute and facilitated transfers are listed. None was verified in operation, and terms are unpublished. Pluto and Liquid Compute are the same company.",
+    "country": "US",
+    "founded": 2024
+  },
+  {
+    "id": "shadeform",
+    "name": "Shadeform",
+    "url": "https://www.shadeform.ai",
+    "blurb": "One API and console over 30+ GPU clouds with centralized billing, reservation RFQs (12-month minimum) and a cluster-development service.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "connectivity_execution",
+      "workload_portability",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api",
+      "web_console"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "yc s23",
+      "aggregator"
+    ],
+    "lifecycle": [
+      "procurement",
+      "brokerage",
+      "reservation_contracting",
+      "usage_reconciliation",
+      "clearing_settlement"
+    ],
+    "pb_functions": [
+      "pb_procurement",
+      "pb_portfolio",
+      "pb_billing"
+    ],
+    "market_mechanisms": [
+      "broker_rfq",
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "Shadeform docs",
+        "url": "https://docs.shadeform.ai/getting-started/introduction",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Capacity Solutions interview",
+        "url": "https://cerebralvalley.beehiiv.com/p/gpu-clouds-everywhere-are-sold-out-shadeform-is-building-the-solution",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Stripe case study",
+        "url": "https://stripe.com/customers/shadeform",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Consolidates procurement and billing across providers; says it does not hold infrastructure speculatively. No credit, transfer or guarantee function found.",
+    "country": "US",
+    "founded": 2023
+  },
+  {
+    "id": "compute-exchange",
+    "name": "Compute Exchange",
+    "url": "https://compute.exchange",
+    "blurb": "Reserved-capacity procurement across 100+ providers with normalized quotes, live GPU auctions, inference-token forwards and a used-GPU marketplace.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "venue_liquidity",
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity",
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "procurement",
+      "forwards"
+    ],
+    "lifecycle": [
+      "procurement",
+      "brokerage",
+      "reservation_contracting",
+      "spot_forward",
+      "secondary_transfer"
+    ],
+    "pb_functions": [
+      "pb_procurement",
+      "pb_portfolio",
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [
+      "broker_rfq",
+      "spot_auction"
+    ],
+    "sources": [
+      {
+        "title": "Compute Exchange site",
+        "url": "https://compute.exchange",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Token forwards launch",
+        "url": "https://cryptobriefing.com/compute-exchange-ai-token-forward-contracts/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Used GPU marketplace",
+        "url": "https://siliconangle.com/2026/07/17/compute-exchange-opens-secondary-market-used-nvidia-h100-a100-gpus/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Market-neutral procurement and token forwards; owns no GPUs. Commitment resale not shown.",
+    "country": "US"
+  },
+  {
+    "id": "touchmark",
+    "name": "Touchmark",
+    "url": "https://www.touchmark.ai",
+    "blurb": "Forward market for reserved inference throughput: providers bid via RFQ with stated SLAs, buyers can resell unused reservations, Touchmark meters and collects.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "venue_liquidity",
+      "delivery_metering",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "yc s26",
+      "inference forwards"
+    ],
+    "lifecycle": [
+      "reservation_contracting",
+      "brokerage",
+      "secondary_transfer",
+      "spot_forward",
+      "usage_reconciliation"
+    ],
+    "pb_functions": [
+      "pb_transferable",
+      "pb_billing",
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [
+      "reserved_contract",
+      "resale",
+      "broker_rfq"
+    ],
+    "sources": [
+      {
+        "title": "Touchmark how it works",
+        "url": "https://www.touchmark.ai/how-it-works/",
+        "provenance": "read",
+        "observed_date": "2026-11-09"
+      },
+      {
+        "title": "YC profile",
+        "url": "https://www.ycombinator.com/companies/touchmark",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Transfer is designed in. SLAs are committed by providers, not guaranteed by Touchmark.",
+    "country": "US"
+  },
+  {
+    "id": "computable",
+    "name": "Computable",
+    "url": "https://www.ycombinator.com/companies/computable",
+    "blurb": "YC S26 entrant describing weekly dedicated H100 node contracts with resale of unused weeks. Its live domain now shows an introduction service, so the current product is unclear.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "venue_liquidity",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "hopper"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "yc s26"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "reservation_contracting",
+      "secondary_transfer",
+      "spot_forward"
+    ],
+    "pb_functions": [
+      "pb_transferable"
+    ],
+    "market_mechanisms": [
+      "reserved_contract",
+      "resale"
+    ],
+    "sources": [
+      {
+        "title": "YC profile",
+        "url": "https://www.ycombinator.com/companies/computable",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Resale described on the YC profile; whether it operates today is unknown.",
+    "country": "US"
+  },
+  {
+    "id": "mithril",
+    "name": "Mithril (formerly Foundry)",
+    "url": "https://mithril.ai",
+    "blurb": "AI 'omnicloud' aggregating providers with hourly reservations, spot capacity and batch inference.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "connectivity_execution",
+      "workload_portability"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "aggregator"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "reservation_contracting",
+      "spot_forward",
+      "workload_execution"
+    ],
+    "pb_functions": [
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [
+      "spot_auction",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Foundry is now Mithril",
+        "url": "https://mithril.ai/blog/foundry-is-now-mithril",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Aggregation; reservation resale not stated.",
+    "country": "US"
+  },
+  {
+    "id": "andromeda",
+    "name": "Andromeda",
+    "url": "https://andromeda.ai",
+    "blurb": "Began as a shared cluster for portfolio startups; reportedly now sources neocloud capacity on startups' behalf.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "investor-backed"
+    ],
+    "lifecycle": [
+      "procurement",
+      "brokerage"
+    ],
+    "pb_functions": [
+      "pb_procurement",
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "ClusterMAX review",
+        "url": "https://clustermax.semianalysis.com/cloudreview/andromeda",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "An outsourced procurement team for a startup portfolio (reported).",
+    "country": "US"
+  },
+  {
+    "id": "modal",
+    "name": "Modal",
+    "url": "https://modal.com",
+    "blurb": "Serverless GPU platform drawing capacity from several clouds and invoicing users under one account.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "connectivity_execution",
+      "workload_portability"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "serverless gpu"
+    ],
+    "lifecycle": [
+      "workload_execution",
+      "procurement",
+      "usage_reconciliation"
+    ],
+    "pb_functions": [
+      "pb_billing"
+    ],
+    "market_mechanisms": [
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "Modal on OCI",
+        "url": "https://www.oracle.com/customers/modal-labs/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Resells aggregated capacity under its own invoice; it is a reseller, not an agent for the buyer's own contracts.",
+    "country": "US"
+  },
+  {
+    "id": "parasail",
+    "name": "Parasail",
+    "url": "https://www.parasail.io",
+    "blurb": "Pay-per-token inference built on capacity from dozens of GPU providers.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "inference_capacity",
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "inference reseller"
+    ],
+    "lifecycle": [
+      "procurement",
+      "workload_execution",
+      "usage_reconciliation"
+    ],
+    "pb_functions": [
+      "pb_billing"
+    ],
+    "market_mechanisms": [
+      "on_demand"
+    ],
+    "sources": [
+      {
+        "title": "Parasail Series A",
+        "url": "https://siliconangle.com/2026-04-15/parasail-raises-32m-pay-per-token-inference-cloud",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "stoa",
+    "name": "Stoa",
+    "url": "https://www.ycombinator.com/companies/stoa",
+    "blurb": "RFQ venue for AI hardware where vetted dealers give blind firm quotes and Stoa handles KYB, contracts, shipping and settlement.",
+    "segment": "brokers_procurement",
+    "layers": [
+      "venue_liquidity",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "yc s26",
+      "hardware"
+    ],
+    "lifecycle": [
+      "brokerage",
+      "secondary_transfer",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "broker_rfq"
+    ],
+    "sources": [
+      {
+        "title": "YC profile",
+        "url": "https://www.ycombinator.com/companies/stoa",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "skypilot",
+    "name": "SkyPilot",
+    "url": "https://skypilot.ai",
+    "blurb": "Open-source framework that runs jobs across a customer's own accounts on 20+ clouds, Kubernetes and Slurm. Sells no compute.",
+    "segment": "orchestration",
+    "layers": [
+      "connectivity_execution",
+      "workload_portability"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "cpu_cloud",
+      "multi_resource"
+    ],
+    "region": "americas",
+    "access": [
+      "cli_sdk"
+    ],
+    "cost_tier": "freemium",
+    "status": "active",
+    "tags": [
+      "open source",
+      "multi-cloud"
+    ],
+    "lifecycle": [
+      "workload_execution",
+      "portfolio_management"
+    ],
+    "pb_functions": [
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "SkyPilot repository",
+        "url": "https://github.com/skypilot-org/skypilot",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "$20M seed",
+        "url": "https://fortune.com/2026/07/21/skypilot-from-databricks-cofounder-raises-20m-to-be-the-switzerland-of-ai-compute/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Portfolio at the workload level only: no contracts, billing, credit or financing. Software, not an intermediary.",
+    "country": "US"
+  },
+  {
+    "id": "dstack",
+    "name": "dstack",
+    "url": "https://dstack.ai",
+    "blurb": "Open-source orchestration across hyperscalers and GPU clouds using the customer's own credentials.",
+    "segment": "orchestration",
+    "layers": [
+      "connectivity_execution",
+      "workload_portability"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "global",
+    "access": [
+      "cli_sdk"
+    ],
+    "cost_tier": "freemium",
+    "status": "active",
+    "tags": [
+      "open source"
+    ],
+    "lifecycle": [
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "dstack partners",
+        "url": "https://dstack.ai/partners",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-run-ai",
+    "name": "NVIDIA Run:ai",
+    "url": "https://www.run.ai",
+    "blurb": "Kubernetes GPU scheduler; KAI scheduler open-sourced under Apache 2.0.",
+    "segment": "orchestration",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "acquired",
+    "tags": [
+      "kubernetes"
+    ],
+    "lifecycle": [
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "KAI open source",
+        "url": "https://developer.nvidia.com/blog/nvidia-open-sources-runai-scheduler-to-foster-community-collaboration/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "slurm-schedmd",
+    "name": "Slurm (SchedMD)",
+    "url": "https://www.schedmd.com",
+    "blurb": "Dominant HPC scheduler; SchedMD acquired by NVIDIA in December 2025.",
+    "segment": "orchestration",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "free",
+    "status": "acquired",
+    "tags": [
+      "hpc",
+      "open source"
+    ],
+    "lifecycle": [
+      "workload_execution"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "NVIDIA acquires SchedMD",
+        "url": "https://blogs.nvidia.com/blog/nvidia-acquires-schedmd",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "rafay",
+    "name": "Rafay",
+    "url": "https://rafay.co",
+    "blurb": "GPU platform software for neoclouds with usage-metering APIs that feed providers' billing systems.",
+    "segment": "orchestration",
+    "layers": [
+      "connectivity_execution",
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "neocloud software",
+      "metering"
+    ],
+    "lifecycle": [
+      "workload_execution",
+      "usage_reconciliation"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Usage metering for neocloud billing",
+        "url": "https://docs.rafay.co/blog/2025/09/13/gpuneo-cloud-billing-using-rafays-usage-metering-apis/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "cme-silicon-data-futures",
+    "name": "CME Group compute futures (Silicon Data)",
+    "url": "https://www.cmegroup.com/media-room/press-releases/2026/8/11/cme_group_and_silicondatatolaunchcomputefuturesonoctober5tounloc.html",
+    "blurb": "NYMEX H100 and B200 rental-index futures (730 GPU-hours, cash-settled on Silicon Data indices, CME Clearing). Under CFTC §40.3 approval review extended to 2027-01-08; did not launch on the planned 2026-10-05.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "futures",
+      "cftc review"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "NYMEX submission 26-370 (CFTC)",
+        "url": "https://www.cftc.gov/filings/ptc/ptc08112615405.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "CFTC review extension 2026-09-21",
+        "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexcompcontr260921.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "NYMEX consent to extend to 2027-01-08",
+        "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexvolexten261105.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US",
+    "founded": 1898
+  },
+  {
+    "id": "ice-ornn-futures",
+    "name": "ICE compute futures (Ornn OCPI)",
+    "url": "https://ir.theice.com/press/news-details/2026/ICE-and-Ornn-to-Launch-GPU-Compute-Futures-Contracts/default.aspx",
+    "blurb": "Planned cash-settled OCPI H100 (HPR) and B200 (BKL) monthly futures cleared at ICE Clear US. Exchange notice (2026-09-29): no listing date; OCPI reference data published from 2026-10-05.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "futures"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "ICE–Ornn announcement",
+        "url": "https://ir.theice.com/press/news-details/2026/ICE-and-Ornn-to-Launch-GPU-Compute-Futures-Contracts/default.aspx",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "ICE Futures US notice 2026-09-29",
+        "url": "https://www.ice.com/publicdocs/futures_us/exchange_notices/ICE_Futures_US_Exchange_Notice_ORNN_Compute_4Q2026_20260929.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "nodal-compute-desk",
+    "name": "Nodal Exchange compute futures (Compute Desk)",
+    "url": "https://www.nodalexchange.com",
+    "blurb": "Power-futures exchange planning financially settled compute futures against Compute Desk indices, cleared at Nodal Clear.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "futures",
+      "electricity venue"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Nodal and Compute Desk release",
+        "url": "https://www.nodalexchange.com/wp-content/uploads/Nodal-Exchange-and-Compute-Desk-to-launch-Compute-Futures-Contracts-Sep-3-2026.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "kalshi-compute",
+    "name": "Kalshi compute contracts",
+    "url": "https://kalshi.com",
+    "blurb": "CFTC-regulated event contracts on GPU rental prices settled on Ornn indices, with forward curves for B200, H200 and A100 published since 2026-07-14.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed",
+      "rest_api"
+    ],
+    "cost_tier": "free",
+    "status": "active",
+    "tags": [
+      "event contracts"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "spot_forward"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Kalshi GPU pricing coverage",
+        "url": "https://www.financemagnates.com/fintech/kalshi-extends-its-exchange-model-to-gpu-pricing/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US",
+    "founded": 2018
+  },
+  {
+    "id": "hip3-h100-perp",
+    "name": "Hyperliquid HIP-3 H100 perp",
+    "url": "https://app.hyperliquid.xyz",
+    "blurb": "Builder-deployed H100 rental perp (trade.xyz). Zero volume and open interest three months after listing; now shown as delisted.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "free",
+    "status": "defunct",
+    "tags": [
+      "perp",
+      "no-go evidence"
+    ],
+    "lifecycle": [
+      "derivatives_hedging"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Market tracker (delisted, zero OI)",
+        "url": "https://hyperliquidguide.com/markets/xyz/h100",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "notes": "Recorded in the consensus registry as the decisive evidence for the HIP-3 compute-perp no-go (2026-08-19)."
+  },
+  {
+    "id": "silicon-data",
+    "name": "Silicon Data",
+    "url": "https://www.silicondata.com",
+    "blurb": "IOSCO-aligned daily GPU rental indices (SDH100RT, SDB200RT and others) built from verified transactions and executable listings, normalized to an on-demand US reference configuration; settlement reference for NYMEX's proposed futures.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "data_feeds",
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "index",
+      "bloomberg"
+    ],
+    "lifecycle": [
+      "market_data",
+      "benchmarks"
+    ],
+    "pb_functions": [
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [
+      "index_publication"
+    ],
+    "sources": [
+      {
+        "title": "Silicon Index",
+        "url": "https://www.silicondata.com/products/silicon-index",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Index provider only: supplies the reference price for hedging, does not hedge.",
+    "country": "US"
+  },
+  {
+    "id": "ornn",
+    "name": "Ornn",
+    "url": "https://index.ornn.com",
+    "blurb": "Transaction-based Ornn Compute Price Index (OCPI), public index API with free tier, risk-transfer venue and multi-provider marketplace.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "data_feeds",
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "freemium",
+    "status": "active",
+    "tags": [
+      "index",
+      "a16z crypto"
+    ],
+    "lifecycle": [
+      "market_data",
+      "benchmarks",
+      "derivatives_hedging",
+      "brokerage"
+    ],
+    "pb_functions": [
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [
+      "index_publication"
+    ],
+    "sources": [
+      {
+        "title": "Ornn index API docs",
+        "url": "https://index.ornn.com/docs",
+        "provenance": "read",
+        "observed_date": "2026-09-07"
+      },
+      {
+        "title": "$33M seed",
+        "url": "https://siliconangle.com/2026/06/24/ornn-raises-33m/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "compute-desk",
+    "name": "Compute Desk",
+    "url": "https://secure.businesswire.com/news/home/20260903208046/en/Nodal-Exchange-and-Compute-Desk-to-Launch-Compute-Futures-Contracts",
+    "blurb": "Compute price index publisher whose indices are planned as the settlement reference for Nodal Exchange futures.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "data_feeds"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "index"
+    ],
+    "lifecycle": [
+      "market_data",
+      "benchmarks"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "index_publication"
+    ],
+    "sources": [
+      {
+        "title": "Nodal and Compute Desk",
+        "url": "https://secure.businesswire.com/news/home/20260903208046/en/Nodal-Exchange-and-Compute-Desk-to-Launch-Compute-Futures-Contracts",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "clustermax",
+    "name": "SemiAnalysis ClusterMAX",
+    "url": "https://clustermax.semianalysis.com",
+    "blurb": "Ratings of GPU clouds (Platinum to UnderPerform) on reliability, networking and operations; version 2.0 covered 84 providers.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "analytics_apps",
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "free",
+    "status": "active",
+    "tags": [
+      "ratings"
+    ],
+    "lifecycle": [
+      "benchmarks",
+      "credit_risk",
+      "delivery_verification"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "ClusterMAX",
+        "url": "https://clustermax.semianalysis.com/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "mlcommons",
+    "name": "MLCommons (MLPerf)",
+    "url": "https://mlcommons.org",
+    "blurb": "Industry consortium publishing MLPerf training and inference benchmarks: the reference for what a system can deliver.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "amd_instinct",
+      "custom_accelerators"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "free",
+    "status": "active",
+    "tags": [
+      "benchmarks"
+    ],
+    "lifecycle": [
+      "benchmarks"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [],
+    "country": "US",
+    "founded": 2018
+  },
+  {
+    "id": "blackstone-credit",
+    "name": "Blackstone Credit & Insurance",
+    "url": "https://www.blackstone.com",
+    "blurb": "Anchored CoreWeave's $8.5B DDTL 4.0, the first investment-grade GPU-backed financing.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "private credit"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "CoreWeave DDTL 4.0",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "jpmorgan",
+    "name": "JPMorgan",
+    "url": "https://www.jpmorgan.com",
+    "blurb": "Lead arranger across Lambda, Nscale, Hut 8, Crusoe Abilene and Oracle-linked datacenter debt.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware",
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "bank"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "energy_hardware_financing",
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Lambda $1B facility",
+        "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-credit-facility",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US",
+    "founded": 1799
+  },
+  {
+    "id": "mufg",
+    "name": "MUFG",
+    "url": "https://www.mufg.jp",
+    "blurb": "Structuring bank on CoreWeave DDTLs and sole bookrunner on Nebius's first secured GPU facility.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "apac",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "bank"
+    ],
+    "lifecycle": [
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Nebius secured financing",
+        "url": "https://nebius.com/newsroom/nebius-raises-775-million-in-first-secured-debt-financing-to-accelerate-global-buildout",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "JP"
+  },
+  {
+    "id": "macquarie",
+    "name": "Macquarie",
+    "url": "https://www.macquarie.com",
+    "blurb": "Early GPU-secured lender to Lambda (2024) and Fluidstack (2025).",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "apac",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "bank"
+    ],
+    "lifecycle": [
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Fluidstack facility",
+        "url": "https://www.macquarie.com/us/en/insights/accelerating-investment-in-compute-infrastructure-for-fluidstack-a-leading-ai-cloud-platform.html",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "AU"
+  },
+  {
+    "id": "blue-owl",
+    "name": "Blue Owl",
+    "url": "https://www.blueowl.com",
+    "blurb": "Private-credit and real-asset manager funding 80% of Meta's Hyperion campus and equity in Crusoe's Abilene project.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "private credit"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease",
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Hyperion JV",
+        "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "brookfield",
+    "name": "Brookfield",
+    "url": "https://www.brookfield.com",
+    "blurb": "Infrastructure investor providing Crusoe credit and behind-the-meter power capital with Bloom Energy.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing",
+      "physical_production"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "infrastructure"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Crusoe credit facility",
+        "url": "https://crusoe.ai/newsroom/crusoe-secures-usd750-million-credit-facility-from-brookfield-to-accelerate/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "CA"
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo",
+    "url": "https://www.apolloglobal.com",
+    "blurb": "Reported lead debt provider to the xAI GPU purchase-and-lease SPV.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "private credit",
+      "spv"
+    ],
+    "lifecycle": [
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease",
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "xAI SPV coverage",
+        "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-invest-in-xai-special-purpose-vehicle-cash-to-be-used-to-buy-nvidia-gpus/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "nvidia-capital",
+    "name": "NVIDIA (backstops and leasebacks)",
+    "url": "https://www.nvidia.com",
+    "blurb": "Supplier acting as financier: a $6.3B agreement to buy CoreWeave's unsold capacity through 2032, leasebacks from Lambda, equity in GPU SPVs.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing",
+      "physical_production"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "vendor finance",
+      "backstop"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "credit_risk",
+      "energy_hardware_financing"
+    ],
+    "pb_functions": [
+      "pb_guarantee"
+    ],
+    "market_mechanisms": [
+      "lease",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "CoreWeave capacity backstop",
+        "url": "https://www.thestar.com.my/tech/tech-news/2025/09/15/coreweave-nvidia-sign-new-63-billion-deal-for-cloud-computing-capacity",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Lambda leaseback",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-signs-usd1-5-billion-deal-with-cloud-startup-lambda-to-rent-back-its-own-ai-chips-18-000-gpus-will-be-leased-over-4-years-as-lambda-gears-up-for-its-ipo",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "A capacity backstop: guarantees the seller a buyer, not the buyer delivery. Vendor financing creates circular exposure lenders must underwrite.",
+    "country": "US",
+    "founded": 1993
+  },
+  {
+    "id": "hpe-financial-services",
+    "name": "HPE Financial Services",
+    "url": "https://www.hpe.com/us/en/services/funding-models.html",
+    "blurb": "Equipment-vendor leasing and deferred-payment programs for AI infrastructure.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "equipment lessor"
+    ],
+    "lifecycle": [
+      "energy_hardware_financing",
+      "capacity_financing"
+    ],
+    "pb_functions": [
+      "pb_reservation_finance"
+    ],
+    "market_mechanisms": [
+      "lease"
+    ],
+    "sources": [
+      {
+        "title": "HPE funding models",
+        "url": "https://www.hpe.com/us/en/services/funding-models.html",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Closest thing to buyer-side financing found: pays for owned AI hardware over time, not for reserved cloud capacity.",
+    "country": "US"
+  },
+  {
+    "id": "usd-ai",
+    "name": "USD.AI",
+    "url": "https://usd.ai",
+    "blurb": "Stablecoin protocol making off-chain GPU-collateralized loans; reported $202M deployed across 13 loans and $30M annualized revenue in Q2 2026.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "on-chain credit"
+    ],
+    "lifecycle": [
+      "capacity_financing",
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "USD.AI 2026 YTD report",
+        "url": "https://usd.ai/insights/usdai-2026-ytd-report-lighthouse",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Bullish facility",
+        "url": "https://cointelegraph.com/news/bullish-provides-usdai-100m-stablecoin-facility-gpu-backed-loans",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "gaib",
+    "name": "GAIB",
+    "url": "https://gaib.ai",
+    "blurb": "Tokenizes GPU financing deals into a synthetic dollar and yield token.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "apac",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "tokenized credit"
+    ],
+    "lifecycle": [
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "asset_backed_lending"
+    ],
+    "sources": [
+      {
+        "title": "Pre-seed",
+        "url": "https://www.theblock.co/post/329306/crypto-ai-startup-gaib-funding",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "SG"
+  },
+  {
+    "id": "compute-labs",
+    "name": "Compute Labs",
+    "url": "https://www.computelabs.ai",
+    "blurb": "Tokenized GPU ownership with revenue-share leases.",
+    "segment": "financing_credit",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "tokenized assets"
+    ],
+    "lifecycle": [
+      "capacity_financing"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "lease"
+    ],
+    "sources": []
+  },
+  {
+    "id": "kbra",
+    "name": "KBRA",
+    "url": "https://www.kbra.com",
+    "blurb": "Rating agency publishing research on GPU and TPU re-leasing risk and accelerator-heavy credits (2026).",
+    "segment": "financing_credit",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "ratings"
+    ],
+    "lifecycle": [
+      "credit_risk"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "GPU/TPU re-leasing research",
+        "url": "https://www.kbra.com/publications/KNzgvHxx",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "aws-ri-marketplace",
+    "name": "AWS Reserved Instance Marketplace",
+    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-market-general.html",
+    "blurb": "The only hyperscaler-run secondary market for compute reservations: Standard RIs only, 12% fee, $50,000 lifetime seller cap.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "venue_liquidity",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "cpu_cloud",
+      "hopper"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "paid",
+    "status": "active",
+    "tags": [
+      "precedent",
+      "secondary"
+    ],
+    "lifecycle": [
+      "secondary_transfer",
+      "reservation_contracting"
+    ],
+    "pb_functions": [
+      "pb_secondary"
+    ],
+    "market_mechanisms": [
+      "resale"
+    ],
+    "sources": [
+      {
+        "title": "RI Marketplace rules",
+        "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-market-general.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Provider-approved secondary transfer exists, but caps and exclusions (Convertible RIs, Savings Plans, Capacity Blocks) keep it small.",
+    "country": "US",
+    "founded": 2012
+  },
+  {
+    "id": "archera",
+    "name": "Archera",
+    "url": "https://archera.ai",
+    "blurb": "Places insured short-term commitments in the customer's own cloud account, including guaranteed GCP H100 CUDs with a cash rebate.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "cpu_cloud",
+      "hopper"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "commitment insurance"
+    ],
+    "lifecycle": [
+      "portfolio_management",
+      "insurance",
+      "reservation_contracting"
+    ],
+    "pb_functions": [
+      "pb_guarantee",
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [
+      "commitment_management"
+    ],
+    "sources": [
+      {
+        "title": "H100 guarantee",
+        "url": "https://www.plushcap.com/content/archera/blog/archera-your-h100s-just-got-a-moneyback-guarantee",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Series C",
+        "url": "https://pulse2.com/archera-raises-15-million-series-c-led-by-pivot-investment-partners/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "The only GPU-specific commitment guarantee found, and only on a hyperscaler instrument.",
+    "country": "US"
+  },
+  {
+    "id": "prosperops",
+    "name": "ProsperOps (Flexera)",
+    "url": "https://www.prosperops.com",
+    "blurb": "Autonomous management of AWS, Azure and GCP commitments; acquired by Flexera in January 2026.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "acquired",
+    "tags": [],
+    "lifecycle": [
+      "portfolio_management"
+    ],
+    "pb_functions": [
+      "pb_portfolio"
+    ],
+    "market_mechanisms": [
+      "commitment_management"
+    ],
+    "sources": [
+      {
+        "title": "Multi-cloud rate optimization",
+        "url": "https://www.prosperops.com/platform/automated-multi-cloud-rate-optimization/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "Commitment portfolio management for hyperscalers only; no neocloud coverage found.",
+    "country": "US"
+  },
+  {
+    "id": "nops",
+    "name": "nOps",
+    "url": "https://www.nops.io",
+    "blurb": "AWS commitment management with a credit-back guarantee on unused commitments it manages.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "commitment guarantee"
+    ],
+    "lifecycle": [
+      "portfolio_management",
+      "insurance"
+    ],
+    "pb_functions": [
+      "pb_guarantee"
+    ],
+    "market_mechanisms": [
+      "commitment_management"
+    ],
+    "sources": [
+      {
+        "title": "Credit-back guarantee",
+        "url": "https://help.nops.io/docs/products/compute-copilot/credit-back-guarantee",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "pump",
+    "name": "Pump",
+    "url": "https://www.pump.co",
+    "blurb": "Group-buys hyperscaler commitments for startups and absorbs unused reservations.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "group buying"
+    ],
+    "lifecycle": [
+      "procurement",
+      "portfolio_management"
+    ],
+    "pb_functions": [
+      "pb_procurement"
+    ],
+    "market_mechanisms": [
+      "commitment_management"
+    ],
+    "sources": [
+      {
+        "title": "AI cost expansion",
+        "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260616EN85034",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "vantage",
+    "name": "Vantage",
+    "url": "https://www.vantage.sh",
+    "blurb": "Cloud cost platform with a native CoreWeave billing integration (2026-11-12) and GPU usage via DCGM.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps",
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "freemium",
+    "status": "active",
+    "tags": [
+      "finops",
+      "neocloud integration"
+    ],
+    "lifecycle": [
+      "usage_reconciliation"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "CoreWeave cost management",
+        "url": "https://www.vantage.sh/blog/coreweave-cost-management",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "ibm-apptio-kubecost",
+    "name": "IBM Apptio / Kubecost",
+    "url": "https://www.apptio.com",
+    "blurb": "Cloud and Kubernetes cost management; Kubecost 3.0 added GPU monitoring, Cloudability added AI cost connections.",
+    "segment": "finops_reconciliation",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "cpu_cloud"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "acquired",
+    "tags": [
+      "finops"
+    ],
+    "lifecycle": [
+      "usage_reconciliation"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Apptio AI capabilities",
+        "url": "https://newsroom.ibm.com/2026-06-16-apptio-unveils-conversational-insights-and-new-suite-of-ai-powered-capabilities-to-translate-complex-technology-spend-into-measurable-business-outcomes",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "nvidia-attestation",
+    "name": "NVIDIA Remote Attestation Service",
+    "url": "https://docs.nvidia.com/attestation/cloud-services/latest/nras/nras_introduction.html",
+    "blurb": "Verifies GPU evidence against reference values and returns signed tokens; supports Hopper and Blackwell confidential computing.",
+    "segment": "verification_attestation",
+    "layers": [
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "free",
+    "status": "active",
+    "tags": [
+      "attestation"
+    ],
+    "lifecycle": [
+      "delivery_verification"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "NRAS introduction",
+        "url": "https://docs.nvidia.com/attestation/cloud-services/latest/nras/nras_introduction.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "gensyn",
+    "name": "Gensyn",
+    "url": "https://www.gensyn.ai",
+    "blurb": "Protocol for verifying machine-learning work across untrusted nodes by locating the first operation where two runs disagree.",
+    "segment": "verification_attestation",
+    "layers": [
+      "delivery_metering",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "emea",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "verifiable compute"
+    ],
+    "lifecycle": [
+      "delivery_verification",
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Mainnet coverage (reports conflict)",
+        "url": "https://www.theblock.co/post/398419/a16z-crypto-gensyn-delphi-ai-settled-information-markets-platform",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "GB"
+  },
+  {
+    "id": "cme-clearing",
+    "name": "CME Clearing",
+    "url": "https://www.cmegroup.com/clearing.html",
+    "blurb": "Central counterparty that would clear CME's announced compute futures on a cash basis.",
+    "segment": "clearing_settlement",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "ccp"
+    ],
+    "lifecycle": [
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [],
+    "country": "US"
+  },
+  {
+    "id": "nodal-clear",
+    "name": "Nodal Clear",
+    "url": "https://www.nodalexchange.com",
+    "blurb": "Clearing house for Nodal Exchange power and planned compute futures.",
+    "segment": "clearing_settlement",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "ccp",
+      "electricity"
+    ],
+    "lifecycle": [
+      "clearing_settlement"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [],
+    "country": "US"
+  },
+  {
+    "id": "arbol",
+    "name": "Arbol",
+    "url": "https://www.arbol.io",
+    "blurb": "Parametric GPU residual-value cover (launched 2026-11-19) that pays if a GPU rental index falls below a chosen strike at term end.",
+    "segment": "insurance_guarantees",
+    "layers": [
+      "analytics_apps",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "parametric"
+    ],
+    "lifecycle": [
+      "insurance",
+      "credit_risk",
+      "derivatives_hedging"
+    ],
+    "pb_functions": [
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Artemis coverage of launch",
+        "url": "https://www.artemis.bm/news/arbol-launches-parametric-insurance-for-gpu-residual-value-risk/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "An index-settled residual-value hedge sold as insurance: the first live compute price-risk product found for owners and lenders.",
+    "country": "US"
+  },
+  {
+    "id": "lockton-parametrix",
+    "name": "Lockton + Parametrix SLA cover",
+    "url": "https://global.lockton.com/news-insights/lockton-and-parametrix-partner-to-deliver-sla-insurance-for-data-centers",
+    "blurb": "Parametric insurance for datacenter SLA breaches (facility uptime, not GPU performance).",
+    "segment": "insurance_guarantees",
+    "layers": [
+      "delivery_metering"
+    ],
+    "asset_classes": [
+      "datacenter_power"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "parametric",
+      "sla"
+    ],
+    "lifecycle": [
+      "insurance"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Lockton announcement",
+        "url": "https://global.lockton.com/news-insights/lockton-and-parametrix-partner-to-deliver-sla-insurance-for-data-centers",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "american-compute",
+    "name": "American Compute",
+    "url": "https://www.amcompute.com",
+    "blurb": "Sells GPU lending and a residual-value floor policy; publishes trackers of rated GPU financings.",
+    "segment": "insurance_guarantees",
+    "layers": [
+      "analytics_apps",
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "gpu_hardware"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "residual value"
+    ],
+    "lifecycle": [
+      "insurance",
+      "capacity_financing",
+      "market_data"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Residual value policy",
+        "url": "https://www.amcompute.com/gpu-residual-value-insurance",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Rated GPU financings tracker",
+        "url": "https://www.amcompute.com/rated-gpu-financings",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US",
+    "notes": "Vendor-published figures are treated as Reported."
+  },
+  {
+    "id": "corgi-insurance",
+    "name": "Corgi (compute)",
+    "url": "https://compute.corgi.com/resources/compute-resale",
+    "blurb": "Insurance startup describing financial products for companies that build, own, operate and finance AI compute, including planned GPU resale.",
+    "segment": "insurance_guarantees",
+    "layers": [
+      "infra_plumbing"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "planned"
+    ],
+    "lifecycle": [
+      "insurance",
+      "secondary_transfer"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Corgi resale roadmap",
+        "url": "https://compute.corgi.com/resources/compute-resale",
+        "provenance": "read",
+        "observed_date": "2026-11-09"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "polymarket-compute",
+    "name": "Polymarket compute contracts",
+    "url": "https://polymarket.com",
+    "blurb": "US event contracts self-certified on Ornn GPU and token indices (2026-08-20) and an offshore H100 rental perpetual launched 2026-11-26.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity",
+      "consumer_gpu"
+    ],
+    "region": "global",
+    "access": [
+      "exchange_listed",
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "event contracts",
+      "perp"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "spot_forward"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Polymarket US self-certification (CFTC)",
+        "url": "https://www.cftc.gov/filings/ptc/ptc08202618957.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "H100 perp launch coverage",
+        "url": "https://magica.com/news/polymarket-h100-compute-rental-perpetual",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "architect-ax",
+    "name": "Architect AX",
+    "url": "https://architect.co",
+    "blurb": "Bermuda venue listing perpetual-style compute futures on Ornn GPU and DRAM indices; parent plans a US-regulated futures and options venue.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "global",
+    "access": [
+      "exchange_listed"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "perp",
+      "offshore"
+    ],
+    "lifecycle": [
+      "derivatives_hedging"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": [
+      {
+        "title": "Bernstein via The Block",
+        "url": "https://www.theblock.co/post/408758",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "BM"
+  },
+  {
+    "id": "injective-compute-perps",
+    "name": "Injective / Helix compute perps",
+    "url": "https://injective.com",
+    "blurb": "On-chain perps on an H100 hourly rental aggregate and a multi-GPU compute index.",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "consumer_gpu"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "perp",
+      "depin"
+    ],
+    "lifecycle": [
+      "derivatives_hedging"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "listed_derivative"
+    ],
+    "sources": []
+  },
+  {
+    "id": "onechronos-auctionomics",
+    "name": "OneChronos + Auctionomics",
+    "url": "https://www.onechronos.com",
+    "blurb": "Announced combinatorial 'smart market' auctions for bilateral GPU forward contracts (2025-07-29); current status unknown.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "auction design"
+    ],
+    "lifecycle": [
+      "spot_forward",
+      "reservation_contracting"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "spot_auction",
+      "reserved_contract"
+    ],
+    "sources": [
+      {
+        "title": "Announcement",
+        "url": "https://www.businesswire.com/news/home/20250729678918/en",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "US"
+  },
+  {
+    "id": "fluence",
+    "name": "Fluence",
+    "url": "https://www.fluence.network",
+    "blurb": "Decentralized compute network running buyer-initiated reserved GPU cluster auctions and publishing price research.",
+    "segment": "marketplaces_spot",
+    "layers": [
+      "venue_liquidity",
+      "data_feeds"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "global",
+    "access": [
+      "on_chain",
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "auction",
+      "depin"
+    ],
+    "lifecycle": [
+      "spot_forward",
+      "brokerage",
+      "market_data"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "spot_auction",
+      "decentralized_network"
+    ],
+    "sources": []
+  },
+  {
+    "id": "cf-benchmarks-gpu",
+    "name": "CF Benchmarks H100 index (draft)",
+    "url": "https://docs.cfbenchmarks.com",
+    "blurb": "Draft UK-BMR hourly H100 SXM on-demand index from RunPod, Vast.ai and 13 neoclouds via Shadeform, intended for perps.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "data_feeds"
+    ],
+    "asset_classes": [
+      "hopper"
+    ],
+    "region": "emea",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "index",
+      "bmr"
+    ],
+    "lifecycle": [
+      "market_data",
+      "benchmarks"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [
+      "index_publication"
+    ],
+    "sources": [
+      {
+        "title": "Methodology guide v1.0 draft (2026-07-28)",
+        "url": "https://docs.cfbenchmarks.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "country": "GB"
+  },
+  {
+    "id": "compute-clear",
+    "name": "Compute Clear (Compute Desk)",
+    "url": "https://compute-desk.com",
+    "blurb": "Self-described physical settlement infrastructure for GPU compute, from the Compute Desk index team. Operation unverified.",
+    "segment": "clearing_settlement",
+    "layers": [
+      "infra_plumbing",
+      "delivery_metering",
+      "contract_rights"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "announced",
+    "tags": [
+      "physical settlement"
+    ],
+    "lifecycle": [
+      "clearing_settlement",
+      "delivery_verification"
+    ],
+    "pb_functions": [
+      "pb_billing"
+    ],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Nodal and Compute Desk release (About section)",
+        "url": "https://www.nodalexchange.com/wp-content/uploads/Nodal-Exchange-and-Compute-Desk-to-launch-Compute-Futures-Contracts-Sep-3-2026.pdf",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "The only physical-settlement layer for compute identified; it is described by the company itself, without independent evidence of operation.",
+    "country": "US"
+  },
+  {
+    "id": "jump-trading-compute",
+    "name": "Jump Trading compute desk",
+    "url": "https://www.jumptrading.com",
+    "blurb": "Proprietary trading firm reported to have hired a team to trade and make markets in compute contracts (October 2026).",
+    "segment": "exchanges_derivatives",
+    "layers": [
+      "connectivity_execution"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "enterprise",
+    "status": "active",
+    "tags": [
+      "dealer",
+      "market maker"
+    ],
+    "lifecycle": [
+      "derivatives_hedging",
+      "spot_forward"
+    ],
+    "pb_functions": [
+      "pb_price_risk"
+    ],
+    "market_mechanisms": [],
+    "sources": [
+      {
+        "title": "Coverage",
+        "url": "https://fourweekmba.com/ai-jump-trading-hires-ito-team-to-trade-ai-compute-contracts/",
+        "provenance": "reported",
+        "observed_date": "2026-12-01"
+      }
+    ],
+    "pb_note": "A potential dealer/liquidity provider, reported only; no client hedging offer verified.",
+    "country": "US"
+  },
+  {
+    "id": "artificial-analysis",
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai",
+    "blurb": "Independent model and hardware benchmarks, including throughput per dollar-hour using Silicon Data rental rates.",
+    "segment": "data_benchmarks",
+    "layers": [
+      "analytics_apps"
+    ],
+    "asset_classes": [
+      "hopper",
+      "blackwell",
+      "inference_capacity"
+    ],
+    "region": "americas",
+    "access": [
+      "rest_api"
+    ],
+    "cost_tier": "freemium",
+    "status": "active",
+    "tags": [
+      "benchmarks"
+    ],
+    "lifecycle": [
+      "benchmarks"
+    ],
+    "pb_functions": [],
+    "market_mechanisms": [],
+    "sources": [],
+    "country": "US"
+  }
+]

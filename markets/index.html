@@ -41,7 +41,7 @@ layout: null
         });
       })();
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20260618-theme-toggle" />
+    <link rel="stylesheet" href="./styles.css?v=20261201-compute-map" />
   </head>
   <body>
     <a class="skip-link" href="#directoryMain">Skip to directory</a>
@@ -173,6 +173,75 @@ layout: null
         </div>
       </section>
 
+      <section id="lifecycleShell" class="analysis-shell" data-view-section="matrix" data-analysis="lifecycle" aria-labelledby="lifecycleTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Transaction lifecycle</p>
+            <h2 id="lifecycleTitle">Each compute function against its financial-market equivalent</h2>
+          </div>
+          <div id="lifecycleLegend" class="status-legend"></div>
+        </div>
+        <p id="lifecycleDescription" class="section-copy"></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Lifecycle comparison table">
+          <table id="lifecycleTable" class="analysis-table analysis-table--lifecycle"></table>
+        </div>
+      </section>
+
+      <section id="capabilityShell" class="analysis-shell" data-view-section="matrix" data-analysis="capability_matrix" aria-labelledby="capabilityTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Asset-class capability matrix</p>
+            <h2 id="capabilityTitle">Financial instruments, electricity and compute</h2>
+          </div>
+          <div id="capabilityLegend" class="status-legend"></div>
+        </div>
+        <p id="capabilityDescription" class="section-copy"></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Capability matrix">
+          <table id="capabilityTable" class="analysis-table"></table>
+        </div>
+      </section>
+
+      <section id="primeBrokerShell" class="analysis-shell" data-view-section="overview research" data-analysis="prime_brokerage" aria-labelledby="primeBrokerTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Hypothesis test</p>
+            <h2 id="primeBrokerTitle">Does compute prime brokerage exist yet?</h2>
+          </div>
+        </div>
+        <p id="primeBrokerDescription" class="section-copy"></p>
+        <p id="primeBrokerVerdict" class="analysis-verdict"></p>
+        <div id="primeBrokerGrid" class="analysis-grid"></div>
+        <p id="primeBrokerExclusions" class="analysis-note"></p>
+      </section>
+
+      <section id="gapsShell" class="analysis-shell" data-view-section="overview research" data-analysis="missing_capabilities" aria-labelledby="gapsTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Missing or immature capabilities</p>
+            <h2 id="gapsTitle">Opportunity, or a consequence of what compute is?</h2>
+          </div>
+          <p id="gapsCount" class="section-count"></p>
+        </div>
+        <p id="gapsDescription" class="section-copy"></p>
+        <div id="gapsGrid" class="analysis-grid"></div>
+      </section>
+
+      <section id="launchShell" class="analysis-shell" data-view-section="overview research" data-analysis="launch_tracker" aria-labelledby="launchTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Launch monitor</p>
+            <h2 id="launchTitle">Formations, launches, contracts, funding and new access</h2>
+          </div>
+          <p id="launchCount" class="section-count"></p>
+        </div>
+        <p id="launchDescription" class="section-copy"></p>
+        <ol id="launchList" class="launch-list"></ol>
+        <div class="launch-watch">
+          <h3>Watching for</h3>
+          <ul id="launchWatch"></ul>
+        </div>
+      </section>
+
       <section class="directory-layout" data-view-section="directory" aria-label="Directory">
         <aside class="filters">
           <div class="search-box">
@@ -232,6 +301,29 @@ layout: null
         </div>
       </section>
 
+      <section id="discoveryShell" class="analysis-shell" data-view-section="research" data-analysis="customer_discovery" aria-labelledby="discoveryTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Customer discovery</p>
+            <h2 id="discoveryTitle">Questions for buyers, suppliers, lenders and intermediaries</h2>
+          </div>
+        </div>
+        <p id="discoveryDescription" class="section-copy"></p>
+        <div id="discoveryGrid" class="analysis-grid"></div>
+        <ul id="discoveryRules" class="analysis-rules"></ul>
+      </section>
+
+      <section id="noGoShell" class="analysis-shell" data-view-section="research" data-analysis="no_go_record" aria-labelledby="noGoTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Decision record</p>
+            <h2 id="noGoTitle">Earlier no-go findings and whether new evidence changes them</h2>
+          </div>
+        </div>
+        <p id="noGoDescription" class="section-copy"></p>
+        <div id="noGoGrid" class="analysis-grid"></div>
+      </section>
+
       <section class="unbuilt-shell" data-view-section="overview research" aria-labelledby="unbuiltTitle">
         <div class="section-heading">
           <div>
@@ -250,7 +342,7 @@ layout: null
       <div id="detailRoot"></div>
     </dialog>
 
-    <script src="./app.js?v=research-ledger-1"></script>
+    <script src="./app.js?v=20261201-compute-map"></script>
   {% include analytics.html %}
 </body>
 </html>

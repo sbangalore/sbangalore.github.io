@@ -19,7 +19,7 @@ import sys
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1] / "markets" / "data"
-MAPS = ["finance", "ai"]
+MAPS = ["finance", "ai", "compute"]
 
 
 def load_env_fallback():

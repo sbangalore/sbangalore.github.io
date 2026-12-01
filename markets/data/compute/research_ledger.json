@@ -1,0 +1,44 @@
+{
+  "description": "Hypothesis, test, update loops for the compute map.",
+  "items": [
+    {
+      "id": "compute-prime-brokerage",
+      "status": "tested on public evidence / not supported yet",
+      "problem": "Compute buyers with commitments across several providers need one counterparty for procurement, financing, transfer, settlement and hedging.",
+      "why_now": "Indices, event contracts and GPU-backed credit appeared in 2026; Liquid Compute lists several prime functions.",
+      "prior_art": [
+        "Equity and crypto prime brokers followed fungible, transferable positions and central clearing.",
+        "AWS RI Marketplace shows providers will allow capped resale when they control it."
+      ],
+      "forecast": "The first durable piece will be consented transfer on one provider's capacity, not a cross-provider prime broker.",
+      "falsifier": "A firm verifiably combines buyer credit, transfer and hedging across two or more providers with paying clients.",
+      "cheap_test": "Interview buyers, providers and lenders with the discovery questions; collect assignment terms from five providers.",
+      "result": "No firm performs more than three functions in verified operation; transfer is blocked by provider terms at most clouds.",
+      "belief_update": "Downgraded from hypothesis to assembly problem. Opportunity depends on provider consent, which no public evidence shows.",
+      "maps_to": {
+        "segment": "brokers_procurement",
+        "layers": [
+          "connectivity_execution",
+          "contract_rights"
+        ]
+      }
+    },
+    {
+      "id": "listed-compute-hedging",
+      "status": "no-go preserved",
+      "problem": "Compute users and lenders need listed hedges of rental prices.",
+      "why_now": "Three US exchanges filed or announced contracts.",
+      "forecast": "US futures list in 2027 with thin initial open interest.",
+      "falsifier": "Open interest above $50M sustained for a quarter.",
+      "cheap_test": "Track the CFTC decision due 2027-01-08 and first-month OI.",
+      "result": "Open.",
+      "belief_update": "Do not build a venue or index.",
+      "maps_to": {
+        "segment": "exchanges_derivatives",
+        "layers": [
+          "venue_liquidity"
+        ]
+      }
+    }
+  ]
+}

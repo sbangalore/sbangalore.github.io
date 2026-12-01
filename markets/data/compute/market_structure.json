@@ -1,0 +1,167 @@
+{
+  "description": "Directional 1–5 reads for compute market segments, as on the finance map: attractiveness and growth better when higher; competition, resource intensity and distribution difficulty harder when higher.",
+  "markets": [
+    {
+      "key": "gpu_backed_credit",
+      "name": "GPU- and contract-backed credit",
+      "stage": "scaling",
+      "attractiveness": 3,
+      "growth": 5,
+      "competition": 5,
+      "resource_intensity": 5,
+      "distribution_difficulty": 5,
+      "tam_per_winner": 5,
+      "summary": "Investment-grade GPU financings since March 2026; banks and private credit dominate.",
+      "profit_wedge": "Balance sheet and offtaker relationships; not a startup wedge.",
+      "examples": [
+        "Blackstone",
+        "JPMorgan",
+        "MUFG",
+        "USD.AI"
+      ],
+      "maps_to": {
+        "segment": "financing_credit",
+        "layers": [
+          "infra_plumbing"
+        ]
+      },
+      "who_pays": "operators (interest)",
+      "moat": "capital and underwriting"
+    },
+    {
+      "key": "procurement_aggregation",
+      "name": "Multi-provider procurement & billing",
+      "stage": "growing",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 2,
+      "distribution_difficulty": 3,
+      "tam_per_winner": 3,
+      "summary": "Aggregators consolidate sourcing and billing; NVIDIA's Lepton competes as a supplier-run marketplace.",
+      "profit_wedge": "Take rate on spend; risk of disintermediation once buyers scale.",
+      "examples": [
+        "Shadeform",
+        "Compute Exchange",
+        "Mithril",
+        "Lepton"
+      ],
+      "maps_to": {
+        "segment": "brokers_procurement",
+        "layers": [
+          "connectivity_execution"
+        ]
+      },
+      "who_pays": "buyers or providers (fee)",
+      "moat": "provider network"
+    },
+    {
+      "key": "compute_indices",
+      "name": "Compute price indices",
+      "stage": "crowded",
+      "attractiveness": 2,
+      "growth": 4,
+      "competition": 5,
+      "resource_intensity": 3,
+      "distribution_difficulty": 4,
+      "tam_per_winner": 2,
+      "summary": "Silicon Data, Ornn, Compute Desk and CF Benchmarks compete to settle exchange contracts.",
+      "profit_wedge": "Licensing to a venue that gets liquidity; winner depends on which futures trade.",
+      "examples": [
+        "Silicon Data",
+        "Ornn",
+        "Compute Desk",
+        "CF Benchmarks"
+      ],
+      "maps_to": {
+        "segment": "data_benchmarks",
+        "layers": [
+          "data_feeds"
+        ]
+      },
+      "who_pays": "exchanges, data subscribers",
+      "moat": "settlement adoption"
+    },
+    {
+      "key": "listed_compute_derivatives",
+      "name": "Listed compute derivatives",
+      "stage": "pending approval",
+      "attractiveness": 2,
+      "growth": 3,
+      "competition": 5,
+      "resource_intensity": 5,
+      "distribution_difficulty": 5,
+      "tam_per_winner": 3,
+      "summary": "CME, ICE, Nodal awaiting approval; event contracts and offshore perps thin. Prior no-go preserved.",
+      "profit_wedge": "None for a new entrant.",
+      "examples": [
+        "NYMEX",
+        "ICE",
+        "Nodal",
+        "Kalshi",
+        "Polymarket"
+      ],
+      "maps_to": {
+        "segment": "exchanges_derivatives",
+        "layers": [
+          "venue_liquidity"
+        ]
+      },
+      "who_pays": "hedgers and traders",
+      "moat": "exchange incumbency"
+    },
+    {
+      "key": "commitment_management",
+      "name": "Commitment portfolio management & guarantees",
+      "stage": "mature (hyperscalers) / absent (neoclouds)",
+      "attractiveness": 3,
+      "growth": 3,
+      "competition": 4,
+      "resource_intensity": 3,
+      "distribution_difficulty": 3,
+      "tam_per_winner": 2,
+      "summary": "Mature for AWS/Azure/GCP instruments; no vendor covers neocloud contracts.",
+      "profit_wedge": "Extending guarantees to GPU commitments requires transfer or buyback rights.",
+      "examples": [
+        "ProsperOps",
+        "Archera",
+        "nOps",
+        "Pump"
+      ],
+      "maps_to": {
+        "segment": "finops_reconciliation",
+        "layers": [
+          "analytics_apps"
+        ]
+      },
+      "who_pays": "buyers (share of savings)",
+      "moat": "underwriting data"
+    },
+    {
+      "key": "residual_value_insurance",
+      "name": "GPU residual-value and delivery insurance",
+      "stage": "first launches",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 2,
+      "resource_intensity": 4,
+      "distribution_difficulty": 4,
+      "tam_per_winner": 3,
+      "summary": "Arbol's index-settled cover launched 2026-11-19; delivery cover absent.",
+      "profit_wedge": "Insurers need capacity providers and pricing data; MGA role possible.",
+      "examples": [
+        "Arbol",
+        "American Compute",
+        "Lockton/Parametrix"
+      ],
+      "maps_to": {
+        "segment": "insurance_guarantees",
+        "layers": [
+          "infra_plumbing"
+        ]
+      },
+      "who_pays": "owners, lessors, lenders",
+      "moat": "reinsurance capacity"
+    }
+  ]
+}

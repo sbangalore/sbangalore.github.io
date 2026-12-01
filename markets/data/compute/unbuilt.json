@@ -1,0 +1,116 @@
+{
+  "description": "Compute market structures that do not yet exist as default products, with the wall that blocks each and the evidence that would change the reading. Earlier no-go decisions are kept in the decision record.",
+  "items": [
+    {
+      "id": "compute-prime-brokerage",
+      "name": "Compute prime brokerage",
+      "status": "pieces exist / no assembler",
+      "blurb": "One counterparty that procures across providers, finances commitments, makes them transferable, settles and hedges them. Each piece exists at a different firm; none combines them.",
+      "nearest_attempts": "Liquid Compute lists hedging, lending and transfer (unverified). Shadeform consolidates procurement and billing. SF Compute supports authorized resale. Archera guarantees hyperscaler commitments.",
+      "wall": "Provider terms block transfer, so commitments are weak collateral and cannot be netted or moved. Large buyers negotiate directly with the few providers that can deliver.",
+      "unlock": "Two or more providers agreeing to standard assignment terms for a named intermediary, plus one buyer paying for financing or transfer.",
+      "buyer": "Mid-sized AI companies with multi-provider commitments; their lenders.",
+      "commercial_verdict": "Research only. Validate one function (transfer with consent, or reservation financing) before any assembly. Employment and IP clearance required before overlapping commercial work.",
+      "tripwires": [
+        "A provider other than SF Compute publishes assignment terms",
+        "A buyer pays for reservation financing",
+        "Liquid Compute's lending or transfer verified in operation"
+      ],
+      "sources": [
+        {
+          "title": "Liquid Compute",
+          "url": "https://liquidcompute.com",
+          "provenance": "read",
+          "observed_date": "2026-12-01"
+        },
+        {
+          "title": "SF Compute terms",
+          "url": "https://sfcompute.com/legal",
+          "provenance": "read",
+          "observed_date": "2026-12-01"
+        },
+        {
+          "title": "Shadeform docs",
+          "url": "https://docs.shadeform.ai/getting-started/introduction",
+          "provenance": "read",
+          "observed_date": "2026-12-01"
+        }
+      ],
+      "reviewed_at": "2026-12-01",
+      "maps_to": {
+        "segment": "brokers_procurement",
+        "layers": [
+          "connectivity_execution",
+          "contract_rights"
+        ]
+      }
+    },
+    {
+      "id": "transferable-inference-reservations",
+      "name": "Transferable inference reservations",
+      "status": "contested / paid premium unverified",
+      "blurb": "Carried from the AI map unchanged. Touchmark designs resale in; SF Compute resells GPU hours with named customers.",
+      "nearest_attempts": "Touchmark, SF Compute, Compute Exchange token forwards, Architect Liquid Inference.",
+      "wall": "The price buyers pay for transferability alone, fill rates and delivered SLA performance remain unverified.",
+      "unlock": "Quote identical reserved capacity with and without assignment; collect a real payment for assignment.",
+      "commercial_verdict": "Credible direct competition. Unchanged from 2026-11-09.",
+      "tripwires": [
+        "Two buyers pay a disclosed premium for transferability",
+        "One approved assignment settles"
+      ],
+      "sources": [
+        {
+          "title": "Touchmark how it works",
+          "url": "https://www.touchmark.ai/how-it-works/",
+          "provenance": "read",
+          "observed_date": "2026-11-09"
+        }
+      ],
+      "research_note": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#transferable-inference-reservations",
+      "reviewed_at": "2026-11-09"
+    },
+    {
+      "id": "hedger-basis-diagnostics",
+      "name": "Hedger-specific compute basis diagnostics",
+      "status": "do not build yet / research only",
+      "blurb": "Measure how well each public index tracks a lender's or neocloud's actual exposure, before listed futures trade.",
+      "nearest_attempts": "Silicon Data, Ornn and Compute Desk publish indices and can bundle basis analysis.",
+      "wall": "No paid mandate; index vendors can copy cheaply; listed hedges not yet tradable in the US.",
+      "unlock": "One paid diagnostic with permissioned exposure data that shows a material out-of-sample improvement.",
+      "commercial_verdict": "Preserved from the 2026-09-07 review.",
+      "tripwires": [
+        "Paid mandate",
+        "US futures list and trade"
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "buyer-reservation-financing",
+      "name": "Buyer-side reservation financing",
+      "status": "absent / demand unverified",
+      "blurb": "Lend to a compute buyer against a multi-year reservation, as supply-side lenders do against offtake contracts.",
+      "nearest_attempts": "Liquid Compute lists lending against contracted compute; HPE finances owned hardware; prepayment is the norm.",
+      "wall": "A non-transferable service contract cannot be repossessed or resold without provider consent.",
+      "unlock": "Assignment rights for the lender on default, agreed with the provider.",
+      "commercial_verdict": "Depends on transferability. Do not treat the empty cell as demand.",
+      "tripwires": [
+        "A provider grants lenders step-in or assignment rights"
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "settlement-grade-delivery-verification",
+      "name": "Settlement-grade delivery verification",
+      "status": "open / demand unverified",
+      "blurb": "Neutral acceptance testing and metering that a contract, lender or insurer could rely on to decide whether capacity was delivered.",
+      "nearest_attempts": "NVIDIA attestation, ClusterMAX ratings, provider SLA credits, Compute Clear (self-described).",
+      "wall": "Cash-settled futures do not need it; bilateral contracts settle disputes privately.",
+      "unlock": "Physical-delivery contracts, delivery insurance, or lenders requiring independent acceptance.",
+      "commercial_verdict": "Possible infrastructure; no buyer evidence.",
+      "tripwires": [
+        "A lender or buyer pays for third-party acceptance testing"
+      ],
+      "reviewed_at": "2026-12-01"
+    }
+  ]
+}
