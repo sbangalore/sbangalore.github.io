@@ -176,7 +176,7 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
             return Verdict(SKIP, ["not in taxonomy: " + ", ".join(bad)])
         entry = {"id": entry_id, "name": name[:80], "url": url, "blurb": clip(new.get("blurb") or "", MAX_BLURB), "segment": new["segment"],
                  "layers": new["layers"], "asset_classes": new["asset_classes"], "region": new["region"], "access": [], "cost_tier": "enterprise",
-                 "status": "active", "tags": ["auto-added"], "is_new": True, "verified_at": today.isoformat(), "sources": [source]}
+                 "status": "active", "tags": ["auto-added"], "is_new": True, "added_at": today.isoformat(), "verified_at": today.isoformat(), "sources": [source]}
         if re.fullmatch(r"[A-Z]{2}", new.get("country") or ""):
             entry["country"] = new["country"]
         reasons = _source_checks(proposal, name, url, page_text)

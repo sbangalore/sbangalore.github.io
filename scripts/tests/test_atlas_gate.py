@@ -139,6 +139,7 @@ class AddEntryRules(unittest.TestCase):
         verdict = judge(new_entry(), page=NEW_PAGE)
         self.assertEqual(verdict.tier, gate.AUTO)
         self.assertTrue(verdict.op["entry"]["is_new"])
+        self.assertEqual(verdict.op["entry"]["added_at"], TODAY.isoformat())
         self.assertEqual(verdict.op["entry"]["id"], "nimbus-gpu")
 
     def test_segment_outside_taxonomy_is_dropped(self):

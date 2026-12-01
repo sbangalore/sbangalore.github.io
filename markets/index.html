@@ -234,6 +234,7 @@ title: Infrastructure Atlas
                 <option value="name">Name</option>
                 <option value="cost">Cost tier</option>
                 <option value="founded">Founded</option>
+                <option value="checked">Recently checked</option>
               </select>
               <button id="clearFilters" type="button">Clear</button>
             </div>
@@ -311,7 +312,7 @@ title: Infrastructure Atlas
     </dialog>
 
     {% include site-footer.html %}
-    <script src="./app.js?v=20261201-compute-map"></script>
+    <script src="./app.js?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
     <script src="./overview.js?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
     {% include analytics.html %}
   </body>

@@ -768,6 +768,19 @@ function badge(text, className = "") {
   return `<span class="badge ${className}">${escapeHtml(text)}</span>`;
 }
 
+const NEW_ENTRY_DAYS = 60;
+
+function formatDay(iso) {
+  const date = new Date(`${iso}T00:00:00Z`);
+  return Number.isNaN(date.getTime()) ? "" : date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+}
+
+function isNewEntry(entry) {
+  if (!entry.is_new) return false;
+  const added = Date.parse(`${entry.added_at || entry.verified_at || ""}T00:00:00Z`);
+  return Number.isNaN(added) || Date.now() - added < NEW_ENTRY_DAYS * 86400000;
+}
+
 function renderEntryCard(entry) {
   const segment = lookup.segment.get(entry.segment);
   const layers = (entry.layers || []).slice(0, 2).map((key) => badge(itemLabel("layer", key))).join("");
@@ -775,11 +788,12 @@ function renderEntryCard(entry) {
   const mechanisms = (entry.market_mechanisms || []).slice(0, 2).map((key) => badge(itemLabel("mechanism", key))).join("");
   const verticals = entryVerticals(entry).slice(0, 2).map((key) => badge(itemLabel("vertical", key), "badge--vertical")).join("");
   const country = entry.country ? `<span title="${escapeHtml(countryLabel(entry.country))}">HQ ${escapeHtml(entry.country)}</span>` : "";
+  const checked = entry.verified_at ? formatDay(entry.verified_at) : "";
   return `
     <article class="entry-card" style="--seg:${segment?.color || "#7dd3fc"}">
       <button class="entry-card__button" type="button" data-entry-id="${entry.id}">
         <span class="entry-card__segment">${escapeHtml(segment?.label || entry.segment)}</span>
-        <strong>${escapeHtml(entry.name)}</strong>
+        <strong>${escapeHtml(entry.name)}${isNewEntry(entry) ? ` <span class="entry-card__new">New</span>` : ""}</strong>
         <p>${escapeHtml(entry.blurb)}</p>
         <div class="badge-row">${layers}${assets}${mechanisms}${verticals}</div>
         <div class="entry-card__meta">
@@ -787,6 +801,7 @@ function renderEntryCard(entry) {
           ${country}
           <span>${escapeHtml(itemLabel("cost", entry.cost_tier || "enterprise"))}</span>
           ${activeMap().stackPredicate(entry) ? `<span>${escapeHtml(activeMap().stackLabel)}</span>` : ""}
+          ${checked ? `<span class="entry-card__checked" title="Last checked against a primary source">Checked ${escapeHtml(checked)}</span>` : ""}
         </div>
       </button>
     </article>
@@ -797,6 +812,7 @@ function sortEntries(list) {
   const copy = [...list];
   if (state.sort === "name") return copy.sort((a, b) => a.name.localeCompare(b.name));
   if (state.sort === "founded") return copy.sort((a, b) => (a.founded || 9999) - (b.founded || 9999));
+  if (state.sort === "checked") return copy.sort((a, b) => (b.verified_at || "").localeCompare(a.verified_at || "") || a.name.localeCompare(b.name));
   if (state.sort === "cost") {
     const order = { free: 0, freemium: 1, paid: 2, enterprise: 3 };
     return copy.sort((a, b) => (order[a.cost_tier] ?? 9) - (order[b.cost_tier] ?? 9) || a.name.localeCompare(b.name));
@@ -884,6 +900,7 @@ function openDetail(id) {
       <h2>${escapeHtml(entry.name)}</h2>
       <p>${escapeHtml(entry.blurb)}</p>
       <a href="${escapeHtml(entry.url)}" target="_blank" rel="noreferrer">Open source</a>
+      <small>${isNewEntry(entry) ? "New on the map. " : ""}${entry.verified_at ? `Last checked ${escapeHtml(formatDay(entry.verified_at))}` : "Not yet re-checked"}</small>
     </div>
     <section class="detail-section">
       <h3>Map position</h3>
