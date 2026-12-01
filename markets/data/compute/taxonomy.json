@@ -94,6 +94,26 @@
   ],
   "layers": [
     {
+      "key": "physical_production",
+      "label": "C1 — Physical production",
+      "description": "Compute-only. Power, sites, cooling and hardware that must exist before a unit can be sold. A financial asset has no production function; electricity does."
+    },
+    {
+      "key": "delivery_metering",
+      "label": "C2 — Delivery & metering",
+      "description": "Compute-only. A GPU-hour is delivered at a quality level (interconnect, failures, throughput) that must be measured. Securities settle by title transfer; electricity is metered but homogeneous."
+    },
+    {
+      "key": "workload_portability",
+      "label": "C3 — Workload portability",
+      "description": "Compute-only. Whether a buyer can actually use a substitute unit depends on software stack, data location, network fabric and region. Financial units are substitutable by definition."
+    },
+    {
+      "key": "contract_rights",
+      "label": "C4 — Contract rights & consent",
+      "description": "Compute-only in practice. Reserved capacity is a bilateral service contract; assignment usually needs provider consent, KYC and export-control screening of the new user."
+    },
+    {
       "key": "venue_liquidity",
       "label": "L1 — Venue / Liquidity",
       "description": "Where capacity or a compute contract is matched: marketplaces, auctions, exchanges."
@@ -117,26 +137,6 @@
       "key": "infra_plumbing",
       "label": "L5 — Infrastructure / Plumbing",
       "description": "Clearing, billing, settlement, identity, credit and collateral plumbing."
-    },
-    {
-      "key": "physical_production",
-      "label": "C1 — Physical production",
-      "description": "Compute-only. Power, sites, cooling and hardware that must exist before a unit can be sold. A financial asset has no production function; electricity does."
-    },
-    {
-      "key": "delivery_metering",
-      "label": "C2 — Delivery & metering",
-      "description": "Compute-only. A GPU-hour is delivered at a quality level (interconnect, failures, throughput) that must be measured. Securities settle by title transfer; electricity is metered but homogeneous."
-    },
-    {
-      "key": "workload_portability",
-      "label": "C3 — Workload portability",
-      "description": "Compute-only. Whether a buyer can actually use a substitute unit depends on software stack, data location, network fabric and region. Financial units are substitutable by definition."
-    },
-    {
-      "key": "contract_rights",
-      "label": "C4 — Contract rights & consent",
-      "description": "Compute-only in practice. Reserved capacity is a bilateral service contract; assignment usually needs provider consent, KYC and export-control screening of the new user."
     }
   ],
   "asset_classes": [
