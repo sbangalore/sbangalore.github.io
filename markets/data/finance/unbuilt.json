@@ -70,62 +70,6 @@
       "research_note": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#transferable-inference-reservations"
     },
     {
-      "id": "recycled-resin-offtake-finance",
-      "name": "Recycled resin sourcing from India",
-      "status": "sourcing / paid lot test",
-      "blurb": "Source post-consumer rigid HDPE from Indian recyclers and sell buyer-qualified lots to packaging converters. Test an Indian converter first. A separately sponsored river cleanup can fund collection and public reporting.",
-      "nearest_attempts": "Banyan Nation reports HUL and Reckitt bottle programs. The Body Shop confirms Indian sourcing through Plastics For Change, which already offers traceable resin and documented cleanups.",
-      "wall": "No matched supplier and buyer quotes. Grade acceptance, rejects and landed costs can erase the spread. Export requires a separate eligibility and freight check.",
-      "unlock": "Get two matched supplier samples and written quotes, a converter spec and incumbent delivered price, then one paid PO with positive stressed margin. Require a repeat order.",
-      "buyer": "Packaging converter pays per accepted tonne. A sponsor separately pays for collection and reporting.",
-      "commercial_verdict": "32.5/100 initial venture-v1 sourcing baseline. Test one lane before expanding. No executable quotes or paid orders.",
-      "tripwires": [
-        "Two buyer-approved supplier samples",
-        "One paid order at positive stressed contribution",
-        "Repeat order with batch traceability"
-      ],
-      "sources": [
-        {
-          "title": "Banyan Nation commercial programs",
-          "url": "https://www.banyannation.com/about-us/",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "The Body Shop sourcing program",
-          "url": "https://www.thebodyshop.com/blogs/our-brand-values/community-fair-trade-recycled-plastic",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Plastics For Change",
-          "url": "https://plasticsforchange.org/faqs",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "21 Century Polymers indicative EXW pricing",
-          "url": "https://www.21centurypolymers.in/products/recycled-hdpe-granules",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Sungai Watch cleanup and sponsorship model",
-          "url": "https://sungai.watch/pages/transparency",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Indicative India–Rotterdam freight",
-          "url": "https://globy.com/freight-calculator/from-india/to-netherlands",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        }
-      ],
-      "reviewed_at": "2026-11-09",
-      "research_note": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#recycled-resin-offtake-finance"
-    },
-    {
       "id": "complementary-rights-assembly",
       "name": "Complementary Rights Assembly Markets",
       "status": "research-backed / buyer test",
