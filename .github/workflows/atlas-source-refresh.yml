@@ -8,13 +8,17 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  pages: write
 
 concurrency:
   group: atlas-source-refresh
   cancel-in-progress: false
 
+env:
+  GH_TOKEN: ${{ github.token }}
+
 jobs:
-  collect:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,30 +27,69 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test the publication gate
+        run: python -m unittest discover -s scripts/tests
       - name: Collect evidence candidates
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/collect_atlas_candidates.py
-      - name: Validate atlas JSON
         run: |
           python scripts/collect_atlas_candidates.py --validate-only
-          python -m json.tool .atlas/candidate_inbox.json >/dev/null
-          for file in markets/data/*/*.json markets/sources.json; do python -m json.tool "$file" >/dev/null; done
-      - name: Open or update review PR
+          python scripts/collect_atlas_candidates.py
+      - name: Review candidates and stale entries
         env:
-          GH_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          if git diff --quiet -- .atlas/candidate_inbox.json && git diff --quiet -- .atlas/page_state.json && ! git ls-files --others --exclude-standard -- .atlas | grep -q .; then
-            echo "No candidate changes"
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::ANTHROPIC_API_KEY is not set; collected leads were not reviewed."
             exit 0
           fi
-          branch="automation/atlas-source-refresh"
+          pip install --quiet "anthropic>=1,<2"
+          python scripts/review_atlas_candidates.py
+      - name: Validate atlas JSON
+        run: |
+          for file in markets/data/*/*.json markets/sources.json .atlas/*.json; do python -m json.tool "$file" >/dev/null; done
+      - name: Publish automatic changes
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .atlas markets/data
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          if git diff --cached --quiet -- markets/data; then
+            # Collector and reviewer state only; the site does not load .atlas.
+            git commit -m "Update atlas review state"
+            git push origin HEAD:master
+            exit 0
+          fi
+          branch="automation/atlas-auto-${{ github.run_id }}"
+          git checkout -b "$branch"
+          git commit -m "Apply verified atlas updates"
+          git push origin "$branch"
+          gh pr create --base master --head "$branch" --title "Verified atlas updates $(date -u +%F)" --body-file .atlas/last_review.md
+          if [ "${{ vars.ATLAS_AUTO_MERGE }}" = "false" ]; then
+            echo "::notice::ATLAS_AUTO_MERGE is false; left the PR open."
+            exit 0
+          fi
+          gh pr merge "$branch" --squash --delete-branch
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || echo "::notice::Pages build request not accepted; the push will trigger it."
+      - name: Open or update the review PR
+        run: |
+          git fetch origin master
+          git checkout -B master origin/master
+          python scripts/review_atlas_candidates.py --apply-pending --body-out "$RUNNER_TEMP/review.md"
+          git add .atlas markets/data
+          if git diff --cached --quiet; then
+            echo "Nothing waiting for review"
+            exit 0
+          fi
+          branch="automation/atlas-review"
           git checkout -B "$branch"
-          git add .atlas/candidate_inbox.json .atlas/page_state.json
-          git commit -m "Refresh atlas evidence candidates"
-          git push --force-with-lease origin "$branch"
-          if ! gh pr view "$branch" >/dev/null 2>&1; then
-            gh pr create --draft --base master --head "$branch" --title "Review weekly atlas evidence candidates" --body "Automated evidence inbox only. Review sources and claims before changing any public atlas dataset. X/social evidence is never sufficient on its own."
+          git commit -m "Atlas edits waiting for review"
+          git push --force origin "$branch"
+          if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/review.md"
+          else
+            gh pr create --draft --base master --head "$branch" --title "Atlas edits waiting for review" --body-file "$RUNNER_TEMP/review.md"
           fi
