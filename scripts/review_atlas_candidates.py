@@ -39,9 +39,9 @@ LOG_TTL_DAYS = 90
 PROPOSAL_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["decision", "entry_id", "new_status", "new_name", "new_url", "note", "new_entry", "event", "source_url", "source_title", "source_quote", "judgment_note"],
+    "required": ["decision", "entry_id", "new_status", "new_name", "new_url", "note", "new_entry", "event", "deal", "source_url", "source_title", "source_quote", "judgment_note"],
     "properties": {
-        "decision": {"type": "string", "enum": ["no_change", "update_entry", "add_entry", "add_event", "needs_judgment"]},
+        "decision": {"type": "string", "enum": ["no_change", "update_entry", "add_entry", "add_event", "add_deal", "needs_judgment"]},
         "entry_id": {"type": "string", "description": "Existing entry id this concerns, or empty."},
         "new_status": {"type": "string", "description": "New status key, or empty."},
         "new_name": {"type": "string"},
@@ -56,6 +56,11 @@ PROPOSAL_SCHEMA = {
         },
         "event": {"type": "object", "additionalProperties": False, "required": ["date", "kind", "summary"],
                   "properties": {"date": {"type": "string"}, "kind": {"type": "string"}, "summary": {"type": "string"}}},
+        "deal": {"type": "object", "additionalProperties": False, "required": ["date", "kind", "target", "counterparty", "amount", "valuation", "status", "startup"],
+                 "properties": {"date": {"type": "string"}, "kind": {"type": "string", "enum": ["", "acquisition", "raise", "ipo", "debt"]}, "target": {"type": "string"},
+                                "counterparty": {"type": "string", "description": "Acquirer, lead investors, or lenders."}, "amount": {"type": "string"},
+                                "valuation": {"type": "string"}, "status": {"type": "string", "enum": ["", "announced", "closed", "pending"]},
+                                "startup": {"type": "boolean", "description": "True if the target is a private venture-backed company."}}},
         "source_url": {"type": "string", "description": "The one page you opened that supports the change."},
         "source_title": {"type": "string"},
         "source_quote": {"type": "string", "description": "A verbatim passage of 20-200 characters copied from source_url that states the fact."},
@@ -71,7 +76,8 @@ Rules:
 - source_quote must be copied verbatim from source_url and must state the fact.
 - update_entry is for status (acquired, shut down, launched), a rename, a moved homepage, or one factual note such as a funding round. Never rewrite descriptions.
 - add_entry only for an operating company or product that clearly belongs on this map and is not already listed. Use only the taxonomy keys given.
-- add_event (compute map only) for a dated launch, contract, financing, funding round, new access or regulatory action.
+- add_event (compute map only) for a dated launch, contract, new access or regulatory action.
+- add_deal (any map) for an acquisition, funding round, IPO or debt financing announced in the last 60 days, of a company on this map or one that belongs on it. Set entry_id when the target is listed. Give amount and valuation as the source states them, or leave them empty. If the same page also changes an entry's status, prefer add_deal; the entry is re-checked separately.
 - Scores, verdicts, opinions, rankings and anything contested are needs_judgment: describe what a human should decide.
 - If nothing changed or the lead is irrelevant, return no_change. For an existing entry you verified as still accurate, return no_change with its entry_id and a source_url and source_quote from the company's own site showing it is operating.
 - Leave unused string fields empty and unused arrays empty."""
@@ -101,21 +107,25 @@ class Atlas:
     def __init__(self) -> None:
         self.taxonomy = {m: read_json(DATA / m / "taxonomy.json") for m in MAPS}
         self.entries = {m: read_json(DATA / m / "entries.json") for m in MAPS}
-        self.analysis = read_json(DATA / "compute" / "analysis.json")
+        self.analysis = {m: read_json(DATA / m / "analysis.json", {}) for m in MAPS}
         self._before = json.dumps([self.entries, self.analysis], sort_keys=True)
 
     def events(self, map_key: str) -> list[dict[str, Any]]:
-        return self.analysis["launch_tracker"]["events"] if map_key == "compute" else []
+        return self.analysis[map_key].get("launch_tracker", {}).get("events", [])
+
+    def deals(self, map_key: str) -> list[dict[str, Any]]:
+        return self.analysis[map_key].setdefault("deals", {"items": []})["items"]
 
     def apply(self, op: dict[str, Any]) -> None:
-        gate.apply_op(op, entries=self.entries[op["map"]], events=self.events(op["map"]))
+        gate.apply_op(op, entries=self.entries[op["map"]], events=self.events(op["map"]), deals=self.deals(op["map"]))
 
     def save(self) -> bool:
         if json.dumps([self.entries, self.analysis], sort_keys=True) == self._before:
             return False
         for map_key in MAPS:
             write_json(DATA / map_key / "entries.json", self.entries[map_key])
-        write_json(DATA / "compute" / "analysis.json", self.analysis)
+            if self.analysis[map_key].get("deals", {}).get("items") or len(self.analysis[map_key]) > 1:
+                write_json(DATA / map_key / "analysis.json", self.analysis[map_key])
         return True
 
     def context(self, map_key: str) -> str:
@@ -192,7 +202,7 @@ def review(max_leads: int, recheck: int, max_auto: int, max_new: int) -> None:
         else:
             page = fetch_text(proposal["source_url"]) if proposal.get("source_url", "").startswith("https://") else None
             verdict = gate.evaluate(proposal, map_key=item["map"], entries=atlas.entries[item["map"]], taxonomy=atlas.taxonomy[item["map"]],
-                                    events=atlas.events(item["map"]), page_text=page, today=today)
+                                    events=atlas.events(item["map"]), page_text=page, today=today, deals=atlas.deals(item["map"]))
         item["cited"] = {key: (proposal or {}).get(key, "") for key in ("decision", "source_url", "source_quote")}
         results.append((item, verdict))
 
@@ -221,9 +231,10 @@ def review(max_leads: int, recheck: int, max_auto: int, max_new: int) -> None:
 
 def describe(verdict: gate.Verdict) -> str:
     op = verdict.op
-    source = (op.get("source") or {}).get("url") or (op.get("event") or {}).get("url") or (op.get("entry", {}).get("sources") or [{}])[0].get("url", "")
+    source = (op.get("source") or {}).get("url") or (op.get("event") or op.get("deal") or {}).get("url") or (op.get("entry", {}).get("sources") or [{}])[0].get("url", "")
     what = {"update_entry": lambda: f"{op['entry_id']}: {op['fields']}", "add_entry": lambda: f"new entry {op['entry']['name']}",
-            "add_event": lambda: f"event {op['event']['date']} {op['event']['summary']}", "note": lambda: f"{op.get('entry_id') or 'general'}: {op['note']}"}[op["type"]]()
+            "add_event": lambda: f"event {op['event']['date']} {op['event']['summary']}",
+            "add_deal": lambda: f"deal {op['deal']['date']} {op['deal']['kind']} of {op['deal']['target']} ({op['deal']['counterparty']})", "note": lambda: f"{op.get('entry_id') or 'general'}: {op['note']}"}[op["type"]]()
     why = f" ({'; '.join(verdict.reasons)})" if verdict.reasons else ""
     return f"- `{op['map']}` {what}{why} {source}".rstrip()
 

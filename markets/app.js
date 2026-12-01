@@ -29,6 +29,7 @@ const MAPS = {
       literature: "./data/ai/literature.json",
       marketStructure: "./data/ai/market_structure.json",
       researchLedger: "./data/ai/research_ledger.json",
+      analysis: "./data/ai/analysis.json",
     },
   },
   finance: {
@@ -61,6 +62,7 @@ const MAPS = {
       literature: "./data/finance/literature.json",
       marketStructure: "./data/finance/market_structure.json",
       researchLedger: "./data/finance/research_ledger.json",
+      analysis: "./data/finance/analysis.json",
     },
   },
   compute: {
@@ -114,6 +116,7 @@ function facetEnabled(key) {
 const state = {
   map: "ai",
   view: "overview",
+  dealKind: "all",
   query: "",
   stackOnly: false,
   sort: "segment",
@@ -758,6 +761,8 @@ function renderMarketStructure() {
           ${market.registry_id || market.registry_note ? `<p class="market-card__registry">${market.registry_id ? `registry: ${escapeHtml(market.registry_id)}` : ""}${market.registry_id && market.registry_note ? " — " : ""}${escapeHtml(market.registry_note || "")}${market.registry?.verdict ? ` · ${escapeHtml(market.registry.verdict)} / rank ${escapeHtml(String(market.registry.rank_score ?? ""))}` : ""}</p>` : ""}
           ${tags ? `<div class="badge-row">${tags}</div>` : ""}
           ${examples ? `<div class="badge-row market-card__examples">${examples}</div>` : ""}
+          ${market.against ? `<p class="market-card__meta"><strong>Against:</strong> ${escapeHtml(market.against)}</p>` : ""}
+          ${renderInlineSources(market.sources)}
         </article>
       `;
     })
@@ -1008,12 +1013,19 @@ function renderLifecycle() {
 }
 
 function renderCapabilityMatrix() {
-  const matrix = analysis.capability_matrix;
+  renderStatusMatrix(analysis.capability_matrix, "capability", "Capability");
+}
+
+function renderEconomicOverlay() {
+  renderStatusMatrix(analysis.economic_overlay, "overlay", "Economic function");
+}
+
+function renderStatusMatrix(matrix, prefix, rowHeading) {
   if (!matrix?.rows?.length) return;
-  $("capabilityDescription").textContent = matrix.description || "";
-  renderStatusLegend("capabilityLegend");
+  $(`${prefix}Description`).textContent = matrix.description || "";
+  renderStatusLegend(`${prefix}Legend`);
   const columns = matrix.columns || [];
-  const head = `<tr><th scope="col">Capability</th>${columns.map((col) => `<th scope="col">${escapeHtml(col.label)}</th>`).join("")}</tr>`;
+  const head = `<tr><th scope="col">${escapeHtml(rowHeading)}</th>${columns.map((col) => `<th scope="col">${escapeHtml(col.label)}</th>`).join("")}</tr>`;
   const body = matrix.rows
     .map(
       (row) => `
@@ -1028,7 +1040,48 @@ function renderCapabilityMatrix() {
       </tr>`,
     )
     .join("");
-  $("capabilityTable").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+  $(`${prefix}Table`).innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+}
+
+const DEAL_KINDS = { acquisition: "Acquisition", raise: "Raise", ipo: "IPO", debt: "Debt financing" };
+
+function dealParties(deal) {
+  if (!deal.counterparty) return "";
+  const verb = { acquisition: "Acquired by", raise: "Led by", debt: "Lenders:" }[deal.kind] || "With";
+  return `${verb} ${deal.counterparty}`;
+}
+
+function renderDeals() {
+  const tracker = analysis.deals;
+  if (!tracker?.items?.length) return;
+  $("dealsDescription").textContent = tracker.description || "";
+  const all = [...tracker.items].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const kinds = ["all", ...Object.keys(DEAL_KINDS).filter((kind) => all.some((deal) => deal.kind === kind))];
+  if (!kinds.includes(state.dealKind)) state.dealKind = "all";
+  $("dealsFilter").innerHTML = kinds
+    .map((kind) => `<button type="button" data-deal-kind="${kind}" aria-pressed="${kind === state.dealKind}">${kind === "all" ? "All" : escapeHtml(DEAL_KINDS[kind])}</button>`)
+    .join("");
+  const matching = all.filter((deal) => state.dealKind === "all" || deal.kind === state.dealKind);
+  const visible = state.view === "overview" ? matching.slice(0, 8) : matching;
+  $("dealsCount").textContent = visible.length < matching.length ? `${visible.length} of ${matching.length} deals` : `${matching.length} deals`;
+  $("dealsList").innerHTML = visible
+    .map((deal) => {
+      const terms = [deal.amount, deal.valuation ? `${deal.valuation} valuation` : "", deal.status].filter(Boolean).join(" · ");
+      const onMap = deal.entity && entries.some((item) => item.id === deal.entity);
+      const target = onMap ? `<button class="inline-entry" type="button" data-entry-id="${escapeHtml(deal.entity)}">${escapeHtml(deal.target)}</button>` : /^https:\/\//.test(deal.target_url || "") ? `<a class="deal-target" href="${escapeHtml(deal.target_url)}" target="_blank" rel="noreferrer">${escapeHtml(deal.target)}</a>` : `<span class="inline-name">${escapeHtml(deal.target)}</span>`;
+      return `
+      <li class="launch-row">
+        <time datetime="${escapeHtml(deal.date)}">${escapeHtml(deal.date)}</time>
+        <span class="launch-kind launch-kind--${escapeHtml(deal.kind)}">${escapeHtml(DEAL_KINDS[deal.kind] || deal.kind)}</span>
+        <div>
+          <strong>${target}</strong>${deal.startup ? ` <span class="deal-startup">startup</span>` : ""}
+          <p>${escapeHtml([dealParties(deal), terms].filter(Boolean).join(". "))}</p>
+          ${deal.note ? `<p>${escapeHtml(deal.note)}</p>` : ""}
+          ${/^https:\/\//.test(deal.url || "") ? `<a href="${escapeHtml(deal.url)}" target="_blank" rel="noreferrer">${escapeHtml(deal.provenance || "source")}</a>` : ""}
+        </div>
+      </li>`;
+    })
+    .join("");
 }
 
 function renderPrimeBrokerage() {
@@ -1169,6 +1222,8 @@ function renderAnalysis() {
   renderDiscovery();
   renderLaunchTracker();
   renderNoGo();
+  renderEconomicOverlay();
+  renderDeals();
 }
 
 function collectLiterature() {
@@ -1374,6 +1429,12 @@ function toggleSet(set, key) {
 }
 
 function bindEvents() {
+  $("dealsFilter").addEventListener("click", (event) => {
+    const button = event.target.closest("[data-deal-kind]");
+    if (!button) return;
+    state.dealKind = button.dataset.dealKind;
+    renderDeals();
+  });
   $("mapSwitcher").addEventListener("click", (event) => {
     const button = event.target.closest("[data-map-key]");
     if (!button || button.dataset.mapKey === state.map) return;

@@ -23,9 +23,15 @@ def proposal(**overrides):
     return {**base, **overrides}
 
 
-def judge(prop, *, page=PAGE, entries=None, events=None, map_key="compute"):
+def judge(prop, *, page=PAGE, entries=None, events=None, deals=None, map_key="compute"):
     return gate.evaluate(prop, map_key=map_key, entries=entries if entries is not None else [copy.deepcopy(ACME)], taxonomy=TAXONOMY,
-                         events=events or [], page_text=page, today=TODAY)
+                         events=events or [], deals=deals, page_text=page, today=TODAY)
+
+
+def deal_proposal(**overrides):
+    deal = {"date": "2026-11-20", "kind": "acquisition", "target": "Acme Compute", "counterparty": "Globex Corporation", "amount": "", "valuation": "",
+            "status": "closed", "startup": True, **overrides.pop("deal", {})}
+    return proposal(decision="add_deal", new_status="", deal=deal, **overrides)
 
 
 class SourceRules(unittest.TestCase):
@@ -226,6 +232,30 @@ class Helpers(unittest.TestCase):
 
     def test_different_wording_is_not_a_match(self):
         self.assertFalse(gate.quote_supported("Acme Compute was bought by Globex Corporation", PAGE))
+
+    def test_deal_on_the_targets_own_site_publishes(self):
+        verdict = judge(deal_proposal(), map_key="ai")
+        self.assertEqual(verdict.tier, gate.AUTO)
+        deals = []
+        gate.apply_op(verdict.op, entries=[], events=[], deals=deals)
+        self.assertEqual([(d["target"], d["kind"], d["counterparty"], d["entity"], d["date"]) for d in deals],
+                         [("Acme Compute", "acquisition", "Globex Corporation", "acme", "2026-11-20")])
+
+    def test_deal_for_an_unlisted_target_needs_a_registry_or_wire_source(self):
+        page = "Nimbus Labs has been acquired by Globex Corporation in an all-cash deal."
+        unlisted = dict(entry_id="", source_quote="Nimbus Labs has been acquired by Globex Corporation", deal={"target": "Nimbus Labs"})
+        self.assertEqual(judge(deal_proposal(source_url="https://nimbus.example/news", **copy.deepcopy(unlisted)), page=page).tier, gate.REVIEW)
+        self.assertEqual(judge(deal_proposal(source_url="https://www.businesswire.com/news/nimbus", **copy.deepcopy(unlisted)), page=page).tier, gate.AUTO)
+
+    def test_deal_already_tracked_is_skipped(self):
+        tracked = [{"date": "2026-11-18", "kind": "acquisition", "target": "Acme Compute", "url": "https://globex.example/news"}]
+        self.assertEqual(judge(deal_proposal(), deals=tracked).tier, gate.SKIP)
+        self.assertEqual(judge(deal_proposal(deal={"kind": "raise"}), deals=tracked).tier, gate.AUTO)
+
+    def test_old_or_malformed_deal_does_not_publish(self):
+        self.assertEqual(judge(deal_proposal(deal={"date": "2026-08-01"})).tier, gate.REVIEW)
+        self.assertEqual(judge(deal_proposal(deal={"kind": "merger"})).tier, gate.SKIP)
+        self.assertEqual(judge(deal_proposal(deal={"date": "last week"})).tier, gate.SKIP)
 
     def test_clip_keeps_whole_sentences(self):
         text = "Runpod launched Hybrid Cloud. Teams can run workloads on GPUs they already own. When those are full, work falls back to Runpod."

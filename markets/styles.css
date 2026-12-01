@@ -1595,6 +1595,52 @@ button.cell:active {
 .launch-kind--contract,
 .launch-kind--financing { color: var(--warning); }
 
+.launch-kind--acquisition { color: var(--danger); }
+.launch-kind--raise,
+.launch-kind--ipo { color: var(--patina); }
+.launch-kind--debt { color: var(--warning); }
+
+.deal-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--space-3);
+}
+
+.deal-filter button {
+  min-height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+  padding: 4px 12px;
+  background: transparent;
+  color: var(--text-soft);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.deal-filter button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.deal-startup {
+  margin-left: 4px;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+
+.launch-row .deal-target {
+  font-size: inherit;
+  color: inherit;
+}
+
+.status-chip--limited {
+  border-style: dashed;
+  color: var(--text-faint);
+}
+
 .launch-watch {
   margin-top: var(--space-4);
   border-top: 1px solid var(--rule);

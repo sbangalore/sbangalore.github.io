@@ -31,7 +31,7 @@ Every Monday the workflow collects leads, then `scripts/review_atlas_candidates.
 
 | Outcome | When | Result |
 |---|---|---|
-| Published | A status change, rename, moved homepage, one-sentence note, new entry or compute launch-tracker event, where the cited page is the company's own domain or a primary registry (SEC, CFTC, Federal Register, BIS, the main wire services, GitHub, YC), the gate fetched that page itself, and the quoted passage and the entity's name are both on it. | Merged to `master` in a PR titled "Verified atlas updates". |
+| Published | A status change, rename, moved homepage, one-sentence note, new entry, compute launch-tracker event, or deal (an acquisition, funding round, IPO or debt financing from the last 60 days), where the cited page is the company's own domain or a primary registry (SEC, CFTC, Federal Register, BIS, the main wire services, GitHub, YC), the gate fetched that page itself, and the quoted passage and the entity's name are both on it. | Merged to `master` in a PR titled "Verified atlas updates". |
 | Waits for review | The same kinds of edit when any check fails, anything over the per-run caps (12 changes, 3 new entries), and every judgment call: scores, verdicts, opportunity write-ups. | Draft PR "Atlas edits waiting for review". Unmerged items expire after 28 days. |
 | Dropped | Unknown entries, values outside the taxonomy, duplicates. | Logged in `.atlas/review_log.json`. |
 
@@ -48,3 +48,5 @@ Sources with `kind: "page_watch"` hash the visible text of a page (for example, 
 ## Compute lane
 
 The compute map (`?map=compute`) has its own lane: exchange, regulator and provider feeds, OpenAlex, orchestration releases, and page watches on reservation and resale terms. Its analysis sections (lifecycle, capability matrix, prime-brokerage test, missing capabilities, launch tracker, discovery questions, decision record) live in `markets/data/compute/analysis.json`.
+
+Each map's deal monitor lives under `deals` in `markets/data/<map>/analysis.json`. A deal whose target is not on the map publishes on its own only from a registry or wire release; otherwise it waits for review. The AI map's economic overlay is in the same file and is a stated judgement, not sourced data.
