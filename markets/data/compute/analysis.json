@@ -1693,7 +1693,7 @@
       {
         "date": "2026-12-01",
         "kind": "access",
-        "summary": "AWS made its NVIDIA Rubin-based EC2 P7-VeraRubin UltraServers (72 Rubin GPUs in one NVLink domain, US East N.",
+        "summary": "AWS made its NVIDIA Rubin-based EC2 P7-VeraRubin UltraServers and P7-Rubin instances generally available, including through EC2 Capacity Blocks for ML.",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
         "provenance": "Read",
         "entity": "aws-capacity-blocks"
