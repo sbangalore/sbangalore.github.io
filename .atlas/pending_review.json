@@ -1,0 +1,46 @@
+[
+  {
+    "key": "recheck:ai:cursor",
+    "queued_at": "2026-12-01",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "cursor",
+      "fields": {
+        "status": "acquired",
+        "name": "Grok Build",
+        "note": "SpaceX completed its acquisition of Cursor in August 2026, and on 30 Nov 2026 Cursor was renamed Grok Build, becoming the Grok Build desktop app."
+      },
+      "source": {
+        "title": "Cursor is now Grok Build | Grok",
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    }
+  },
+  {
+    "key": "recheck:ai:intrinsic",
+    "queued_at": "2026-12-01",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "intrinsic",
+      "fields": {
+        "note": "On Feb 25, 2026, Intrinsic moved out of Alphabet's Other Bets and into Google. It still operates under the Intrinsic name at intrinsic.ai."
+      },
+      "source": {
+        "title": "Intrinsic is joining Google to accelerate the future of physical AI.",
+        "url": "https://blog.google/alphabet/intrinsic-joins-google/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    }
+  }
+]

@@ -1,35 +1,13 @@
 {
-  "candidate_count": 2,
+  "candidate_count": 12,
   "candidates": [
     {
       "authority": "research",
-      "candidate_id": "atlas-9bd6202bed244e0a",
+      "candidate_id": "atlas-e4487dfec6647e33",
       "lane": "ai",
       "matched_terms": [
         "inference",
-        "edge device"
-      ],
-      "promotion_policy": "corroborate",
-      "proposed_targets": [
-        "entries",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-07-10T04:00:00+00:00",
-      "review_status": "unreviewed",
-      "source_class": "research_index",
-      "source_id": "openalex-ai",
-      "source_name": "OpenAlex: AI systems research",
-      "title": "DynamiGraph: A Specialized, Runtime-Aware FPGA Overlay for Ultra Low-Latency GNN Inference on Edge Devices",
-      "url": "https://doi.org/10.3390/mi17070824"
-    },
-    {
-      "authority": "research",
-      "candidate_id": "atlas-6ed0d808c1f09242",
-      "lane": "ai",
-      "matched_terms": [
-        "serving",
+        "on-device",
         "agent"
       ],
       "promotion_policy": "corroborate",
@@ -39,16 +17,269 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-07-09T04:00:00+00:00",
+      "published_at": "2027-04-10T00:00:00+00:00",
       "review_status": "unreviewed",
       "source_class": "research_index",
       "source_id": "openalex-ai",
       "source_name": "OpenAlex: AI systems research",
-      "title": "SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling",
-      "url": "https://arxiv.org/abs/2607.08565"
+      "title": "EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures",
+      "url": "https://doi.org/10.1145/3845814.3850072"
+    },
+    {
+      "authority": "research",
+      "candidate_id": "atlas-9e60f419aa841d59",
+      "lane": "ai",
+      "matched_terms": [
+        "agent",
+        "benchmark"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "research_index",
+      "source_id": "openalex-ai",
+      "source_name": "OpenAlex: AI systems research",
+      "title": "ArabAgentHallu: Towards Benchmarking Hallucination Judgment and Attribution in Arabic LLM Based Agents",
+      "url": "https://doi.org/10.22266/ijies2026.1231.45"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-f06b517716296f14",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-01T16:45:06+00:00",
+      "review_status": "unreviewed",
+      "source_class": "trade_press",
+      "source_id": "dcd-news",
+      "source_name": "DatacenterDynamics news",
+      "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-354ddf5f31beb014",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-01T16:38:46+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Runpod Hybrid Cloud: All your AI compute on one control plane",
+      "url": "https://www.runpod.io/blog/runpod-hybrid-cloud"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-0b09389457b2013d",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-25T05:22:18+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "How to Choose a Cloud GPU for Deep Learning (Ultimate Guide)",
+      "url": "https://www.runpod.io/blog/choose-cloud-gpu-deep-learning"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-bd065fbc10da4ca8",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-24T14:20:02+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Serverless GPU benchmarks: cold starts and cost per token",
+      "url": "https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-5ab702af5a01c928",
+      "lane": "finance",
+      "matched_terms": [
+        "event contract"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-23T21:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "regulator",
+      "source_id": "cftc-press-releases",
+      "source_name": "Commodity Futures Trading Commission",
+      "title": "CFTC Publishes Final Rule Concerning Data Reporting Requirements for Certain Event Contracts",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9330-26"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-e30cd2972c7cc4f2",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu",
+        "gpu cloud"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-23T00:32:21+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Streamline GPU Cloud Management with Runpod\u2019s New REST API",
+      "url": "https://www.runpod.io/blog/runpod-rest-api-gpu-management"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-7689bb5ccc1e02b7",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-17T22:44:11+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "GPU Memory Math: Sizing VRAM for Full-Parameter Tuning",
+      "url": "https://www.runpod.io/blog/gpu-memory-math-tuning-sizing"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-0bf2f07d9ee2bec8",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-17T22:44:11+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "The GPU Supply Supercycle: What AI Builders Need to Know",
+      "url": "https://www.runpod.io/blog/the-gpu-supply-supercycle-is-here"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-087a87154db5e575",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-17T22:44:11+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Runpod Slashes GPU Prices: More Power, Less Cost for AI Builders",
+      "url": "https://www.runpod.io/blog/runpod-slashes-gpu-prices-more-power-less-cost-for-ai-builders"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-2575b658d207c9a2",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-11-17T22:44:11+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "How a Solo Dev Built an AI for Dads, No GPU, No Team, Just $5",
+      "url": "https://www.runpod.io/blog/solo-dev-ai-for-dads-runpod"
     }
   ],
-  "generated_at": "2026-07-15T05:26:57.972083+00:00",
+  "generated_at": "2026-12-01T18:15:47.614394+00:00",
   "publication_rule": "Collectors create evidence candidates only. Public atlas claims require review and a separate commit.",
   "schema_version": 1,
   "source_runs": [
@@ -68,7 +299,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "cftc-press-releases",
       "status": "ok"
     },
@@ -79,7 +310,98 @@
     },
     {
       "candidate_count": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "source_id": "github-onnx-runtime",
+      "status": "error"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "cftc-press-compute",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "nodal-exchange-news",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "sfcompute-news",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 8,
+      "source_id": "runpod-blog",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "semianalysis-feed",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 1,
+      "source_id": "dcd-news",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "openalex-compute",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "github-skypilot",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "github-dstack",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-aws-ri-marketplace",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-aws-capacity-blocks",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-azure-reservation-exchange",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-gcp-cud",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-sfcompute-terms",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-coreweave-terms",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-nebius-agreement",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-lambda-terms",
+      "status": "ok"
+    },
+    {
+      "candidate_count": 0,
+      "source_id": "watch-ornn-index-docs",
       "status": "ok"
     },
     {
