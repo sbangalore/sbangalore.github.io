@@ -1,6 +1,6 @@
 # Markets atlas sourcing
 
-The atlas is a reviewed market map, not a live news feed. Automated collectors write only to `.atlas/candidate_inbox.json`; that file is not loaded by the site.
+The atlas is a reviewed market map, not a live news feed. Collectors write leads to `.atlas/candidate_inbox.json`, which the site does not load. A weekly reviewer publishes narrowly defined factual changes on its own and queues everything else for a human.
 
 ## Evidence hierarchy
 
@@ -23,7 +23,21 @@ Every new or materially changed public claim should include:
 
 Entity facts should be supported by primary evidence. Literature signals should link to the paper. Market-structure scores and unbuilt opportunities require at least one primary or research source plus an explicit explanation of the inference.
 
-The source registry is [`sources.json`](sources.json). It defines collection endpoints, product lanes, authority, and promotion policy. The Monday workflow opens or updates a review PR; publication remains a separate decision.
+The source registry is [`sources.json`](sources.json). It defines collection endpoints, product lanes, authority, and promotion policy.
+
+## Weekly review
+
+Every Monday the workflow collects leads, then `scripts/review_atlas_candidates.py` has Claude check each new lead and the 20 least recently verified entries against the open web. Claude only proposes. `scripts/atlas_gate.py` decides what happens to each proposal:
+
+| Outcome | When | Result |
+|---|---|---|
+| Published | A status change, rename, moved homepage, one-sentence note, new entry or compute launch-tracker event, where the cited page is the company's own domain or a primary registry (SEC, CFTC, Federal Register, BIS, the main wire services, GitHub, YC), the gate fetched that page itself, and the quoted passage and the entity's name are both on it. | Merged to `master` in a PR titled "Verified atlas updates". |
+| Waits for review | The same kinds of edit when any check fails, anything over the per-run caps (12 changes, 3 new entries), and every judgment call: scores, verdicts, opportunity write-ups. | Draft PR "Atlas edits waiting for review". Unmerged items expire after 28 days. |
+| Dropped | Unknown entries, values outside the taxonomy, duplicates. | Logged in `.atlas/review_log.json`. |
+
+Automated edits never touch descriptions, segments, layers, scores, the research ledger or the opportunity lists. Each one stamps `verified_at` and appends its source. Entries added automatically carry `"is_new": true`.
+
+Controls: repository variable `ATLAS_AUTO_MERGE=false` leaves the weekly PR open instead of merging it. `ATLAS_MAX_LEADS`, `ATLAS_RECHECK`, `ATLAS_MAX_AUTO` and `ATLAS_MAX_NEW` change the limits. Without the `ANTHROPIC_API_KEY` secret the review step is skipped and only collection runs.
 
 ## Page watches
 
