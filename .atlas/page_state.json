@@ -1,0 +1,38 @@
+{
+  "watch-aws-capacity-blocks": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "3672cb62737580c4b801df75a4a0c2020e8383f7bc09943c79d0086a3e4c0f0f"
+  },
+  "watch-aws-ri-marketplace": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "8e1a7b49a7b31dd89507ef51c19ee7a2903e727fb214d97441f366e572a7e4c2"
+  },
+  "watch-azure-reservation-exchange": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "3c817a84b438b1f5c89fb2195ef0735a53f65efdb1c61635914348759b791216"
+  },
+  "watch-coreweave-terms": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "782695e0b96fa926ded492a1d151c2271476eabfe94844a4fc04ccba833b23cd"
+  },
+  "watch-gcp-cud": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "7c34880ab18a49e7cee9d0ce961fbccc584a5a6a0c9686e7c11939a807b0c187"
+  },
+  "watch-lambda-terms": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "48ea23be0ace8ffc1f866f13ccd40e8c4d0fd8d42efcd681cf91d8e04ccb207b"
+  },
+  "watch-nebius-agreement": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "264e51a7295c37bf8a9add80d67e5c15c6e7094fb3b221b682814c28a223b2ff"
+  },
+  "watch-ornn-index-docs": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "d901fa894256ef906396fd112671eb708e900c1d014eaccc3298d40bc920c6b3"
+  },
+  "watch-sfcompute-terms": {
+    "observed_at": "2026-12-01T18:15:47.614394+00:00",
+    "sha256": "cbc890119ef24be620d6117d92cf02496f11787266601b961b944cb614d810f5"
+  }
+}

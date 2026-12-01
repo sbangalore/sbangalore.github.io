@@ -66,6 +66,15 @@
       "ambient scribe",
       "clinical documentation",
       "ehr"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Enterprise-Grade Clinical AI for Healthcare | Abridge — Abridge",
+        "url": "https://www.abridge.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -100,6 +109,16 @@
       "digit",
       "warehouse robots",
       "humanoid labor"
+    ],
+    "notes": "[2026-12-01] Agility Robotics went public on Nasdaq (ticker AGLT) on November 5, 2026, after completing a business combination with Churchill Capital Corp XI, which raised about $465 million in gross capital.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Agility Becomes First U.S. Publicly Listed Pure-Play Humanoid Robotics Company, Begins Trading Today on Nasdaq as AGLT |",
+        "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -239,6 +258,15 @@
       "autonomous trucking",
       "freight",
       "aurora driver"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Aurora: Self-driving. Game-changing.",
+        "url": "https://aurora.tech",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -306,6 +334,15 @@
       "autonomous construction",
       "heavy equipment",
       "solar construction"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Built Robotics – Physical AI for Construction",
+        "url": "https://www.builtrobotics.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -369,7 +406,17 @@
       "assistants",
       "workflows"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] On May 18, 2026, Dust announced a $40M Series B with Abstract, Sequoia, Snowflake Ventures and Datadog.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Dust raises $40M Series B to scale multiplayer AI for human-agent collaboration",
+        "url": "https://dust.tt/blog/series-b-multiplayer-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "exyn",
@@ -404,6 +451,15 @@
       "gps-denied autonomy",
       "3d mapping",
       "mining inspection"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Autonomous Robotic Mapping | Exyn",
+        "url": "https://www.exyn.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -511,6 +567,15 @@
       "finance ai",
       "document intelligence",
       "investment research"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Hebbia | AI built for the rigor of finance",
+        "url": "https://www.hebbia.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -580,6 +645,15 @@
       "equity research",
       "filings",
       "market intelligence"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Hudson Labs | AI Equity Research & SEC Filing Analysis",
+        "url": "https://www.hudson-labs.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -646,12 +720,21 @@
       "evtol",
       "air taxi",
       "advanced air mobility"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Joby Aviation",
+        "url": "https://www.jobyaviation.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
     "id": "langgraph-platform",
-    "name": "LangGraph Platform",
-    "url": "https://www.langchain.com/langgraph",
+    "name": "LangSmith Agent Server",
+    "url": "https://www.langchain.com/langsmith/agent-server",
     "blurb": "Deployment and runtime layer for long-running, stateful agent graphs.",
     "segment": "app_infra",
     "layers": [
@@ -678,7 +761,17 @@
       "deployment",
       "graphs"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] Formerly LangGraph Platform. LangChain's agent deployment runtime, first called LangGraph Platform and later LangSmith Deployment, was renamed LangSmith Agent Server in November 2026.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "LangSmith: Runtime for Production AI Agents",
+        "url": "https://www.langchain.com/langsmith/agent-server",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "merlin",

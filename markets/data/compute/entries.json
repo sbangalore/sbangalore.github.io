@@ -663,10 +663,53 @@
         "url": "https://www.runpod.io/legal/terms-of-service",
         "provenance": "read",
         "observed_date": "2026-12-01"
+      },
+      {
+        "title": "How to Choose a Cloud GPU for Deep Learning (Ultimate Guide)",
+        "url": "https://www.runpod.io/blog/choose-cloud-gpu-deep-learning",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Serverless GPU benchmarks: cold starts and cost per token",
+        "url": "https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Streamline GPU Cloud Management with Runpod’s New REST API",
+        "url": "https://www.runpod.io/blog/runpod-rest-api-gpu-management",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "GPU Memory Math: Sizing VRAM for Full-Parameter Tuning",
+        "url": "https://www.runpod.io/blog/gpu-memory-math-tuning-sizing",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "The GPU Supply Supercycle: What AI Builders Need to Know",
+        "url": "https://www.runpod.io/blog/the-gpu-supply-supercycle-is-here",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Runpod Slashes GPU Prices: More Power, Less Cost for AI Builders",
+        "url": "https://www.runpod.io/blog/runpod-slashes-gpu-prices-more-power-less-cost-for-ai-builders",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      },
+      {
+        "title": "How a Solo Dev Built an AI for Dads, No GPU, No Team, Just $5",
+        "url": "https://www.runpod.io/blog/solo-dev-ai-for-dads-runpod",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
       }
     ],
     "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms prohibit reselling purchased credits without consent.",
-    "country": "US"
+    "country": "US",
+    "verified_at": "2026-12-01"
   },
   {
     "id": "together-ai",

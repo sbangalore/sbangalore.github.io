@@ -1681,6 +1681,14 @@
         "url": "https://hyperliquidguide.com/markets/xyz/h100",
         "provenance": "Reported",
         "entity": "hip3-h100-perp"
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "launch",
+        "summary": "Runpod launched Runpod Hybrid Cloud. Teams can use Runpod's console, CLI, API or MCP server to run workloads on GPUs they already own or rent in any cloud or data center. When those machines are full, workloads can fall back to Runpod's clo",
+        "url": "https://www.runpod.io/blog/runpod-hybrid-cloud",
+        "provenance": "Read",
+        "entity": "runpod"
       }
     ],
     "watchlist": [
