@@ -52,6 +52,18 @@ def _name_token(name: str) -> str:
     return _norm(re.sub(r"\(.*?\)", "", name)).split(" ")[0]
 
 
+def clip(text: str, limit: int) -> str:
+    """Shorten to whole sentences within the limit, or to whole words with an ellipsis."""
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    head = text[:limit]
+    end = max(head.rfind(". "), head.rfind("! "), head.rfind("? "))
+    if end >= limit // 3:
+        return head[: end + 1]
+    return head[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def slugify(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
@@ -110,7 +122,7 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
                 fields["url"] = url
             note = (proposal.get("note") or "").strip()
             if note:
-                fields["note"] = note[:MAX_NOTE]
+                fields["note"] = clip(note, MAX_NOTE)
             if not fields:
                 decision = "no_change"
         op = {"type": "update_entry" if decision == "update_entry" else "verify_entry", "map": map_key, "entry_id": entry["id"], "fields": fields, "source": source}
@@ -135,7 +147,7 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
         ) for value in values if value not in allowed]
         if bad:
             return Verdict(SKIP, ["not in taxonomy: " + ", ".join(bad)])
-        entry = {"id": entry_id, "name": name[:80], "url": url, "blurb": (new.get("blurb") or "").strip()[:MAX_BLURB], "segment": new["segment"],
+        entry = {"id": entry_id, "name": name[:80], "url": url, "blurb": clip(new.get("blurb") or "", MAX_BLURB), "segment": new["segment"],
                  "layers": new["layers"], "asset_classes": new["asset_classes"], "region": new["region"], "access": [], "cost_tier": "enterprise",
                  "status": "active", "tags": ["auto-added"], "is_new": True, "verified_at": today.isoformat(), "sources": [source]}
         if re.fullmatch(r"[A-Z]{2}", new.get("country") or ""):
@@ -156,7 +168,7 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
         if any(existing.get("url") == proposal.get("source_url") for existing in events):
             return Verdict(SKIP, ["event already tracked"])
         entity = by_id.get(proposal.get("entry_id") or "")
-        op = {"type": "add_event", "map": map_key, "event": {"date": when.isoformat(), "kind": event["kind"], "summary": (event.get("summary") or "").strip()[:MAX_NOTE],
+        op = {"type": "add_event", "map": map_key, "event": {"date": when.isoformat(), "kind": event["kind"], "summary": clip(event.get("summary") or "", MAX_NOTE),
               "url": proposal.get("source_url"), "provenance": "Read", "entity": entity["id"] if entity else None}}
         reasons = _source_checks(proposal, entity["name"] if entity else (event.get("summary") or " "), entity["url"] if entity else proposal.get("source_url", ""), page_text)
         if when > today or when < today - timedelta(days=EVENT_WINDOW_DAYS):

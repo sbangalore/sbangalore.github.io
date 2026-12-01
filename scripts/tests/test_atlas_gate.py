@@ -191,6 +191,14 @@ class Helpers(unittest.TestCase):
         self.assertEqual(gate.site("https://investors.coreweave.com/news/x"), "coreweave.com")
         self.assertEqual(gate.site("https://www.example.co.uk/a"), "example.co.uk")
 
+    def test_clip_keeps_whole_sentences(self):
+        text = "Runpod launched Hybrid Cloud. Teams can run workloads on GPUs they already own. When those are full, work falls back to Runpod."
+        self.assertEqual(gate.clip(text, 90), "Runpod launched Hybrid Cloud. Teams can run workloads on GPUs they already own.")
+        self.assertEqual(gate.clip("Short note.", 90), "Short note.")
+
+    def test_clip_never_cuts_a_word_in_half(self):
+        self.assertEqual(gate.clip("one two three four five six seven", 18), "one two three…")
+
     def test_quote_match_ignores_case_whitespace_and_curly_quotes(self):
         self.assertTrue(gate.quote_supported("the company’s  new   GPU cloud is live", "Today The Company's new GPU cloud is live."))
 
