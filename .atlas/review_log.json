@@ -15,14 +15,6 @@
     ],
     "op": null
   },
-  "recheck:ai:1x-technologies": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
   "recheck:ai:abridge": {
     "reviewed_at": "2026-12-01",
     "tier": "auto",
@@ -59,30 +51,6 @@
       }
     }
   },
-  "recheck:ai:ambience-healthcare": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
-  "recheck:ai:anduril": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
-  "recheck:ai:archer-aviation": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
   "recheck:ai:aurora": {
     "reviewed_at": "2026-12-01",
     "tier": "auto",
@@ -99,14 +67,6 @@
         "observed_date": "2026-12-01"
       }
     }
-  },
-  "recheck:ai:beta-technologies": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
   },
   "recheck:ai:built-robotics": {
     "reviewed_at": "2026-12-01",
@@ -184,22 +144,6 @@
       }
     }
   },
-  "recheck:ai:figure-ai": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
-  "recheck:ai:gecko-robotics": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
-  },
   "recheck:ai:hebbia": {
     "reviewed_at": "2026-12-01",
     "tier": "auto",
@@ -216,14 +160,6 @@
         "observed_date": "2026-12-01"
       }
     }
-  },
-  "recheck:ai:hippocratic-ai": {
-    "reviewed_at": "2026-12-01",
-    "tier": "skip",
-    "reasons": [
-      "quote not found in fetched source"
-    ],
-    "op": null
   },
   "recheck:ai:hudson-labs": {
     "reviewed_at": "2026-12-01",
