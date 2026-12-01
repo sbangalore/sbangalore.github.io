@@ -19,7 +19,9 @@ SOCIAL_HOSTS = {"x.com", "twitter.com", "reddit.com", "linkedin.com", "facebook.
 PRIMARY_HOSTS = {"sec.gov", "cftc.gov", "federalregister.gov", "bis.gov", "businesswire.com", "prnewswire.com", "globenewswire.com", "github.com", "ycombinator.com"}
 TWO_PART_SUFFIXES = {"co.uk", "com.au", "co.jp", "com.sg", "co.in", "com.br"}
 EVENT_KINDS = {"formation", "launch", "contract", "funding", "financing", "access", "regulatory"}
-MAX_NOTE, MAX_BLURB, MIN_QUOTE = 240, 260, 20
+DEAL_KINDS = {"acquisition", "raise", "ipo", "debt"}
+DEAL_STATUSES = {"announced", "closed", "pending"}
+MAX_NOTE, MAX_BLURB, MIN_QUOTE, MAX_DEAL_FIELD = 240, 260, 20, 120
 EVENT_WINDOW_DAYS = 60
 
 
@@ -120,7 +122,7 @@ def _keys(taxonomy: dict[str, Any], name: str) -> set[str]:
 
 
 def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, Any]], taxonomy: dict[str, Any],
-             events: list[dict[str, Any]], page_text: str | None, today: date) -> Verdict:
+             events: list[dict[str, Any]], page_text: str | None, today: date, deals: list[dict[str, Any]] | None = None) -> Verdict:
     decision = proposal.get("decision")
     by_id = {entry["id"]: entry for entry in entries}
     source = {"title": (proposal.get("source_title") or proposal.get("source_url") or "")[:120], "url": proposal.get("source_url"),
@@ -202,6 +204,30 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
             reasons.append("event date outside the recent window")
         return Verdict(REVIEW if reasons else AUTO, reasons, op)
 
+    if decision == "add_deal":
+        deal = proposal.get("deal") or {}
+        target = (deal.get("target") or "").strip()
+        try:
+            when = date.fromisoformat(deal.get("date") or "")
+        except ValueError:
+            return Verdict(SKIP, ["deal date is not ISO"])
+        if deal.get("kind") not in DEAL_KINDS or not target:
+            return Verdict(SKIP, ["deal needs a known kind and a target"])
+        if any(existing.get("url") == proposal.get("source_url") or (_norm(existing.get("target", "")), existing.get("kind")) == (_norm(target), deal["kind"])
+               and abs((date.fromisoformat(existing["date"]) - when).days) <= EVENT_WINDOW_DAYS for existing in deals or []):
+            return Verdict(SKIP, ["deal already tracked"])
+        entity = by_id.get(proposal.get("entry_id") or "")
+        text = lambda key: clip(deal.get(key) or "", MAX_DEAL_FIELD)
+        op = {"type": "add_deal", "map": map_key, "deal": {
+            "date": when.isoformat(), "kind": deal["kind"], "target": target[:80], "counterparty": text("counterparty"), "amount": text("amount"),
+            "valuation": text("valuation"), "status": deal.get("status") if deal.get("status") in DEAL_STATUSES else "announced", "startup": bool(deal.get("startup")),
+            "url": proposal.get("source_url"), "provenance": "Read", "entity": entity["id"] if entity else None}}
+        # A target that is not on the map has no known site, so only a registry or wire release can vouch for it.
+        reasons = _source_checks(proposal, target, entity["url"] if entity else "", page_text)
+        if when > today or when < today - timedelta(days=EVENT_WINDOW_DAYS):
+            reasons.append("deal date outside the recent window")
+        return Verdict(REVIEW if reasons else AUTO, reasons, op)
+
     return Verdict(SKIP, [f"unknown decision {decision!r}"])
 
 
@@ -219,9 +245,11 @@ def cap_auto(verdicts: list[Verdict], *, max_changes: int, max_new_entries: int)
         new_entries += is_new
 
 
-def apply_op(op: dict[str, Any], *, entries: list[dict[str, Any]], events: list[dict[str, Any]]) -> None:
+def apply_op(op: dict[str, Any], *, entries: list[dict[str, Any]], events: list[dict[str, Any]], deals: list[dict[str, Any]] | None = None) -> None:
     kind = op["type"]
-    if kind == "add_entry":
+    if kind == "add_deal":
+        deals.append(op["deal"])
+    elif kind == "add_entry":
         entries.append(op["entry"])
     elif kind == "add_event":
         events.append(op["event"])

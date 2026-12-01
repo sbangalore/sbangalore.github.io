@@ -1,0 +1,645 @@
+{
+  "status_levels": [
+    {
+      "key": "established",
+      "label": "Established",
+      "description": "Established mechanisms."
+    },
+    {
+      "key": "emerging",
+      "label": "Emerging",
+      "description": "Emerging or fragmented."
+    },
+    {
+      "key": "limited",
+      "label": "Limited",
+      "description": "Limited applicability or immature."
+    }
+  ],
+  "economic_overlay": {
+    "description": "A proposed qualitative overlay: eight economic functions read across six layers of the AI stack. The ratings are the author's judgement, not a verified census of competitors, and an empty or dashed cell is not evidence of unmet demand. Where the Compute Markets map holds sourced evidence for a cell, the note says what it found, including where it disagrees with the rating.",
+    "columns": [
+      {
+        "key": "hardware",
+        "label": "Hardware"
+      },
+      {
+        "key": "power_dc",
+        "label": "Power & DC"
+      },
+      {
+        "key": "compute",
+        "label": "Compute"
+      },
+      {
+        "key": "models",
+        "label": "Models"
+      },
+      {
+        "key": "agents",
+        "label": "Agents"
+      },
+      {
+        "key": "robotics",
+        "label": "Robotics"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Pricing & benchmarks",
+        "why": "A price both sides accept is the precondition for every later row.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "established",
+            "note": "The Compute Markets map is more cautious: Silicon Data, Ornn, Compute Desk and CF Benchmarks publish competing GPU-hour indices, and the listed futures they would settle had not launched as of 2026-12-01."
+          },
+          "models": {
+            "status": "emerging"
+          },
+          "agents": {
+            "status": "emerging"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Procurement",
+        "why": "How buyers find, compare and contract supply.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "established",
+            "note": "Aggregators consolidate sourcing and billing across providers; NVIDIA's Lepton competes as a supplier-run marketplace (Compute Markets map)."
+          },
+          "models": {
+            "status": "established"
+          },
+          "agents": {
+            "status": "emerging"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Secondary markets",
+        "why": "Whether a position can be resold once bought.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "emerging"
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Consistent with the Compute Markets map: resale exists at SF Compute and a few marketplaces, but most provider terms block transfer of reserved capacity."
+          },
+          "models": {
+            "status": "limited"
+          },
+          "agents": {
+            "status": "limited"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Financing",
+        "why": "Credit or leasing against the asset or the contract.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "The Compute Markets map splits this cell: supplier-side GPU- and contract-backed credit is active, with investment-grade financings since March 2026; buyer-side reservation financing is not offered."
+          },
+          "models": {
+            "status": "limited"
+          },
+          "agents": {
+            "status": "limited"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Risk transfer",
+        "why": "Insurance, guarantees or hedges that move a risk to someone else.",
+        "cells": {
+          "hardware": {
+            "status": "emerging"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Arbol launched index-settled GPU residual-value cover on 2026-11-19; delivery cover is absent (Compute Markets map)."
+          },
+          "models": {
+            "status": "limited"
+          },
+          "agents": {
+            "status": "limited"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Settlement & billing",
+        "why": "Metering, invoicing and payment for what was delivered.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "established"
+          },
+          "models": {
+            "status": "established"
+          },
+          "agents": {
+            "status": "emerging"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Performance certification",
+        "why": "Independent proof that what was delivered matches what was sold.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "The Compute Markets map lists settlement-grade delivery verification as an opening: no neutral tester's result is relied on by a lender, insurer or contract today."
+          },
+          "models": {
+            "status": "emerging"
+          },
+          "agents": {
+            "status": "emerging"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      },
+      {
+        "label": "Asset lifecycle",
+        "why": "Resale, redeployment and end-of-life value of the asset.",
+        "cells": {
+          "hardware": {
+            "status": "established"
+          },
+          "power_dc": {
+            "status": "established"
+          },
+          "compute": {
+            "status": "emerging"
+          },
+          "models": {
+            "status": "limited"
+          },
+          "agents": {
+            "status": "limited"
+          },
+          "robotics": {
+            "status": "emerging"
+          }
+        }
+      }
+    ]
+  },
+  "deals": {
+    "description": "Acquisitions and funding rounds announced since June 2026. Each one was read on the company's, acquirer's or investor's own page or in a regulatory filing. Amounts and valuations are as the source states them; a blank means the source does not say. This is not a complete list.",
+    "items": [
+      {
+        "date": "2026-11-23",
+        "kind": "raise",
+        "target": "Sierra",
+        "counterparty": "Greenoaks and Lightspeed Venture Partners",
+        "amount": "$1.75 billion Series F",
+        "valuation": "$30 billion",
+        "status": "announced",
+        "startup": true,
+        "url": "https://sierra.ai/blog/series-f-30b",
+        "provenance": "Read",
+        "entity": "sierra",
+        "target_url": "https://sierra.ai"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "acquisition",
+        "target": "Applied Compute",
+        "counterparty": "Palo Alto Networks",
+        "amount": "$4.5 billion, all stock",
+        "valuation": "",
+        "status": "pending",
+        "startup": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.appliedcompute.com"
+      },
+      {
+        "date": "2026-11-17",
+        "kind": "raise",
+        "target": "Isomorphic Labs",
+        "counterparty": "Greenoaks and Sequoia Capital",
+        "amount": "$5 billion Series C",
+        "valuation": "",
+        "status": "closed",
+        "startup": false,
+        "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+        "provenance": "Read",
+        "entity": "isomorphic-labs",
+        "target_url": "https://www.isomorphiclabs.com"
+      },
+      {
+        "date": "2026-11-13",
+        "kind": "raise",
+        "target": "LangChain",
+        "counterparty": "CapitalG",
+        "amount": "$300 million Series C",
+        "valuation": "$3 billion",
+        "status": "closed",
+        "startup": true,
+        "url": "https://www.langchain.com/blog/series-c",
+        "provenance": "Read",
+        "entity": "langgraph-platform",
+        "target_url": "https://www.langchain.com"
+      },
+      {
+        "date": "2026-11-05",
+        "kind": "acquisition",
+        "target": "Echodyne",
+        "counterparty": "Shield (formerly Shield AI)",
+        "amount": "$5.3 billion",
+        "valuation": "",
+        "status": "pending",
+        "startup": true,
+        "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.echodyne.com"
+      },
+      {
+        "date": "2026-11-05",
+        "kind": "raise",
+        "target": "Shield (formerly Shield AI)",
+        "counterparty": "Disruptive and Innovation X Capital; Blackstone funds; JPMorgan",
+        "amount": "$2.5 billion, including a $1 billion Series H",
+        "valuation": "$28.8 billion post-money",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.prnewswire.com/news-releases/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation-302930012.html",
+        "provenance": "Read",
+        "entity": "shield-ai",
+        "target_url": "https://shield.ai"
+      },
+      {
+        "date": "2026-11-05",
+        "kind": "raise",
+        "target": "Skydio",
+        "counterparty": "Axon",
+        "amount": "$1.2 billion",
+        "valuation": "$5.2 billion pre-money",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.axon.com/newsroom/press-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder",
+        "provenance": "Read",
+        "entity": "skydio",
+        "target_url": "https://www.skydio.com"
+      },
+      {
+        "date": "2026-11-04",
+        "kind": "acquisition",
+        "target": "Ada",
+        "counterparty": "Dialpad",
+        "amount": "Undisclosed",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.dialpad.com/press/dialpad-and-ada/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.ada.cx"
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "acquisition",
+        "target": "Fiddler AI",
+        "counterparty": "CrowdStrike",
+        "amount": "Undisclosed",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.fiddler.ai"
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "acquisition",
+        "target": "Dreadnode",
+        "counterparty": "CrowdStrike",
+        "amount": "Undisclosed",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://dreadnode.io"
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "raise",
+        "target": "fal",
+        "counterparty": "Bessemer Venture Partners",
+        "amount": "Series F, amount not stated",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.bvp.com/news/investing-in-fal-the-generative-media-company",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://fal.ai"
+      },
+      {
+        "date": "2026-11-02",
+        "kind": "acquisition",
+        "target": "Cresta",
+        "counterparty": "Salesforce",
+        "amount": "",
+        "valuation": "",
+        "status": "pending",
+        "startup": true,
+        "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://cresta.com"
+      },
+      {
+        "date": "2026-10-29",
+        "kind": "acquisition",
+        "target": "Daily (Pipecat)",
+        "counterparty": "Deepgram",
+        "amount": "",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.daily.co"
+      },
+      {
+        "date": "2026-10-26",
+        "kind": "acquisition",
+        "target": "NeuReality",
+        "counterparty": "Unconventional AI",
+        "amount": "",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://unconv.ai/blog/unconventional-ai-to-acquire-neureality/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.neureality.ai"
+      },
+      {
+        "date": "2026-10-23",
+        "kind": "raise",
+        "target": "Legora",
+        "counterparty": "Atreides Management",
+        "amount": "$550 million Series E",
+        "valuation": "$8.8 billion post-money",
+        "status": "announced",
+        "startup": true,
+        "url": "https://legora.com/blog/scaling-fast-built-to-last",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://legora.com"
+      },
+      {
+        "date": "2026-10-19",
+        "kind": "raise",
+        "target": "Tenstorrent",
+        "counterparty": "Trace Capital and Innovation X",
+        "amount": "$1.5 billion Series E",
+        "valuation": "$6.2 billion post-money",
+        "status": "closed",
+        "startup": true,
+        "url": "https://tenstorrent.com/en/newsroom/tenstorrent-announces-series-e",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://tenstorrent.com"
+      },
+      {
+        "date": "2026-09-22",
+        "kind": "acquisition",
+        "target": "RealSense",
+        "counterparty": "Cognex",
+        "amount": "",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://www.realsenseai.com"
+      },
+      {
+        "date": "2026-09-17",
+        "kind": "raise",
+        "target": "Crusoe",
+        "counterparty": "Atreides Management, Mubadala Capital and Valor Equity Partners",
+        "amount": "$3.9 billion Series F (initial closing)",
+        "valuation": "$30.9 billion post-money",
+        "status": "closed",
+        "startup": true,
+        "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+        "provenance": "Read",
+        "entity": "crusoe",
+        "target_url": "https://www.crusoe.ai"
+      },
+      {
+        "date": "2026-09-16",
+        "kind": "acquisition",
+        "target": "Aleph Alpha",
+        "counterparty": "Cohere",
+        "amount": "",
+        "valuation": "",
+        "status": "pending",
+        "startup": true,
+        "url": "https://www.prnewswire.com/news-releases/cohere-and-aleph-alpha-sign-agreement-to-become-the-first-transatlantic-sovereign-ai-solution-302880732.html",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://aleph-alpha.com"
+      },
+      {
+        "date": "2026-09-09",
+        "kind": "acquisition",
+        "target": "Alif Semiconductor",
+        "counterparty": "Analog Devices",
+        "amount": "$1.35 billion cash upfront",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/0000006281/000119312526385938/d924057dex991.htm",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://alifsemi.com"
+      },
+      {
+        "date": "2026-09-08",
+        "kind": "raise",
+        "target": "Mistral AI",
+        "counterparty": "Samsung Electronics; Scaleup Europe Fund and PSG Equity",
+        "amount": "€3 billion Series D",
+        "valuation": "More than €21 billion post-money",
+        "status": "closed",
+        "startup": true,
+        "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "provenance": "Read",
+        "entity": "mistral",
+        "target_url": "https://mistral.ai"
+      },
+      {
+        "date": "2026-08-17",
+        "kind": "raise",
+        "target": "Groq",
+        "counterparty": "Disruptive; planned participation from NVIDIA",
+        "amount": "$350 million Series A",
+        "valuation": "$3.5 billion",
+        "status": "announced",
+        "startup": true,
+        "url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+        "provenance": "Read",
+        "entity": "groq",
+        "target_url": "https://groq.com"
+      },
+      {
+        "date": "2026-08-14",
+        "kind": "acquisition",
+        "target": "Cursor (Anysphere)",
+        "counterparty": "SpaceX",
+        "amount": "All stock",
+        "valuation": "$60.0 billion implied equity value",
+        "status": "closed",
+        "startup": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+        "provenance": "Read",
+        "entity": "cursor",
+        "target_url": "https://cursor.com"
+      },
+      {
+        "date": "2026-08-13",
+        "kind": "acquisition",
+        "target": "Arize AI",
+        "counterparty": "Dynatrace",
+        "amount": "$915 million",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://arize.com"
+      },
+      {
+        "date": "2026-08-10",
+        "kind": "acquisition",
+        "target": "Wisk Aero",
+        "counterparty": "Archer Aviation (seller: Boeing)",
+        "amount": "",
+        "valuation": "",
+        "status": "pending",
+        "startup": false,
+        "url": "https://wisk.aero/newsroom/archeracquireswisk",
+        "provenance": "Read",
+        "entity": "wisk",
+        "target_url": "https://wisk.aero"
+      },
+      {
+        "date": "2026-08-06",
+        "kind": "acquisition",
+        "target": "Taalas",
+        "counterparty": "AMD",
+        "amount": "",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://newsroom.amd.com/news/amd-acquires-taalas-ai-inference/",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://taalas.com"
+      },
+      {
+        "date": "2026-07-24",
+        "kind": "acquisition",
+        "target": "Hailo",
+        "counterparty": "Microchip Technology",
+        "amount": "Undisclosed",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://ir.microchip.com/news-events/press-releases/detail/1406/microchip-technology-signs-definitive-agreement-to-acquire-hailo",
+        "provenance": "Read",
+        "entity": null,
+        "target_url": "https://hailo.ai"
+      },
+      {
+        "date": "2026-05-07",
+        "kind": "acquisition",
+        "target": "PathAI",
+        "counterparty": "Roche",
+        "amount": "$750 million upfront plus up to $300 million in milestones",
+        "valuation": "",
+        "status": "pending",
+        "startup": true,
+        "url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+        "provenance": "Read",
+        "entity": "pathai",
+        "target_url": "https://www.pathai.com"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "description": "Market-structure scores are directional 1-5 reads for market-map strategy: attractiveness and growth are better when higher; competition, resource intensity, and distribution difficulty are harder when higher.",
+  "description": "Market-structure scores are directional 1-5 reads for market-map strategy: attractiveness and growth are better when higher; competition, resource intensity, and distribution difficulty are harder when higher. Cards whose names start with a financial function were added on 2026-12-01: their facts are read from the linked primary sources, their scores and wedge lines are inferred, and a function appearing here is not evidence of unmet demand.",
   "markets": [
     {
       "key": "prediction_market_prime_brokerage",
@@ -807,6 +807,933 @@
           "private_alts"
         ]
       }
+    },
+    {
+      "key": "fn_clearing",
+      "name": "Clearing: infrastructure for new clearing requirements",
+      "stage": "mandate-created",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 4,
+      "supplier_power": 4,
+      "differentiation": 2,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "The SEC's Treasury clearing mandate takes effect on 31 December 2026 for cash trades and 30 June 2027 for repo, after a one-year extension. FICC was the only Treasury clearing house until ICE Clear Credit went live in February 2026, and CME has approval for a third. In the EU, the active account requirement has applied since June 2025, with first reports due 31 July 2026.",
+      "profit_wedge": "Inferred: the open work is access and connectivity for firms that have never cleared (onboarding, margin, reporting across more than one clearing house), not running a clearing house, which needs SEC registration.",
+      "who_pays": "dealers and their clients newly in scope",
+      "moat": "clearing-house membership and regulatory registration",
+      "against": "The mandate has already slipped a year, the SEC exempted some inter-affiliate and non-U.S. repo in October 2026, and a DTCC survey found only about a third of members expect to offer client clearing.",
+      "examples": [
+        "DTCC / FICC",
+        "ICE Clear Credit",
+        "CME Securities Clearing",
+        "LCH RepoClear",
+        "Eurex Clearing"
+      ],
+      "maps_to": {
+        "segment": "clearing_custody",
+        "layers": [
+          "infra_plumbing",
+          "connectivity_execution"
+        ],
+        "asset_classes": [
+          "rates_fixed_income"
+        ]
+      },
+      "sources": [
+        {
+          "title": "SEC extends Treasury clearing compliance dates (Federal Register)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-04/html/2025-03351.htm",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-03-04"
+        },
+        {
+          "title": "ICE Clear Credit's Treasury clearing service is live",
+          "url": "https://ir.theice.com/press/news-details/2026/ICE-Clear-Credits-Treasury-Clearing-Service-Receives-SEC-Approval-and-is-Now-Operationally-Live/default.aspx",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-02-03"
+        },
+        {
+          "title": "CME Group: regulatory approval of new securities clearing house (issuer release)",
+          "url": "https://www.prnewswire.com/news-releases/cme-group-announces-regulatory-approval-of-new-securities-clearing-house-302630565.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-12-02"
+        },
+        {
+          "title": "ESMA: first Active Account Requirement reports due 31 July 2026",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-releases-reporting-templates-and-instructions-active-account-requirement",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-04-13"
+        },
+        {
+          "title": "SEC exempts certain inter-affiliate and non-U.S. repo from Treasury clearing",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-30"
+        },
+        {
+          "title": "DTCC survey: a third of members expect to offer client clearing",
+          "url": "https://www.dtcc.com/news/2026/july/27/dtcc-survey-firms-progress-toward-us-treasury-clearing-deadline",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-27"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_collateral",
+      "name": "Collateral: eligibility, allocation and mobility across institutions",
+      "stage": "incumbent-led tokenization",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 4,
+      "supplier_power": 4,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Rules on what counts as collateral are changing. CFTC staff issued tokenized-collateral guidance in December 2025 and extended it in 2026. The Eurosystem has accepted assets issued in central securities depositories on distributed ledgers since 30 March 2026. DTCC ran production trades with tokenized securities, including a collateral pledge, in July 2026.",
+      "profit_wedge": "Inferred: each regulator and venue now publishes its own eligibility and haircut terms for tokenized assets, so the gap is a neutral record of what is eligible where and tooling to move it, not another ledger.",
+      "who_pays": "banks, dealers and clearing members",
+      "moat": "custody of the assets and a depository's network",
+      "against": "The ECB says assets issued entirely on-chain are not yet eligible, the US opening is a staff no-action position for registered firms, and ESMA described take-up of the EU's ledger pilot regime as initially limited.",
+      "examples": [
+        "DTCC Collateral AppChain",
+        "Euroclear Collateral Highway",
+        "HQLAx",
+        "Kinexys Tokenized Collateral Network"
+      ],
+      "maps_to": {
+        "segment": "clearing_custody",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "rates_fixed_income",
+          "multi_asset"
+        ]
+      },
+      "sources": [
+        {
+          "title": "CFTC launches tokenized collateral pilot and guidance",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9146-25",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-12-08"
+        },
+        {
+          "title": "ECB to accept DLT-based assets as Eurosystem collateral",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260127_1~a946167ce1.en.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-01-27"
+        },
+        {
+          "title": "DTCC processes US trades using DTC-tokenized assets",
+          "url": "https://www.dtcc.com/press-releases/2026/dtcc-turns-tokenization-into-reality",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-15"
+        },
+        {
+          "title": "CFTC staff updates tokenized collateral FAQs",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9303-26",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-09-24"
+        },
+        {
+          "title": "ESMA: DLT Pilot Regime saw limited initial uptake",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-suggests-amendments-dlt-pilot-regime-make-it-permanent",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-06-25"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_settlement",
+      "name": "Settlement: coordinating transactions across incompatible rails",
+      "stage": "incumbent-coordinated",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 4,
+      "supplier_power": 5,
+      "differentiation": 3,
+      "distribution_difficulty": 5,
+      "profitability_path": 2,
+      "tam_per_winner": 4,
+      "summary": "The EU moves to next-day settlement on 11 October 2027, and the UK regulator expects firms to be ready to test by the end of 2026. BIS Project Agorá showed atomic cross-border settlement with tokenized central-bank reserves and bank deposits and is moving to real-value testing. Swift's shared ledger for tokenized deposits reached initial use with 17 banks in July 2026, and the first federal stablecoin rule takes effect on 18 January 2027.",
+      "profit_wedge": "Inferred: more rails now run side by side (card, wire, instant, deposit token, stablecoin), so the work is coordination between them. The parties best placed to do it are the networks that already connect the banks.",
+      "who_pays": "banks and payment firms",
+      "moat": "network membership and licences",
+      "against": "Swift's ledger leaves final settlement on existing systems, the BIS says Agorá still needs legal and operational work in each jurisdiction, and stablecoin issuance needs a licence.",
+      "examples": [
+        "Swift",
+        "The Clearing House RTP",
+        "FedNow",
+        "Partior"
+      ],
+      "maps_to": {
+        "segment": "payments_settlement",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "payments_fx_settlement",
+          "stablecoins"
+        ]
+      },
+      "sources": [
+        {
+          "title": "ESMA: EU switches to T+1 settlement on 11 October 2027",
+          "url": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-16"
+        },
+        {
+          "title": "BIS: Project Agorá moves to real-value testing",
+          "url": "https://www.bis.org/press/p260527.htm",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-27"
+        },
+        {
+          "title": "Swift's blockchain ledger ready for initial use with 17 banks",
+          "url": "https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-09"
+        },
+        {
+          "title": "OCC final rule implementing the GENIUS Act",
+          "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-21"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_treasury",
+      "name": "Treasury: continuous liquidity and funding optimization",
+      "stage": "early, rail-dependent",
+      "attractiveness": 3,
+      "growth": 3,
+      "competition": 4,
+      "resource_intensity": 3,
+      "buyer_power": 3,
+      "supplier_power": 4,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Dollar rails are extending their hours and limits. The Federal Reserve decided in October 2025 to run Fedwire Sunday to Friday, FedNow's transaction limit rose to $10 million, J.P. Morgan's deposit token went live on a second public chain in October 2026, and its asset manager launched a second tokenized money market fund in May 2026.",
+      "profit_wedge": "Inferred: as cash can move outside banking hours, treasury software has to forecast and place it continuously. Existing treasury systems already market this, so a new entrant needs a wedge the incumbents' bank connections do not cover.",
+      "who_pays": "corporate treasurers and banks",
+      "moat": "bank connectivity and installed treasury systems",
+      "against": "The Fedwire change will not start before 2028 and stops short of seven days, and J.P. Morgan's own asset manager says tokenized money funds are still a small part of the market.",
+      "examples": [
+        "Kyriba",
+        "GTreasury",
+        "ION Treasury",
+        "Kinexys by J.P. Morgan"
+      ],
+      "maps_to": {
+        "segment": "payments_settlement",
+        "layers": [
+          "analytics_apps",
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "cash_money_markets",
+          "payments_fx_settlement"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Federal Reserve expands Fedwire Funds and NSS operating days",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20251009a.htm",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-10-09"
+        },
+        {
+          "title": "FedNow raises its transaction limit to $10 million",
+          "url": "https://frbservices.org/news/press-releases/090525-fednow-transaction-limit-increase",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-09-09"
+        },
+        {
+          "title": "J.P. Morgan: JPM Coin deposit token goes live on Ethereum",
+          "url": "https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-19"
+        },
+        {
+          "title": "J.P. Morgan Asset Management launches second tokenized money market fund",
+          "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-launches-second-tokenized-fund-on-ethereum/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-13"
+        },
+        {
+          "title": "J.P. Morgan Asset Management: tokenized money funds are still small",
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/unlock-liquidity-in-the-digital-age/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-03-20"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_private_credit",
+      "name": "Private credit: loan administration, monitoring and collateral valuation",
+      "stage": "pressure building, pre-mandate",
+      "attractiveness": 4,
+      "growth": 4,
+      "competition": 3,
+      "resource_intensity": 3,
+      "buyer_power": 3,
+      "supplier_power": 3,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Official bodies now name valuation and data gaps in private credit. The Federal Reserve reported rising redemption requests at semi-liquid private credit vehicles, with most managers capping them. The Financial Stability Board warned in May 2026 that valuation opacity can amplify stress. The Bank of England is running a stress exercise on private markets, and a proposed Labor Department rule would make valuation and liquidity explicit factors for 401(k) fiduciaries.",
+      "profit_wedge": "Inferred: loan agency, monitoring and independent marks are paid services today. A final retirement-plan rule or supervisory data demand would turn them into required infrastructure. Related card: Private-Asset Valuation & Mark Verification.",
+      "who_pays": "managers today; plan fiduciaries or regulators if rules harden",
+      "moat": "independence, loan-level data and lender relationships",
+      "against": "The Federal Reserve calls the redemption risk limited and manageable, the Labor Department rule is only proposed, and loan agency is consolidating under private-equity-backed firms such as GLAS.",
+      "examples": [
+        "Alter Domus",
+        "Kroll Agency and Trustee Services",
+        "GLAS",
+        "Allvue Systems"
+      ],
+      "maps_to": {
+        "segment": "lending_credit",
+        "layers": [
+          "infra_plumbing",
+          "analytics_apps"
+        ],
+        "asset_classes": [
+          "private_credit",
+          "private_alts"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Federal Reserve Financial Stability Report, May 2026: funding risks",
+          "url": "https://www.federalreserve.gov/publications/2026-may-financial-stability-report-funding-risks.htm",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-08"
+        },
+        {
+          "title": "FSB warns on private credit vulnerabilities",
+          "url": "https://www.fsb.org/2026/05/fsb-warns-on-private-credit-vulnerabilities/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-06"
+        },
+        {
+          "title": "Bank of England: private markets stress scenario published",
+          "url": "https://www.bankofengland.co.uk/financial-stability/boe-system-wide-exploratory-scenario-exercise/publication-of-the-stress-scenario-for-the-private-markets-system-wide-exploratory-scenario",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-06-19"
+        },
+        {
+          "title": "Department of Labor proposes rule on alternative investments in 401(k) plans",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20260330",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-03-30"
+        },
+        {
+          "title": "GLAS agrees to acquire LAS, its fourth acquisition",
+          "url": "https://glas.agency/2026/01/09/bringing-the-g-to-las-glas-signs-agreement-to-acquire-las/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-01-09"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_asset_servicing",
+      "name": "Asset servicing: programmable corporate actions and distributions",
+      "stage": "incumbent-led, rule pending",
+      "attractiveness": 3,
+      "growth": 3,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 4,
+      "supplier_power": 5,
+      "differentiation": 3,
+      "distribution_difficulty": 5,
+      "profitability_path": 2,
+      "tam_per_winner": 3,
+      "summary": "The SEC proposed in September 2026 to rewrite its transfer-agent rules. DTCC's tokenization service went live in October 2026, with tokenized securities keeping the entitlements of the originals. DTCC says corporate actions for about 1.5 million securities still depend on manual intervention. Chainlink, in its own release, puts the industry's annual cost at $58 billion; that figure is a vendor's claim, not an official statistic.",
+      "profit_wedge": "Inferred: the unsolved part is clean event data at the source. DTCC itself says a common message format does not fix unclear information. Tokenized funds that pay distributions on-chain are the place a new provider can start without the depository.",
+      "who_pays": "custodians, brokers and fund issuers",
+      "moat": "the depository's position and transfer-agent registration",
+      "against": "US tokenized-security servicing runs through DTC under a three-year, limited SEC no-action letter, the transfer-agent rule is still a proposal, and Australia's exchange halted its ledger-based post-trade replacement in 2022.",
+      "examples": [
+        "DTCC Corporate Actions Processing",
+        "Broadridge Corporate Actions",
+        "Securitize",
+        "Chainlink"
+      ],
+      "maps_to": {
+        "segment": "clearing_custody",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "equities",
+          "multi_asset"
+        ]
+      },
+      "sources": [
+        {
+          "title": "SEC proposes to modernize rules for registered transfer agents",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-81-sec-proposes-modernize-rules-registered-transfer-agents",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-09-01"
+        },
+        {
+          "title": "DTCC Tokenization Service goes live",
+          "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-28"
+        },
+        {
+          "title": "DTCC: a common standard is not the same as common execution",
+          "url": "https://www.dtcc.com/insights/2026/a-common-standard-is-not-the-same-as-common-execution",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-22"
+        },
+        {
+          "title": "Chainlink and 24 market participants on corporate actions (issuer release)",
+          "url": "https://www.prnewswire.com/news-releases/chainlink-and-24-leading-financial-market-participants-advance-industry-initiative-to-solve-58-billion-corporate-actions-problem-302569071.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-09-29"
+        },
+        {
+          "title": "DTCC: tokenization runs under a three-year SEC no-action letter",
+          "url": "https://www.dtcc.com/news/2026/may/04/dtcc-advances-development-of-new-tokenization-service",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-04"
+        },
+        {
+          "title": "ASIC and RBA on the ASX CHESS replacement",
+          "url": "https://www.rba.gov.au/media-releases/2022/mr-22-38.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2022-11-17"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_sec_financing",
+      "name": "Securities financing: automated borrowing and collateral substitution",
+      "stage": "scaling on incumbent platforms",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 4,
+      "supplier_power": 4,
+      "differentiation": 3,
+      "distribution_difficulty": 5,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Treasury repo is moving into clearing ahead of the 30 June 2027 deadline. DTCC reports FICC's sponsored service processing more than $2.5 trillion a day, and Broadridge's ledger-based repo platform averaged $357 billion a day in June 2026.",
+      "profit_wedge": "Inferred: volume is arriving on platforms that already exist, so the opening is tooling around them, such as choosing and substituting collateral across venues. No primary source was found on automated collateral substitution specifically.",
+      "who_pays": "dealers, agent lenders and their clients",
+      "moat": "dealer connectivity and clearing membership",
+      "against": "The reporting rule that would have forced new plumbing is not a near-term driver: securities-lending reporting is delayed to September 2028 and FINRA's reporting facility has no launch date before then.",
+      "examples": [
+        "Broadridge DLR",
+        "HQLAx",
+        "EquiLend",
+        "Kinexys Digital Assets"
+      ],
+      "maps_to": {
+        "segment": "lending_credit",
+        "layers": [
+          "infra_plumbing",
+          "venue_liquidity"
+        ],
+        "asset_classes": [
+          "rates_fixed_income",
+          "equities"
+        ]
+      },
+      "sources": [
+        {
+          "title": "SEC: Treasury clearing implementation dates",
+          "url": "https://www.sec.gov/securities-topics/treasury-clearing-implementation",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-11-05"
+        },
+        {
+          "title": "DTCC survey: progress toward the Treasury clearing deadline",
+          "url": "https://www.dtcc.com/news/2026/july/27/dtcc-survey-firms-progress-toward-us-treasury-clearing-deadline",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-27"
+        },
+        {
+          "title": "Broadridge: Distributed Ledger Repo processes $7.5 trillion in June",
+          "url": "https://www.broadridge.com/press-release/2026/broadridges-dlr-processes-over-7-trillion-in-june",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-07"
+        },
+        {
+          "title": "SEC order: securities lending reporting delayed to 2028",
+          "url": "https://www.federalregister.gov/documents/2025/12/08/2025-22158/order-granting-temporary-exemptive-relief-pursuant-to-sections-13f3-and-36a1-of-the-securities",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-12-08"
+        },
+        {
+          "title": "FINRA: SLATE launch extended to September 2028",
+          "url": "https://www.finra.org/filing-reporting/slate",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-12-01"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_risk_transfer",
+      "name": "Risk transfer: embedded guarantees and commercial insurance",
+      "stage": "growing, supervisor-watched",
+      "attractiveness": 3,
+      "growth": 4,
+      "competition": 3,
+      "resource_intensity": 5,
+      "buyer_power": 3,
+      "supplier_power": 3,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 4,
+      "summary": "Banks are transferring more credit risk. An ECB supervisor reported synthetic securitisation up 47% in 2025 to €258 billion, the Basel Committee published a dedicated analysis in February 2026, and the Bank of England says UK issuance has more than doubled since 2017. Separately, Munich Re sells insurance behind AI vendors' performance warranties.",
+      "profit_wedge": "Inferred: the evidence found is for bank risk transfer and for insurer-backed AI warranties. No dated primary source was found for embedded insurance in software or trade flows, or for trade credit insurance and surety, so that part of the thesis is unverified.",
+      "who_pays": "banks buying protection; software vendors backing warranties",
+      "moat": "balance sheet, ratings and underwriting data",
+      "against": "The Bank of England says guarantee-style transfers could be riskier and less reliable in stress, and capacity for the newest cover is thin: one AI liability insurer caps limits at $25 million per insured.",
+      "examples": [
+        "Munich Re aiSure",
+        "Armilla AI",
+        "Coface",
+        "Cover Genius"
+      ],
+      "maps_to": {
+        "segment": "insurance_risk_transfer",
+        "layers": [
+          "infra_plumbing",
+          "analytics_apps"
+        ],
+        "asset_classes": [
+          "insurance_risk",
+          "securitized"
+        ]
+      },
+      "sources": [
+        {
+          "title": "ECB supervisor: synthetic securitisation up 47% in 2025",
+          "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp260514~4917539c35.en.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-14"
+        },
+        {
+          "title": "Basel Committee publishes analysis of synthetic risk transfers",
+          "url": "https://www.bis.org/press/p260217.htm",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-02-17"
+        },
+        {
+          "title": "Bank of England Financial Stability Report, July 2026",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/july-2026",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-07"
+        },
+        {
+          "title": "Munich Re aiSure: insurance behind AI performance warranties",
+          "url": "https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-12-01"
+        },
+        {
+          "title": "Armilla AI: liability limits per insured",
+          "url": "https://www.armilla.ai/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-12-01"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_market_making",
+      "name": "Market making: liquidity provision for emerging instruments",
+      "stage": "new instruments, thin books",
+      "attractiveness": 3,
+      "growth": 5,
+      "competition": 4,
+      "resource_intensity": 4,
+      "buyer_power": 3,
+      "supplier_power": 3,
+      "differentiation": 2,
+      "distribution_difficulty": 3,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "New instruments are being listed faster than liquidity arrives. The CFTC approved a bitcoin perpetual on a regulated US exchange in May 2026 and opened the way for single-stock perpetuals in November. Nasdaq begins 23-hour, five-day equity trading on 6 December 2026, and the SEC approved limited trading of tokenized stocks on on-chain venues in September.",
+      "profit_wedge": "Inferred: exchanges are paying for quotes in new products, as Kalshi does through a designated liquidity-provider programme. The work favours firms with capital and existing market-making technology.",
+      "who_pays": "exchanges, through incentive programmes; spread capture",
+      "moat": "capital, speed and exchange relationships",
+      "against": "An SEC commissioner notes extended-hours trading is under 1% of volume and concentrated in a few stocks, and Nasdaq argues the tokenized-venue exemption fragments liquidity.",
+      "examples": [
+        "Susquehanna Predictions",
+        "Flow Traders",
+        "Virtu Financial",
+        "GTS"
+      ],
+      "maps_to": {
+        "segment": "exchanges_venues",
+        "layers": [
+          "venue_liquidity"
+        ],
+        "asset_classes": [
+          "prediction_markets",
+          "equities",
+          "crypto_perp"
+        ]
+      },
+      "sources": [
+        {
+          "title": "CFTC approves Kalshi's bitcoin perpetual contract",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9240-26",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-05-29"
+        },
+        {
+          "title": "CFTC chairman on equity perpetual futures",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9319-26",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-11-03"
+        },
+        {
+          "title": "Nasdaq: 23-hour, five-day trading begins 6 December 2026",
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-23"
+        },
+        {
+          "title": "SEC commissioner on the Innovation Exemption for tokenized stocks",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-innovation-exemption-091726",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-09-17"
+        },
+        {
+          "title": "SEC commissioner: extended-hours trading is under 1% of volume",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/peirce-remarks-sec-roundtable-091726",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-09-17"
+        },
+        {
+          "title": "Nasdaq on the SEC's Innovation Exemption",
+          "url": "https://www.nasdaq.com/newsroom/modernizing-markets-responsibly-nasdaqs-view-on-sec-innovation-exemption",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-11-20"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_trade_finance",
+      "name": "Trade finance: financing and restructuring contractual obligations",
+      "stage": "legal groundwork laid, adoption slow",
+      "attractiveness": 3,
+      "growth": 3,
+      "competition": 3,
+      "resource_intensity": 4,
+      "buyer_power": 3,
+      "supplier_power": 3,
+      "differentiation": 3,
+      "distribution_difficulty": 5,
+      "profitability_path": 2,
+      "tam_per_winner": 3,
+      "summary": "The Asian Development Bank estimates unmet demand for trade finance at $2.5 trillion in 2025, unchanged from 2023. The legal basis for digital trade documents is spreading: UK law has treated electronic trade documents like paper since September 2023, and 13 jurisdictions have adopted law based on the UN model. The bank-backed letter-of-credit network Contour was bought and relaunched in October 2025.",
+      "profit_wedge": "Inferred: the gap is financing for smaller suppliers, which the ADB ties to digitisation and supply-chain finance. Earlier bank consortia did not reach scale, so distribution through existing lenders matters more than new technology.",
+      "who_pays": "suppliers and buyers, through financing spread; banks for software",
+      "moat": "funding cost, credit data and bank distribution",
+      "against": "A size estimate of unmet demand is not evidence that buyers will pay a new provider. The largest supply-chain-finance fund structure ended in a regulator finding of serious breaches at Credit Suisse, and adoption of the model law does not mean it is in force.",
+      "examples": [
+        "SAP Taulia",
+        "C2FO",
+        "PrimeRevenue",
+        "Komgo",
+        "Tradeteq"
+      ],
+      "maps_to": {
+        "segment": "lending_credit",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "payments_fx_settlement",
+          "private_credit"
+        ]
+      },
+      "sources": [
+        {
+          "title": "ADB: global trade finance gap stayed at $2.5 trillion in 2025",
+          "url": "https://www.adb.org/news/demand-trade-finance-rise-amid-supply-chain-realignment-adb-report",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-01-15"
+        },
+        {
+          "title": "UK Electronic Trade Documents Act 2023, section 3",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/38/section/3",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2023-09-20"
+        },
+        {
+          "title": "UNCITRAL: status of the Model Law on Electronic Transferable Records",
+          "url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records/status",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-12-01"
+        },
+        {
+          "title": "XDC Ventures acquires Contour Network (issuer release)",
+          "url": "https://www.eznewswire.com/newsroom/xdc-ventures-acquires-contour-network-launches-stablecoin-lab-trade-finance",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-10-22"
+        },
+        {
+          "title": "FINMA concludes Greensill proceedings against Credit Suisse",
+          "url": "https://www.finma.ch/en/news/2023/02/20230228-mm-greensill/",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2023-02-28"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_regulatory",
+      "name": "Regulatory infrastructure: continuous transaction-level compliance",
+      "stage": "rules in motion, budgets shrinking",
+      "attractiveness": 3,
+      "growth": 3,
+      "competition": 4,
+      "resource_intensity": 3,
+      "buyer_power": 4,
+      "supplier_power": 2,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Reporting rules are being rewritten on both sides of the Atlantic. The UK regulator finalised new transaction-reporting rules that take effect on 3 April 2028, and ESMA recommends replacing three EU regimes with one framework. Stablecoin issuers gain new obligations: the bank regulator's rule is effective 18 January 2027 and FinCEN has proposed anti-money-laundering requirements.",
+      "profit_wedge": "Inferred: every rewrite forces firms to rebuild reporting systems, which is one-off project revenue. The lasting opening is the new stablecoin perimeter, where no installed vendor base exists.",
+      "who_pays": "regulated firms, by obligation",
+      "moat": "regulatory acceptance and installed integrations",
+      "against": "Regulators are cutting reporting cost, not adding to it: the UK change saves industry £108 million a year, the SEC proposes to take the audit trail under its own control, and FinCEN postponed its investment-adviser rule to 2028.",
+      "examples": [
+        "Kaizen",
+        "SteelEye",
+        "NICE Actimize",
+        "Regnology",
+        "Chainalysis"
+      ],
+      "maps_to": {
+        "segment": "analytics_research",
+        "layers": [
+          "analytics_apps",
+          "infra_plumbing"
+        ],
+        "asset_classes": [
+          "multi_asset",
+          "stablecoins"
+        ]
+      },
+      "sources": [
+        {
+          "title": "FCA finalises new transaction reporting rules, effective 3 April 2028",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-finalises-rules-cut-firms-transaction-reporting-costs-over-100m-year",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-08-03"
+        },
+        {
+          "title": "ESMA recommends one integrated transaction reporting framework",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-eu1-billion-potential-annual-savings-simplifying-eu",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-02"
+        },
+        {
+          "title": "FinCEN proposes anti-money-laundering rule for stablecoin issuers",
+          "url": "https://www.fincen.gov/news/news-releases/treasury-proposes-rule-implement-genius-acts-requirements-counter-illicit",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-04-08"
+        },
+        {
+          "title": "OCC final rule implementing the GENIUS Act",
+          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-23"
+        },
+        {
+          "title": "FinCEN postpones investment adviser AML rule to 2028",
+          "url": "https://www.fincen.gov/news/news-releases/fincen-issues-final-rule-postpone-effective-date-investment-adviser-rule-2028",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2025-12-31"
+        },
+        {
+          "title": "SEC proposes to restructure the Consolidated Audit Trail",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-11-20"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "key": "fn_fin_ops",
+      "name": "Financial operations: automated reconciliation and exception handling",
+      "stage": "deadline-driven",
+      "attractiveness": 4,
+      "growth": 4,
+      "competition": 4,
+      "resource_intensity": 3,
+      "buyer_power": 3,
+      "supplier_power": 2,
+      "differentiation": 3,
+      "distribution_difficulty": 4,
+      "profitability_path": 3,
+      "tam_per_winner": 3,
+      "summary": "Europe's move to next-day settlement sets hard dates. From 7 December 2026, EU firms must send allocations and confirmations in a machine-readable form, and settlement moves to next-day on 11 October 2027. The UK regulator found readiness uneven and said firms that automated more saw better settlement performance when North America moved. DTCC says failed trades in Europe are growing faster than volumes.",
+      "profit_wedge": "Inferred: the deadline creates a dated buying window for matching, reconciliation and exception tools at firms that still process by hand. Vendors in this category already exist, so the opening is the firms they have not reached.",
+      "who_pays": "brokers, asset managers and custodians",
+      "moat": "integrations and counterparty networks",
+      "against": "In the US the incumbent utility absorbed most of the problem, with nearly 95% of trades affirmed on trade date, and Swift had to defer a 2026 messaging deadline because much of the industry was not ready.",
+      "examples": [
+        "Duco",
+        "SmartStream",
+        "Gresham",
+        "Xceptor",
+        "AccessFintech"
+      ],
+      "maps_to": {
+        "segment": "clearing_custody",
+        "layers": [
+          "infra_plumbing",
+          "analytics_apps"
+        ],
+        "asset_classes": [
+          "equities",
+          "multi_asset"
+        ]
+      },
+      "sources": [
+        {
+          "title": "ESMA: one year to go for T+1 settlement",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-16"
+        },
+        {
+          "title": "Commission Delegated Regulation (EU) 2026/1536 on settlement discipline",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601536",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-07-06"
+        },
+        {
+          "title": "FCA: T+1 settlement, are firms ready for 2027?",
+          "url": "https://www.fca.org.uk/news/blogs/t1-settlement-are-firms-ready-2027",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-08-13"
+        },
+        {
+          "title": "DTCC: post-trade transformation in Europe",
+          "url": "https://www.dtcc.com/initiatives/accelerated-settlement/research",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-10-21"
+        },
+        {
+          "title": "DTCC: US T+1 affirmation rates",
+          "url": "https://www.dtcc.com/initiatives/accelerated-settlement/US-T1",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2024-05-01"
+        },
+        {
+          "title": "Swift defers the structured address deadline",
+          "url": "https://www.swift.com/insights/news/swift-accepts-community-request-extend-structured-address-migration-iso-20022-payment-messages",
+          "provenance": "read",
+          "observed_date": "2026-12-01",
+          "published": "2026-08-27"
+        }
+      ],
+      "reviewed_at": "2026-12-01"
     }
   ]
 }

@@ -95,7 +95,7 @@ title: Infrastructure Atlas
         <div id="verticalMaturityGrid" class="vertical-maturity-grid"></div>
       </section>
 
-      <section data-compact id="marketStructureShell" class="market-structure-shell" data-view-section="overview" aria-labelledby="marketStructureTitle" hidden>
+      <section data-compact id="marketStructureShell" class="market-structure-shell" data-view-section="overview research" aria-labelledby="marketStructureTitle" hidden>
         <div class="section-heading">
           <div>
             <p class="context-label">Market structure</p>
@@ -191,6 +191,33 @@ title: Infrastructure Atlas
         <p id="gapsDescription" class="section-copy"></p>
         <div id="gapsGrid" class="analysis-grid"></div>
         <button class="detail-toggle" type="button" data-detail-toggle aria-expanded="false">Show full detail</button>
+      </section>
+
+      <section id="overlayShell" class="analysis-shell" data-view-section="overview matrix" data-analysis="economic_overlay" aria-labelledby="overlayTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Economic infrastructure overlay</p>
+            <h2 id="overlayTitle">Which market functions exist at each layer of the stack</h2>
+          </div>
+          <div id="overlayLegend" class="status-legend"></div>
+        </div>
+        <p id="overlayDescription" class="section-copy"></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Economic infrastructure overlay">
+          <table id="overlayTable" class="analysis-table"></table>
+        </div>
+      </section>
+
+      <section id="dealsShell" class="analysis-shell" data-view-section="overview research" data-analysis="deals" aria-labelledby="dealsTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="context-label">Deal monitor</p>
+            <h2 id="dealsTitle">Recent acquisitions and raises</h2>
+          </div>
+          <p id="dealsCount" class="section-count"></p>
+        </div>
+        <p id="dealsDescription" class="section-copy"></p>
+        <div id="dealsFilter" class="deal-filter" role="group" aria-label="Filter deals by type"></div>
+        <ol id="dealsList" class="launch-list"></ol>
       </section>
 
       <section id="launchShell" class="analysis-shell" data-view-section="overview research" data-analysis="launch_tracker" aria-labelledby="launchTitle" hidden>
