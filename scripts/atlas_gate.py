@@ -5,6 +5,7 @@ The model proposes; this module decides. Nothing here calls the network or the m
 
 from __future__ import annotations
 
+import html
 import re
 import urllib.parse
 from dataclasses import dataclass, field
@@ -39,13 +40,25 @@ def site(url: str) -> str:
 
 
 def _norm(text: str) -> str:
-    text = text.lower().translate(str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", " ": " "}))
-    return re.sub(r"\s+", " ", text).strip()
+    """Lowercase words only, so punctuation and tag-boundary spacing cannot break a match."""
+    return re.sub(r"[\W_]+", " ", text.lower()).strip()
+
+
+def page_text_from_html(document: str) -> str:
+    """Everything a page says: visible text, metadata attributes, and text embedded in scripts."""
+    attributes = " ".join(re.findall(r"""\b(?:content|alt|title)\s*=\s*["']([^"']{20,})["']""", document, flags=re.I))
+    scripts = " ".join(re.findall(r"<script\b[^>]*>(.*?)</script>", document, flags=re.I | re.S))
+    scripts = re.sub(r"\\u([0-9a-fA-F]{4})", lambda match: chr(int(match.group(1), 16)), scripts).replace("\\n", " ").replace("\\", "")
+    visible = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", document, flags=re.I | re.S)
+    return html.unescape(" ".join((re.sub(r"<[^>]+>", " ", visible), attributes, re.sub(r"<[^>]+>", " ", scripts))))
 
 
 def quote_supported(quote: str, page_text: str) -> bool:
-    quote = _norm(quote)
-    return len(quote) >= MIN_QUOTE and quote in _norm(page_text)
+    """Every part of the quote (split at ellipses) appears on the page, and the parts are substantial."""
+    parts = [_norm(part) for part in re.split(r"\.{3,}|…", quote)]
+    parts = [part for part in parts if part]
+    page = _norm(page_text)
+    return bool(parts) and max(map(len, parts)) >= MIN_QUOTE and all(part in page for part in parts)
 
 
 def _name_token(name: str) -> str:
@@ -68,7 +81,7 @@ def slugify(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def _source_checks(proposal: dict[str, Any], subject_name: str, own_url: str, page_text: str | None) -> list[str]:
+def _source_checks(proposal: dict[str, Any], subject_name: str, own_url: str, page_text: str | None, *, need_quote: bool = True) -> list[str]:
     """Reasons this source cannot support an unattended change (empty = it can)."""
     reasons = []
     url = proposal.get("source_url") or ""
@@ -82,7 +95,7 @@ def _source_checks(proposal: dict[str, Any], subject_name: str, own_url: str, pa
     if page_text is None:
         reasons.append("source could not be fetched")
     else:
-        if not quote_supported(proposal.get("source_quote") or "", page_text):
+        if need_quote and not quote_supported(proposal.get("source_quote") or "", page_text):
             reasons.append("quote not found in fetched source")
         if _name_token(subject_name) not in _norm(page_text):
             reasons.append("entity name not found in fetched source")
@@ -126,7 +139,8 @@ def evaluate(proposal: dict[str, Any], *, map_key: str, entries: list[dict[str, 
             if not fields:
                 decision = "no_change"
         op = {"type": "update_entry" if decision == "update_entry" else "verify_entry", "map": map_key, "entry_id": entry["id"], "fields": fields, "source": source}
-        reasons = _source_checks(proposal, fields.get("name", entry["name"]), entry["url"], page_text)
+        # A verification stamp changes no content, so the entity's own page naming it is enough.
+        reasons = _source_checks(proposal, fields.get("name", entry["name"]), entry["url"], page_text, need_quote=decision != "no_change")
         if decision == "no_change":
             return Verdict(AUTO, [], op) if not reasons else Verdict(SKIP, reasons)
         return Verdict(REVIEW if reasons else AUTO, reasons, op)

@@ -100,6 +100,22 @@ class UpdateRules(unittest.TestCase):
         self.assertEqual(entries[0]["status"], "active")
         self.assertEqual(entries[0]["verified_at"], "2026-12-01")
 
+    def test_own_page_naming_the_entity_is_enough_for_a_stamp(self):
+        entries = [copy.deepcopy(ACME)]
+        prop = proposal(decision="no_change", new_status="", source_url="https://acme.example/", source_quote="a sentence that is not on the page at all")
+        verdict = judge(prop, page="Acme Compute. GPU cloud.", entries=entries)
+        self.assertEqual((verdict.tier, verdict.op["type"]), (gate.AUTO, "verify_entry"))
+
+    def test_stamp_needs_the_entity_named_on_its_own_site(self):
+        prop = proposal(decision="no_change", new_status="", source_url="https://acme.example/")
+        self.assertEqual(judge(prop, page="Domain for sale.").tier, gate.SKIP)
+        prop["source_url"] = "https://technews.example/acme"
+        self.assertEqual(judge(prop).tier, gate.SKIP)
+
+    def test_a_change_still_needs_its_quote(self):
+        prop = proposal(source_quote="a sentence that is not on the page at all")
+        self.assertEqual(judge(prop).tier, gate.REVIEW)
+
     def test_unverifiable_no_change_is_dropped_not_stamped(self):
         self.assertEqual(judge(proposal(decision="no_change", new_status=""), page=None).tier, gate.SKIP)
 
@@ -190,6 +206,25 @@ class Helpers(unittest.TestCase):
     def test_site_reduces_to_registrable_domain(self):
         self.assertEqual(gate.site("https://investors.coreweave.com/news/x"), "coreweave.com")
         self.assertEqual(gate.site("https://www.example.co.uk/a"), "example.co.uk")
+
+    def test_quote_survives_inline_markup_and_punctuation(self):
+        page = gate.page_text_from_html("<p>Acme <b>Compute</b> has been <a href='/x'>acquired</a>, by Globex Corporation.</p>")
+        self.assertTrue(gate.quote_supported("Acme Compute has been acquired, by Globex Corporation.", page))
+
+    def test_quote_found_in_script_data_and_metadata(self):
+        script = '<script id="__NEXT_DATA__" type="application/json">{"body":"Acme Compute raised \\u002450M in a Series B led by Globex."}</script>'
+        meta = '<meta property="og:description" content="Acme Compute is the GPU cloud for robotics teams.">'
+        page = gate.page_text_from_html(f"<html><head>{meta}</head><body><div id=root></div>{script}</body></html>")
+        self.assertTrue(gate.quote_supported("Acme Compute raised $50M in a Series B led by Globex", page))
+        self.assertTrue(gate.quote_supported("Acme Compute is the GPU cloud for robotics teams", page))
+
+    def test_elided_quote_needs_every_part_on_the_page(self):
+        page = "Acme Compute has been acquired by Globex Corporation in an all-cash deal. The team stays in Austin."
+        self.assertTrue(gate.quote_supported("Acme Compute has been acquired by Globex ... The team stays in Austin", page))
+        self.assertFalse(gate.quote_supported("Acme Compute has been acquired by Globex ... The team moves to Dallas", page))
+
+    def test_different_wording_is_not_a_match(self):
+        self.assertFalse(gate.quote_supported("Acme Compute was bought by Globex Corporation", PAGE))
 
     def test_clip_keeps_whole_sentences(self):
         text = "Runpod launched Hybrid Cloud. Teams can run workloads on GPUs they already own. When those are full, work falls back to Runpod."
