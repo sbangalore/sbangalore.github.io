@@ -35,6 +35,8 @@ Every Monday the workflow collects leads, then `scripts/review_atlas_candidates.
 | Waits for review | The same kinds of edit when any check fails, anything over the per-run caps (12 changes, 3 new entries), and every judgment call: scores, verdicts, opportunity write-ups. | Draft PR "Atlas edits waiting for review". Unmerged items expire after 28 days. |
 | Dropped | Unknown entries, values outside the taxonomy, duplicates. | Logged in `.atlas/review_log.json`. |
 
+Quotes are matched on words only, against the page's visible text, its metadata and any text embedded in its scripts, so JavaScript-rendered sites can be checked. A re-check that finds nothing to change only needs the company's own page to name it; it then stamps `verified_at` and changes nothing else.
+
 Automated edits never touch descriptions, segments, layers, scores, the research ledger or the opportunity lists. Each one stamps `verified_at` and appends its source. Entries added automatically carry `"is_new": true`.
 
 Controls: repository variable `ATLAS_AUTO_MERGE=false` leaves the weekly PR open instead of merging it. `ATLAS_MAX_LEADS`, `ATLAS_RECHECK`, `ATLAS_MAX_AUTO` and `ATLAS_MAX_NEW` change the limits. Without the `ANTHROPIC_API_KEY` secret the review step is skipped and only collection runs.

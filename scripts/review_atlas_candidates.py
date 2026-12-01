@@ -12,7 +12,6 @@ for a human (review) or is dropped (skip). The gate re-fetches the cited source 
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import os
 import re
@@ -93,8 +92,7 @@ def fetch_text(url: str) -> str | None:
             document = response.read(MAX_PAGE_BYTES).decode("utf-8", "replace")
     except Exception:
         return None
-    document = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", document, flags=re.I | re.S)
-    return html.unescape(re.sub(r"<[^>]+>", " ", document))
+    return gate.page_text_from_html(document)
 
 
 class Atlas:
@@ -195,6 +193,7 @@ def review(max_leads: int, recheck: int, max_auto: int, max_new: int) -> None:
             page = fetch_text(proposal["source_url"]) if proposal.get("source_url", "").startswith("https://") else None
             verdict = gate.evaluate(proposal, map_key=item["map"], entries=atlas.entries[item["map"]], taxonomy=atlas.taxonomy[item["map"]],
                                     events=atlas.events(item["map"]), page_text=page, today=today)
+        item["cited"] = {key: (proposal or {}).get(key, "") for key in ("decision", "source_url", "source_quote")}
         results.append((item, verdict))
 
     gate.cap_auto([verdict for _, verdict in results], max_changes=max_auto, max_new_entries=max_new)
@@ -203,13 +202,13 @@ def review(max_leads: int, recheck: int, max_auto: int, max_new: int) -> None:
     log = {key: row for key, row in log.items() if key.startswith("recheck:") or row["reviewed_at"] >= (today - timedelta(days=LOG_TTL_DAYS)).isoformat()}
     lines = {gate.AUTO: [], gate.REVIEW: []}
     for item, verdict in results:
-        log[item["key"]] = {"reviewed_at": today.isoformat(), "tier": verdict.tier, "reasons": verdict.reasons, "op": verdict.op}
+        log[item["key"]] = {"reviewed_at": today.isoformat(), "tier": verdict.tier, "reasons": verdict.reasons, "op": verdict.op, "cited": item["cited"]}
         if verdict.tier == gate.SKIP:
             continue
         if verdict.tier == gate.AUTO:
             atlas.apply(verdict.op)
         else:
-            pending.append({"key": item["key"], "queued_at": today.isoformat(), "reasons": verdict.reasons, "op": verdict.op})
+            pending.append({"key": item["key"], "queued_at": today.isoformat(), "reasons": verdict.reasons, "op": verdict.op, "cited": item["cited"]})
         if verdict.op["type"] != "verify_entry":
             lines[verdict.tier].append(describe(verdict))
     atlas.save()
