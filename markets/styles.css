@@ -939,6 +939,22 @@ button.cell:active {
   font-size: 0.75rem;
 }
 
+.entry-card__meta .entry-card__checked {
+  border-style: dashed;
+  color: var(--text-faint);
+}
+
+.entry-card__new {
+  margin-left: 6px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-control);
+  padding: 2px 6px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  vertical-align: middle;
+}
+
 .badge--vertical {
   border-color: color-mix(in oklch, var(--patina) 48%, var(--rule));
   color: color-mix(in oklch, var(--patina) 68%, var(--text));
@@ -1202,6 +1218,13 @@ button.cell:active {
   margin-top: var(--space-1);
   color: var(--accent);
   font-weight: 720;
+}
+
+.detail-hero small {
+  display: block;
+  margin-top: var(--space-2);
+  color: var(--text-faint);
+  font-size: 0.78rem;
 }
 
 .detail-section {
