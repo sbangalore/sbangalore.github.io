@@ -75,67 +75,6 @@
       "reviewed_at": "2026-11-09"
     },
     {
-      "id": "recycled-resin-offtake-finance",
-      "status": "sourcing / paid lot test",
-      "problem": "Source post-consumer rigid HDPE from Indian recyclers and sell buyer-qualified lots to packaging converters. Test an Indian converter first. A separately sponsored river cleanup can fund collection and public reporting.",
-      "why_now": "Commercial and primary-source review completed 9 November 2026.",
-      "prior_art": [
-        "Banyan Nation reports HUL and Reckitt bottle programs. The Body Shop confirms Indian sourcing through Plastics For Change, which already offers traceable resin and documented cleanups."
-      ],
-      "forecast": "32.5/100 first sourcing baseline. Existing supply and thin modeled margins favor a one-lane test.",
-      "falsifier": "No matched supplier and buyer quotes. Grade acceptance, rejects and landed costs can erase the spread. Export requires a separate eligibility and freight check.",
-      "cheap_test": "Get two matched supplier samples and written quotes, a converter spec and incumbent delivered price, then one paid PO with positive stressed margin. Require a repeat order.",
-      "result": "Desk research. Public asks and indicative freight only.",
-      "belief_update": "Test physical sourcing first. Budget cleanup separately.",
-      "public_artifact": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#recycled-resin-offtake-finance",
-      "maps_to": {
-        "segment": "brokers_execution",
-        "layers": [],
-        "asset_classes": [
-          "commodities"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Banyan Nation commercial programs",
-          "url": "https://www.banyannation.com/about-us/",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "The Body Shop sourcing program",
-          "url": "https://www.thebodyshop.com/blogs/our-brand-values/community-fair-trade-recycled-plastic",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Plastics For Change",
-          "url": "https://plasticsforchange.org/faqs",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "21 Century Polymers indicative EXW pricing",
-          "url": "https://www.21centurypolymers.in/products/recycled-hdpe-granules",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Sungai Watch cleanup and sponsorship model",
-          "url": "https://sungai.watch/pages/transparency",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Indicative India–Rotterdam freight",
-          "url": "https://globy.com/freight-calculator/from-india/to-netherlands",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        }
-      ],
-      "reviewed_at": "2026-11-09"
-    },
-    {
       "id": "complementary-rights-assembly",
       "status": "research-backed / buyer test",
       "problem": "Conditional commitments assemble a bundle of separately owned rights. Owners who accept receive a buyer-funded bonus if the required bundle fails to close. The market coordinates acquisition; it does not wager on an external event.",

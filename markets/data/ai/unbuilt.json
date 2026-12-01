@@ -70,44 +70,6 @@
       "research_note": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#transferable-inference-reservations"
     },
     {
-      "id": "sweat-folate-research",
-      "name": "Sweat folate measurement for nutrition studies",
-      "status": "research pilot / clinical utility unknown",
-      "blurb": "A nutrition study sponsor pays for serial sweat folate measurements alongside reference blood sampling. A 2026 wearable study supports feasibility, with clinical decision value still unverified.",
-      "nearest_attempts": "China Agricultural University researchers demonstrated low-concentration vitamin sensing and human folate time profiles. UC San Diego demonstrated a vitamin C-capable ring. Gatorade’s sweat patch is a commercial hydration workflow.",
-      "wall": "A correlation in a study does not establish interchangeability, deficiency classification or an actionable consumer reading. Collection yield, skin contamination, assay drift and between-person variability matter.",
-      "unlock": "Partner with a nutrition CRO for one paid research-use folate study. Keep paired serum or plasma reference testing and predefine the decision the extra timepoints must improve.",
-      "buyer": "A nutrition R&D sponsor or study operator pays per usable participant series. Finger-prick or venous lab tests are the budget substitute.",
-      "commercial_verdict": "Plausible research-service experiment. Commercial vitamin monitoring and diagnostic claims require separate evidence.",
-      "tripwires": [
-        "Sponsor pays for a specified study decision",
-        "Blinded paired results meet prespecified repeatability, agreement and missingness limits",
-        "Dense sampling changes a sponsor decision enough to justify cost over standard testing"
-      ],
-      "sources": [
-        {
-          "title": "Nature Communications wearable vitamin study, April 23, 2026",
-          "url": "https://www.nature.com/articles/s41467-026-72356-1",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "UC San Diego multisensor ring prototype",
-          "url": "https://today.ucsd.edu/story/new-wearable-ring-tracks-glucose-ketone-and-other-biomarkers-in-sweat-simultaneously",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        },
-        {
-          "title": "Gatorade sweat testing guide",
-          "url": "https://performancepartner.gatorade.com/content/resources/pdfs/gx-teams-sweat-testing-guide.pdf",
-          "provenance": "read",
-          "observed_date": "2026-11-09"
-        }
-      ],
-      "reviewed_at": "2026-11-09",
-      "research_note": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#sweat-folate-research"
-    },
-    {
       "id": "ml-research-purchase-markets",
       "name": "Buyer-Committed Markets for Shared ML Research Outputs",
       "status": "existing operators / narrow opening",
