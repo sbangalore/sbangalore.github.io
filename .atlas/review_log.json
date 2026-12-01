@@ -919,5 +919,451 @@
       "source_url": "",
       "source_quote": ""
     }
+  },
+  "recheck:ai:1x-technologies": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "1x-technologies",
+      "fields": {},
+      "source": {
+        "title": "1X | Home Robots",
+        "url": "https://www.1x.tech",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.1x.tech",
+      "source_quote": "We're an AI and robotics company based in Palo Alto, California. We create safe humanoid robots that do your chores and offer personalized assistance."
+    }
+  },
+  "recheck:ai:ambience-healthcare": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "ambience-healthcare",
+      "fields": {},
+      "source": {
+        "title": "Ambience Healthcare",
+        "url": "https://www.ambiencehealthcare.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.ambiencehealthcare.com",
+      "source_quote": "Your AI partner to turn frontier intelligence into measurable clinical, quality, and financial outcomes."
+    }
+  },
+  "recheck:ai:anduril": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "anduril",
+      "fields": {},
+      "source": {
+        "title": "Transforming U.S. Defense Capabilities with Advanced Technology | Anduril",
+        "url": "https://www.anduril.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.anduril.com",
+      "source_quote": "Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces."
+    }
+  },
+  "recheck:ai:archer-aviation": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "archer-aviation",
+      "fields": {},
+      "source": {
+        "title": "Archer",
+        "url": "https://www.archer.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.archer.com",
+      "source_quote": "Building the aircraft and technologies to define the next era of aerospace and defense."
+    }
+  },
+  "recheck:ai:beta-technologies": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "beta-technologies",
+      "fields": {},
+      "source": {
+        "title": "Home | BETA Technologies",
+        "url": "https://www.beta.team",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.beta.team",
+      "source_quote": "Manufacturer of electric VTOL and CTOL aircraft, training, and charging networks, designed and purpose-built by pilots for operational simplicity."
+    }
+  },
+  "recheck:ai:figure-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "figure-ai",
+      "fields": {},
+      "source": {
+        "title": "Figure",
+        "url": "https://www.figure.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.figure.ai",
+      "source_quote": "Figure is the first-of-its-kind AI robotics company bringing a general purpose humanoid to life."
+    }
+  },
+  "recheck:ai:gecko-robotics": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "gecko-robotics",
+      "fields": {},
+      "source": {
+        "title": "Gecko Robotics",
+        "url": "https://www.geckorobotics.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.geckorobotics.com",
+      "source_quote": "Gecko builds the robotics and AI that measure what no one else can, and turn that evidence into the decisions that keep critical infrastructure running."
+    }
+  },
+  "recheck:ai:hippocratic-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "hippocratic-ai",
+      "fields": {},
+      "source": {
+        "title": "Hippocratic AI | Safest Generative AI Healthcare Agent",
+        "url": "https://hippocraticai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://hippocraticai.com",
+      "source_quote": "Hippocratic AI builds the safest generative AI healthcare agent for health systems, payors, and pharma."
+    }
+  },
+  "recheck:ai:aws-bedrock": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "aws-bedrock",
+      "fields": {},
+      "source": {
+        "title": "Amazon Bedrock – Build genAI applications and agents at production scale – AWS",
+        "url": "https://aws.amazon.com/bedrock/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://aws.amazon.com/bedrock/",
+      "source_quote": "Amazon Bedrock powers generative AI for more than 100,000 organizations worldwide—from startups to global enterprises across every industry."
+    }
+  },
+  "recheck:ai:azure-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "azure-ai",
+      "fields": {
+        "name": "Microsoft Foundry",
+        "note": "Microsoft now calls Azure AI Foundry \"Microsoft Foundry\" and still serves it at the same azure.microsoft.com product URL."
+      },
+      "source": {
+        "title": "Microsoft Foundry | Microsoft Azure",
+        "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+      "source_quote": "Microsoft Foundry is the enterprise AI platform to build, ground, and govern AI apps and agents at scale."
+    }
+  },
+  "recheck:ai:coreweave": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "coreweave",
+      "fields": {},
+      "source": {
+        "title": "The Essential Cloud for AI | CoreWeave",
+        "url": "https://www.coreweave.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.coreweave.com",
+      "source_quote": "CoreWeave Kubernetes Service (CKS) Managed Kubernetes built for AI workloads"
+    }
+  },
+  "recheck:ai:google-vertex-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "google-vertex-ai",
+      "fields": {
+        "name": "Gemini platform",
+        "note": "Google Cloud's Vertex AI page (cloud.google.com/vertex-ai) now presents the product as \"Gemini platform\", with Model Garden, Agent Studio, training, prediction and MLOps tools."
+      },
+      "source": {
+        "title": "Gemini platform | Google Cloud",
+        "url": "https://cloud.google.com/vertex-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://cloud.google.com/vertex-ai",
+      "source_quote": "Gemini platform Unified platform for ML models, generative AI, and agent building."
+    }
+  },
+  "recheck:ai:lambda": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "lambda",
+      "fields": {
+        "url": "https://lambda.com",
+        "note": "Lambda moved its homepage from lambda.ai to lambda.com, and says services, accounts, contracts and support are unchanged."
+      },
+      "source": {
+        "title": "Lambda has a new address: lambda.com",
+        "url": "https://lambda.com/blog/lambda-ai-is-now-lambda-com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://lambda.com/blog/lambda-ai-is-now-lambda-com",
+      "source_quote": "Lambda has a new address: lambda.com. Your services, account, contracts, and support stay the same."
+    }
+  },
+  "recheck:ai:modal": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "modal",
+      "fields": {},
+      "source": {
+        "title": "Modal: The platform for production AI",
+        "url": "https://modal.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://modal.com",
+      "source_quote": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale."
+    }
+  },
+  "recheck:ai:runpod": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "runpod",
+      "fields": {},
+      "source": {
+        "title": "The AI Developer Cloud | Runpod",
+        "url": "https://www.runpod.io",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.runpod.io",
+      "source_quote": "AI infrastructure with on-demand GPUs and serverless compute. Run training, inference, and batch workloads on the cloud with Runpod."
+    }
+  },
+  "recheck:ai:together-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "together-ai",
+      "fields": {},
+      "source": {
+        "title": "Together AI | The AI Native Cloud",
+        "url": "https://www.together.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.together.ai",
+      "source_quote": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research."
+    }
+  },
+  "recheck:ai:amd": {
+    "reviewed_at": "2026-12-01",
+    "tier": "skip",
+    "reasons": [
+      "source could not be fetched"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.amd.com",
+      "source_quote": "AMD is the only AI partner offering CPU, GPU, and adaptive computing solutions, enabling optimized AI deployments tailored to your needs."
+    }
+  },
+  "recheck:ai:cerebras": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "cerebras",
+      "fields": {
+        "url": "https://www.cerebras.ai"
+      },
+      "source": {
+        "title": "Cerebras",
+        "url": "https://www.cerebras.net",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.cerebras.net",
+      "source_quote": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs."
+    }
+  },
+  "recheck:ai:groq": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "groq",
+      "fields": {
+        "note": "On August 17, 2026, Groq announced a $350 million Series A led by Disruptive, with planned participation from NVIDIA, valuing the company at $3.5 billion."
+      },
+      "source": {
+        "title": "Groq closes $350 million Series A, building the world's leading AI inference cloud",
+        "url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+      "source_quote": "today announced a $350 million Series A fundraise and the round was led by Disruptive, with planned participation from NVIDIA"
+    }
+  },
+  "recheck:ai:nvidia": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "nvidia",
+      "fields": {},
+      "source": {
+        "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+        "url": "https://www.nvidia.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.nvidia.com",
+      "source_quote": "NVIDIA pioneered accelerated computing to tackle challenges no one else can solve. Our work in AI and digital twins is transforming the world's largest industries"
+    }
   }
 }
