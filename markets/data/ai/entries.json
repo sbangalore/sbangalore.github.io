@@ -839,6 +839,15 @@
       "robot controller",
       "motion planning",
       "warehouse automation"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Mujin",
+        "url": "https://www.mujin-corp.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -874,6 +883,15 @@
       "clinical notes",
       "dictation",
       "coding"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Nabla | Clinical AI for Health Systems",
+        "url": "https://www.nabla.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -909,6 +927,15 @@
       "autonomous delivery",
       "last mile",
       "local commerce"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Nuro—Autonomy for all. All roads, all rides. | Nuro",
+        "url": "https://www.nuro.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1043,6 +1070,15 @@
       "autonomous aviation",
       "cargo aircraft",
       "remote operation"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Reliable Robotics",
+        "url": "https://reliable.co",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1110,11 +1146,21 @@
       "humanoid robots",
       "general purpose robots",
       "phoenix"
+    ],
+    "notes": "[2026-12-01] By 2026, Sanctuary AI had broadened from building its own humanoid robots to deploying its Physical AI software on commercially available industrial robots, while it continues to develop hydraulic robotic hands.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Physical AI for Industrial Automation | Sanctuary AI",
+        "url": "https://www.sanctuary.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
     "id": "shield-ai",
-    "name": "Shield AI",
+    "name": "Shield",
     "url": "https://shield.ai",
     "blurb": "Defense autonomy company building Hivemind AI pilot software and autonomous aircraft for contested environments.",
     "segment": "robotics_embodied",
@@ -1146,6 +1192,16 @@
       "ai pilot",
       "autonomous aircraft",
       "defense"
+    ],
+    "notes": "[2026-12-01] Formerly Shield AI. On November 5, 2026, Shield said it had agreed to buy radar maker Echodyne in a deal valued at $5.3 billion and was raising $2.5 billion, including a $1 billion Series H at a $28.8 billion post-money valuation; the deal is expected to…",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
+        "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1182,6 +1238,16 @@
       "autonomous drones",
       "inspection",
       "public safety"
+    ],
+    "notes": "[2026-12-01] On Nov. 5, 2026, Axon announced an additional $1.2 billion investment in Skydio at a $5.2 billion pre-money valuation and became Skydio's exclusive public safety distributor in the U.S. and Canada.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Axon Invests $1.2 Billion in Skydio to Build the Future of Drone as First Responder",
+        "url": "https://www.prnewswire.com/news-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder-302930993.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1213,7 +1279,16 @@
       "code search",
       "enterprise"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Cody documentation",
+        "url": "https://sourcegraph.com/cody",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "tesla-autonomy",
@@ -1319,6 +1394,15 @@
       "autonomous trucking",
       "simulation",
       "virtual driver"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Waabi Self Driving Trucks and Robotaxis",
+        "url": "https://waabi.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1356,6 +1440,15 @@
       "autonomous driving",
       "fleet operations",
       "safety case"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Waymo - Self-Driving Cars - Autonomous Vehicles - Ride-Hail",
+        "url": "https://waymo.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1389,6 +1482,16 @@
       "autonomous evtol",
       "air taxi",
       "boeing"
+    ],
+    "notes": "[2026-12-01] On August 9, 2026, Boeing and Archer Aviation signed definitive agreements for Archer to acquire Wisk Aero; the deal was expected to close by the end of 2026, subject to closing conditions including the Hart-Scott-Rodino waiting period.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Archer to Shape Physical AI Future of Aerospace and Defense with Acquisition of Boeing’s Wisk Aero, Insitu and SkyGrid S",
+        "url": "https://wisk.aero/newsroom/archeracquireswisk",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1457,6 +1560,15 @@
       "robotaxi",
       "purpose-built vehicle",
       "amazon"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Zoox: It's Not a Car | Autonomous Ride-Hailing | Robotaxi Service",
+        "url": "https://zoox.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {

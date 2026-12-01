@@ -905,7 +905,8 @@
     ],
     "pb_note": "Terms let a customer resell an unused portion of an accepted contract with SF Compute's authorization: the clearest provider-approved secondary transfer in GPUs. Principal vs agent status is ambiguous in the terms.",
     "country": "US",
-    "founded": 2023
+    "founded": 2023,
+    "verified_at": "2026-12-01"
   },
   {
     "id": "vast-ai",

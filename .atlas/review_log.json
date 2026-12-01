@@ -452,5 +452,536 @@
       "unknown entry id"
     ],
     "op": null
+  },
+  "recheck:ai:merlin": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source could not be fetched"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "merlin",
+      "fields": {
+        "note": "Merlin is now a public company, Merlin, Inc., trading on Nasdaq under the ticker MRLN, and reported its third-quarter 2026 results on November 12, 2026."
+      },
+      "source": {
+        "title": "Investor Relations - Merlin",
+        "url": "https://investors.merlinlabs.com/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://investors.merlinlabs.com/",
+      "source_quote": "Merlin, Inc. (Nasdaq: MRLN), an aerospace and defense technology company building the operating system of record for autonomous flight"
+    }
+  },
+  "recheck:ai:mujin": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "mujin",
+      "fields": {},
+      "source": {
+        "title": "Mujin",
+        "url": "https://www.mujin-corp.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.mujin-corp.com",
+      "source_quote": "Mujin builds intelligent robotics software for factories and warehouses. MujinOS enables no-code deployment of palletizing, picking, and fleet automation."
+    }
+  },
+  "recheck:ai:nabla": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "nabla",
+      "fields": {},
+      "source": {
+        "title": "Nabla | Clinical AI for Health Systems",
+        "url": "https://www.nabla.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.nabla.com",
+      "source_quote": "Nabla’s Clinical AI Layer brings ambient documentation, dictation, and coding support into Epic and all major EHRs, trusted by health organizations nationwide."
+    }
+  },
+  "recheck:ai:nuro": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "nuro",
+      "fields": {},
+      "source": {
+        "title": "Nuro—Autonomy for all. All roads, all rides. | Nuro",
+        "url": "https://www.nuro.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.nuro.ai",
+      "source_quote": "November 24, 2026 Nuro, Lucid, and Uber Begin Driverless Testing on Public Roads in the San Francisco Bay Area"
+    }
+  },
+  "recheck:ai:openevidence": {
+    "reviewed_at": "2026-12-01",
+    "tier": "skip",
+    "reasons": [
+      "source could not be fetched"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.openevidence.com",
+      "source_quote": "Live Screening for New Clinical Evidence"
+    }
+  },
+  "recheck:ai:paige-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry",
+      "source could not be fetched"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "paige-ai",
+      "fields": {
+        "status": "acquired",
+        "note": "Tempus AI (also on this map) announced on Aug 22, 2025 that it was acquiring Paige for $81.25 million, paid mostly in Tempus common stock."
+      },
+      "source": {
+        "title": "Tempus Announces the Acquisition of Paige - Tempus",
+        "url": "https://www.tempus.com/news/pr/tempus-announces-the-acquisition-of-paige/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.tempus.com/news/pr/tempus-announces-the-acquisition-of-paige/",
+      "source_quote": "Tempus AI, Inc. (NASDAQ: TEM), a technology company leading the adoption of AI to advance precision medicine, today announced the acquisition of Paige, an AI company specializing in digital pathology."
+    }
+  },
+  "recheck:ai:pathai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "pathai",
+      "fields": {
+        "note": "On 7 May 2026 Roche signed a definitive merger agreement to acquire PathAI for USD 750 million upfront plus up to USD 300 million in milestone payments, with closing expected in the second half of 2026 subject to regulatory approvals; no…"
+      },
+      "source": {
+        "title": "Roche enters into a definitive merger agreement to acquire PathAI to transform AI-driven diagnostics",
+        "url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+      "source_quote": "Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that it has entered into a definitive merger agreement to acquire PathAI"
+    }
+  },
+  "recheck:ai:reliable-robotics": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "reliable-robotics",
+      "fields": {},
+      "source": {
+        "title": "Reliable Robotics",
+        "url": "https://reliable.co",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://reliable.co",
+      "source_quote": "Advanced automation will make aircraft safer, more available, more affordable and fundamentally transformative to the way goods and people move around the planet."
+    }
+  },
+  "recheck:ai:rogo": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "rogo",
+      "fields": {
+        "url": "https://rogo.com"
+      },
+      "source": {
+        "title": "Rogo | AI for the most ambitious firms in finance",
+        "url": "https://rogo.com/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://rogo.com/",
+      "source_quote": "Rogo is the trusted AI partner helping the world's leading financial institutions increase efficiency and drive smarter decisions."
+    }
+  },
+  "recheck:ai:sanctuary-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "sanctuary-ai",
+      "fields": {
+        "note": "By 2026, Sanctuary AI had broadened from building its own humanoid robots to deploying its Physical AI software on commercially available industrial robots, while it continues to develop hydraulic robotic hands."
+      },
+      "source": {
+        "title": "Physical AI for Industrial Automation | Sanctuary AI",
+        "url": "https://www.sanctuary.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.sanctuary.ai",
+      "source_quote": "Sanctuary AI deploys Physical AI on commercially available robotic systems to deliver production-ready performance"
+    }
+  },
+  "recheck:ai:shield-ai": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "shield-ai",
+      "fields": {
+        "name": "Shield",
+        "note": "On November 5, 2026, Shield said it had agreed to buy radar maker Echodyne in a deal valued at $5.3 billion and was raising $2.5 billion, including a $1 billion Series H at a $28.8 billion post-money valuation; the deal is expected to…"
+      },
+      "source": {
+        "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
+        "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+      "source_quote": "Founded in 2015, Shield is a defense technology company with the mission of protecting service members and civilians with intelligent systems."
+    }
+  },
+  "recheck:ai:skydio": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "skydio",
+      "fields": {
+        "note": "On Nov. 5, 2026, Axon announced an additional $1.2 billion investment in Skydio at a $5.2 billion pre-money valuation and became Skydio's exclusive public safety distributor in the U.S. and Canada."
+      },
+      "source": {
+        "title": "Axon Invests $1.2 Billion in Skydio to Build the Future of Drone as First Responder",
+        "url": "https://www.prnewswire.com/news-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder-302930993.html",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.prnewswire.com/news-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder-302930993.html",
+      "source_quote": "today announced an additional $1.2 billion investment in Skydio. The agreement, which will add approximately 20% to Axon's fully diluted ownership in Skydio at a $5.2 billion pre-money valuation"
+    }
+  },
+  "recheck:ai:sourcegraph-cody": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "sourcegraph-cody",
+      "fields": {},
+      "source": {
+        "title": "Cody documentation",
+        "url": "https://sourcegraph.com/cody",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://sourcegraph.com/cody",
+      "source_quote": "Cody is an AI coding assistant that uses all the latest LLMs and your development context to help you understand, write, and fix code faster."
+    }
+  },
+  "recheck:ai:tesla-autonomy": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source could not be fetched"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "tesla-autonomy",
+      "fields": {
+        "url": "https://www.tesla.com/SI",
+        "note": "Tesla's AI page now gives https://www.tesla.com/SI as its canonical URL and is titled \"SI & Robotics\"; it still covers FSD, Optimus and FSD inference chips."
+      },
+      "source": {
+        "title": "SI & Robotics | Tesla",
+        "url": "https://www.tesla.com/AI",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.tesla.com/AI",
+      "source_quote": "We develop and deploy autonomy at scale in vehicles, robots and more. Join us to build the future of Super Intelligence."
+    }
+  },
+  "recheck:ai:vercel-ai-sdk": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "quote not found in fetched source"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "vercel-ai-sdk",
+      "fields": {
+        "url": "https://ai-sdk.dev",
+        "note": "The AI SDK documentation is now hosted at ai-sdk.dev, where docs for v7, v6 and v5 are published."
+      },
+      "source": {
+        "title": "AI SDK",
+        "url": "https://sdk.vercel.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://sdk.vercel.ai",
+      "source_quote": "- [v7](https://ai-sdk.dev/docs): Documentation section: v7"
+    }
+  },
+  "recheck:ai:waabi": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "waabi",
+      "fields": {},
+      "source": {
+        "title": "Waabi Self Driving Trucks and Robotaxis",
+        "url": "https://waabi.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://waabi.ai",
+      "source_quote": "Volvo and Waabi Kick Off Customer Operations in Texas, Starting with Warp"
+    }
+  },
+  "recheck:ai:waymo": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "waymo",
+      "fields": {},
+      "source": {
+        "title": "Waymo - Self-Driving Cars - Autonomous Vehicles - Ride-Hail",
+        "url": "https://waymo.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://waymo.com",
+      "source_quote": "Waymo—formerly the Google self-driving car project—makes it safe and easy for people & things to get around with autonomous vehicles. Take a ride now."
+    }
+  },
+  "recheck:ai:wisk": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "wisk",
+      "fields": {
+        "note": "On August 9, 2026, Boeing and Archer Aviation signed definitive agreements for Archer to acquire Wisk Aero; the deal was expected to close by the end of 2026, subject to closing conditions including the Hart-Scott-Rodino waiting period."
+      },
+      "source": {
+        "title": "Archer to Shape Physical AI Future of Aerospace and Defense with Acquisition of Boeing’s Wisk Aero, Insitu and SkyGrid S",
+        "url": "https://wisk.aero/newsroom/archeracquireswisk",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://wisk.aero/newsroom/archeracquireswisk",
+      "source_quote": "signed definitive agreements in which Archer will acquire Boeing’s Wisk Aero, SkyGrid and Insitu subsidiaries"
+    }
+  },
+  "recheck:ai:zipline": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "zipline",
+      "fields": {
+        "url": "https://www.zipline.com"
+      },
+      "source": {
+        "title": "Drone Delivery for Food, Groceries, and Medicine | Zipline",
+        "url": "https://www.zipline.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.zipline.com",
+      "source_quote": "Zipline delivers food, groceries, and medicine in minutes with fast, reliable, zero emission delivery."
+    }
+  },
+  "recheck:ai:zoox": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "zoox",
+      "fields": {},
+      "source": {
+        "title": "Zoox: It's Not a Car | Autonomous Ride-Hailing | Robotaxi Service",
+        "url": "https://zoox.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://zoox.com",
+      "source_quote": "Zoox is a purpose-built autonomous vehicle designed for riders, not drivers. Learn more about the Zoox robotaxi and the future of ride-hailing."
+    }
+  },
+  "atlas-010f8a05fc93dc19": {
+    "reviewed_at": "2026-12-01",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "sf-compute",
+      "fields": {},
+      "source": {
+        "title": "Terms of Service | SF Compute",
+        "url": "https://sfcompute.com/legal",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://sfcompute.com/legal",
+      "source_quote": "If You place an order and it cannot be immediately filled, the order will rest in the Marketplace until it is filled or canceled by You."
+    }
+  },
+  "atlas-3260edbc8fee4def": {
+    "reviewed_at": "2026-12-01",
+    "tier": "review",
+    "reasons": [
+      "quote not found in fetched source"
+    ],
+    "op": {
+      "type": "add_event",
+      "map": "compute",
+      "event": {
+        "date": "2026-12-01",
+        "kind": "access",
+        "summary": "AWS made its NVIDIA Rubin-based EC2 P7-VeraRubin UltraServers (72 Rubin GPUs in one NVLink domain, US East N.",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "provenance": "Read",
+        "entity": "aws-capacity-blocks"
+      }
+    },
+    "cited": {
+      "decision": "add_event",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "source_quote": "P7-VeraRubin UltraServers and P7-Rubin instances are now available through [Amazon EC2 Capacity Blocks for ML](https://aws.amazon.com/ec2/capacityblocks/)."
+    }
+  },
+  "atlas-f6da080c27bf9a13": {
+    "reviewed_at": "2026-12-01",
+    "tier": "skip",
+    "reasons": [
+      "unknown entry id"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "",
+      "source_quote": ""
+    }
   }
 }
