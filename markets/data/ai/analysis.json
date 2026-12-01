@@ -498,7 +498,8 @@
         "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
         "provenance": "Read",
         "entity": "crusoe",
-        "target_url": "https://www.crusoe.ai"
+        "target_url": "https://www.crusoe.ai",
+        "note": "Also listed on the Compute Markets map."
       },
       {
         "date": "2026-09-16",
@@ -540,7 +541,8 @@
         "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
         "provenance": "Read",
         "entity": "mistral",
-        "target_url": "https://mistral.ai"
+        "target_url": "https://mistral.ai",
+        "note": "The date comes from Mistral's news index; the article itself is undated."
       },
       {
         "date": "2026-08-17",
@@ -568,7 +570,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
         "provenance": "Read",
         "entity": "cursor",
-        "target_url": "https://cursor.com"
+        "target_url": "https://cursor.com",
+        "note": "Agreed on 2026-06-16; the date shown is completion."
       },
       {
         "date": "2026-08-13",
@@ -582,10 +585,11 @@
         "url": "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
         "provenance": "Read",
         "entity": null,
-        "target_url": "https://arize.com"
+        "target_url": "https://arize.com",
+        "note": "Completed on 2026-10-01."
       },
       {
-        "date": "2026-08-10",
+        "date": "2026-08-09",
         "kind": "acquisition",
         "target": "Wisk Aero",
         "counterparty": "Archer Aviation (seller: Boeing)",
@@ -624,7 +628,8 @@
         "url": "https://ir.microchip.com/news-events/press-releases/detail/1406/microchip-technology-signs-definitive-agreement-to-acquire-hailo",
         "provenance": "Read",
         "entity": null,
-        "target_url": "https://hailo.ai"
+        "target_url": "https://hailo.ai",
+        "note": "Completed on 2026-09-21."
       },
       {
         "date": "2026-05-07",

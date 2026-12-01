@@ -1792,7 +1792,8 @@
         "url": "https://mavria.com/introducing",
         "provenance": "Read",
         "entity": null,
-        "target_url": "https://mavria.com"
+        "target_url": "https://mavria.com",
+        "note": "The company's page is undated; the date shown comes from press coverage."
       },
       {
         "date": "2026-10-27",
@@ -1904,7 +1905,8 @@
         "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
         "provenance": "Read",
         "entity": "crusoe",
-        "target_url": "https://www.crusoe.ai"
+        "target_url": "https://www.crusoe.ai",
+        "note": "Also listed on the AI Infrastructure map."
       },
       {
         "date": "2026-08-31",
