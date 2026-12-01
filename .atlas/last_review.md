@@ -1,17 +1,10 @@
-Reviewed 23 items on 2026-12-01.
+Reviewed 20 items on 2026-12-01.
 
 ### Published automatically
-- `ai` sanctuary-ai: {'note': 'By 2026, Sanctuary AI had broadened from building its own humanoid robots to deploying its Physical AI software on commercially available industrial robots, while it continues to develop hydraulic robotic hands.'} https://www.sanctuary.ai
-- `ai` shield-ai: {'name': 'Shield', 'note': 'On November 5, 2026, Shield said it had agreed to buy radar maker Echodyne in a deal valued at $5.3 billion and was raising $2.5 billion, including a $1 billion Series H at a $28.8 billion post-money valuation; the deal is expected to…'} https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/
-- `ai` skydio: {'note': "On Nov. 5, 2026, Axon announced an additional $1.2 billion investment in Skydio at a $5.2 billion pre-money valuation and became Skydio's exclusive public safety distributor in the U.S. and Canada."} https://www.prnewswire.com/news-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder-302930993.html
-- `ai` wisk: {'note': 'On August 9, 2026, Boeing and Archer Aviation signed definitive agreements for Archer to acquire Wisk Aero; the deal was expected to close by the end of 2026, subject to closing conditions including the Hart-Scott-Rodino waiting period.'} https://wisk.aero/newsroom/archeracquireswisk
+- `ai` azure-ai: {'name': 'Microsoft Foundry', 'note': 'Microsoft now calls Azure AI Foundry "Microsoft Foundry" and still serves it at the same azure.microsoft.com product URL.'} https://azure.microsoft.com/en-us/products/ai-foundry
+- `ai` google-vertex-ai: {'name': 'Gemini platform', 'note': 'Google Cloud\'s Vertex AI page (cloud.google.com/vertex-ai) now presents the product as "Gemini platform", with Model Garden, Agent Studio, training, prediction and MLOps tools.'} https://cloud.google.com/vertex-ai
+- `ai` cerebras: {'url': 'https://www.cerebras.ai'} https://www.cerebras.net
+- `ai` groq: {'note': 'On August 17, 2026, Groq announced a $350 million Series A led by Disruptive, with planned participation from NVIDIA, valuing the company at $3.5 billion.'} https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud
 
 ### Waiting for review
-- `ai` merlin: {'note': 'Merlin is now a public company, Merlin, Inc., trading on Nasdaq under the ticker MRLN, and reported its third-quarter 2026 results on November 12, 2026.'} (source could not be fetched) https://investors.merlinlabs.com/
-- `ai` paige-ai: {'status': 'acquired', 'note': 'Tempus AI (also on this map) announced on Aug 22, 2025 that it was acquiring Paige for $81.25 million, paid mostly in Tempus common stock.'} (source is not the company's own site or a primary registry; source could not be fetched) https://www.tempus.com/news/pr/tempus-announces-the-acquisition-of-paige/
-- `ai` pathai: {'note': 'On 7 May 2026 Roche signed a definitive merger agreement to acquire PathAI for USD 750 million upfront plus up to USD 300 million in milestone payments, with closing expected in the second half of 2026 subject to regulatory approvals; no…'} (source is not the company's own site or a primary registry) https://www.roche.com/media/releases/med-cor-2026-05-07
-- `ai` rogo: {'url': 'https://rogo.com'} (source is not the company's own site or a primary registry) https://rogo.com/
-- `ai` tesla-autonomy: {'url': 'https://www.tesla.com/SI', 'note': 'Tesla\'s AI page now gives https://www.tesla.com/SI as its canonical URL and is titled "SI & Robotics"; it still covers FSD, Optimus and FSD inference chips.'} (source could not be fetched) https://www.tesla.com/AI
-- `ai` vercel-ai-sdk: {'url': 'https://ai-sdk.dev', 'note': 'The AI SDK documentation is now hosted at ai-sdk.dev, where docs for v7, v6 and v5 are published.'} (quote not found in fetched source) https://sdk.vercel.ai
-- `ai` zipline: {'url': 'https://www.zipline.com'} (source is not the company's own site or a primary registry) https://www.zipline.com
-- `compute` event 2026-12-01 AWS made its NVIDIA Rubin-based EC2 P7-VeraRubin UltraServers (72 Rubin GPUs in one NVLink domain, US East N. (quote not found in fetched source) https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/
+- `ai` lambda: {'url': 'https://lambda.com', 'note': 'Lambda moved its homepage from lambda.ai to lambda.com, and says services, accounts, contracts and support are unchanged.'} (source is not the company's own site or a primary registry) https://lambda.com/blog/lambda-ai-is-now-lambda-com

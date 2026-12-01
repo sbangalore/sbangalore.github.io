@@ -31,6 +31,15 @@
       "humanoid robots",
       "teleoperation",
       "home robots"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "1X | Home Robots",
+        "url": "https://www.1x.tech",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -154,6 +163,15 @@
       "clinical documentation",
       "coding",
       "ehr"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Ambience Healthcare",
+        "url": "https://www.ambiencehealthcare.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -191,6 +209,15 @@
       "drones",
       "lattice",
       "autonomous systems"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Transforming U.S. Defense Capabilities with Advanced Technology | Anduril",
+        "url": "https://www.anduril.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -222,6 +249,15 @@
       "evtol",
       "air taxi",
       "electric aviation"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Archer",
+        "url": "https://www.archer.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -300,6 +336,15 @@
       "electric aviation",
       "charging infrastructure",
       "advanced air mobility"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Home | BETA Technologies",
+        "url": "https://www.beta.team",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -495,6 +540,15 @@
       "humanoid robots",
       "general purpose robots",
       "embodied ai"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Figure",
+        "url": "https://www.figure.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -532,6 +586,15 @@
       "inspection robots",
       "critical infrastructure",
       "asset health"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Gecko Robotics",
+        "url": "https://www.geckorobotics.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -613,6 +676,15 @@
       "patient engagement",
       "voice agents",
       "safety"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Hippocratic AI | Safest Generative AI Healthcare Agent",
+        "url": "https://hippocraticai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1609,11 +1681,20 @@
       "hyperscaler",
       "managed models",
       "guardrails"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Amazon Bedrock – Build genAI applications and agents at production scale – AWS",
+        "url": "https://aws.amazon.com/bedrock/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
     "id": "azure-ai",
-    "name": "Azure AI Foundry",
+    "name": "Microsoft Foundry",
     "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
     "blurb": "Microsoft's enterprise AI platform for model access, agent building, evaluation, deployment, and governance.",
     "segment": "cloud_platforms",
@@ -1650,6 +1731,16 @@
       "hyperscaler",
       "enterprise",
       "azure"
+    ],
+    "notes": "[2026-12-01] Formerly Azure AI Foundry. Microsoft now calls Azure AI Foundry \"Microsoft Foundry\" and still serves it at the same azure.microsoft.com product URL.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Microsoft Foundry | Microsoft Azure",
+        "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1681,11 +1772,20 @@
       "gpu cloud",
       "clusters"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "The Essential Cloud for AI | CoreWeave",
+        "url": "https://www.coreweave.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "google-vertex-ai",
-    "name": "Google Vertex AI",
+    "name": "Gemini platform",
     "url": "https://cloud.google.com/vertex-ai",
     "blurb": "Google Cloud's managed AI platform for Gemini, model garden, RAG, agents, tuning, deployment, and MLOps.",
     "segment": "cloud_platforms",
@@ -1721,6 +1821,16 @@
       "hyperscaler",
       "gemini",
       "mlops"
+    ],
+    "notes": "[2026-12-01] Formerly Google Vertex AI. Google Cloud's Vertex AI page (cloud.google.com/vertex-ai) now presents the product as \"Gemini platform\", with Model Garden, Agent Studio, training, prediction and MLOps tools.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Gemini platform | Google Cloud",
+        "url": "https://cloud.google.com/vertex-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1780,7 +1890,16 @@
       "batch",
       "gpu functions"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Modal: The platform for production AI",
+        "url": "https://modal.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "runpod",
@@ -1811,7 +1930,16 @@
       "gpu marketplace",
       "inference"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "The AI Developer Cloud | Runpod",
+        "url": "https://www.runpod.io",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "together-ai",
@@ -1853,6 +1981,15 @@
       "serverless inference",
       "fine tuning",
       "gpu cloud"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Together AI | The AI Native Cloud",
+        "url": "https://www.together.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1885,7 +2022,7 @@
   {
     "id": "cerebras",
     "name": "Cerebras",
-    "url": "https://www.cerebras.net",
+    "url": "https://www.cerebras.ai",
     "blurb": "Wafer-scale AI systems and hosted inference/training, positioned around very large chips and fast inference.",
     "segment": "compute_hardware",
     "layers": [
@@ -1911,7 +2048,16 @@
       "inference",
       "accelerators"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Cerebras",
+        "url": "https://www.cerebras.net",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "groq",
@@ -1942,7 +2088,17 @@
       "accelerator",
       "low latency"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] On August 17, 2026, Groq announced a $350 million Series A led by Disruptive, with planned participation from NVIDIA, valuing the company at $3.5 billion.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Groq closes $350 million Series A, building the world's leading AI inference cloud",
+        "url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "nvidia",
@@ -1976,7 +2132,16 @@
       "networking",
       "accelerators"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+        "url": "https://www.nvidia.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "dronedeploy",

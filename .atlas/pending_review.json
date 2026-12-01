@@ -252,5 +252,32 @@
       "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
       "source_quote": "P7-VeraRubin UltraServers and P7-Rubin instances are now available through [Amazon EC2 Capacity Blocks for ML](https://aws.amazon.com/ec2/capacityblocks/)."
     }
+  },
+  {
+    "key": "recheck:ai:lambda",
+    "queued_at": "2026-12-01",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "lambda",
+      "fields": {
+        "url": "https://lambda.com",
+        "note": "Lambda moved its homepage from lambda.ai to lambda.com, and says services, accounts, contracts and support are unchanged."
+      },
+      "source": {
+        "title": "Lambda has a new address: lambda.com",
+        "url": "https://lambda.com/blog/lambda-ai-is-now-lambda-com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://lambda.com/blog/lambda-ai-is-now-lambda-com",
+      "source_quote": "Lambda has a new address: lambda.com. Your services, account, contracts, and support stay the same."
+    }
   }
 ]
