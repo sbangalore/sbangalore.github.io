@@ -65,15 +65,28 @@ def _name_token(name: str) -> str:
     return _norm(re.sub(r"\(.*?\)", "", name)).split(" ")[0]
 
 
+ABBREVIATIONS = {"inc", "corp", "co", "ltd", "llc", "st", "no", "vs", "approx", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec"}
+
+
+def _ends_sentence(head: str, end: int) -> bool:
+    kept = head[: end + 1]
+    last_word = re.split(r"[\s(]", kept[:-1])[-1].lower()
+    is_abbreviation = head[end] == "." and (len(last_word) == 1 or "." in last_word or last_word in ABBREVIATIONS)
+    return not is_abbreviation and kept.count("(") == kept.count(")")
+
+
 def clip(text: str, limit: int) -> str:
-    """Shorten to whole sentences within the limit, or to whole words with an ellipsis."""
+    """Shorten to whole sentences within the limit, else to a clause, else to whole words with an ellipsis."""
     text = text.strip()
     if len(text) <= limit:
         return text
     head = text[:limit]
-    end = max(head.rfind(". "), head.rfind("! "), head.rfind("? "))
-    if end >= limit // 3:
-        return head[: end + 1]
+    ends = [match.start() for match in re.finditer(r"[.!?] ", head) if match.start() >= limit // 3 and _ends_sentence(head, match.start())]
+    if ends:
+        return head[: ends[-1] + 1]
+    clause = head.rfind("; ")
+    if clause >= limit // 3:
+        return head[:clause] + "."
     return head[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 

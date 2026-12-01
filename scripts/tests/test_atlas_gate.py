@@ -234,6 +234,19 @@ class Helpers(unittest.TestCase):
     def test_clip_never_cuts_a_word_in_half(self):
         self.assertEqual(gate.clip("one two three four five six seven", 18), "one two three…")
 
+    def test_clip_does_not_end_on_an_initial_or_abbreviation(self):
+        text = "The servers are live. They run in US East N. Virginia and in the Oregon region for customers of Acme Inc. and its partners today."
+        self.assertEqual(gate.clip(text, 45), "The servers are live.")
+        self.assertEqual(gate.clip("Acme Inc. opened a site. It serves the whole region.", 34), "Acme Inc. opened a site.")
+
+    def test_clip_does_not_end_inside_brackets(self):
+        text = "The servers are live in two regions. More follow (see the list. It is long) over the coming year and beyond."
+        self.assertEqual(gate.clip(text, 66), "The servers are live in two regions.")
+
+    def test_clip_ends_a_long_sentence_at_a_semicolon(self):
+        text = "Roche agreed to buy PathAI for USD 750 million upfront; no closing date beyond the second half of the year was given"
+        self.assertEqual(gate.clip(text, 70), "Roche agreed to buy PathAI for USD 750 million upfront.")
+
     def test_quote_match_ignores_case_whitespace_and_curly_quotes(self):
         self.assertTrue(gate.quote_supported("the company’s  new   GPU cloud is live", "Today The Company's new GPU cloud is live."))
 
