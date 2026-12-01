@@ -1689,6 +1689,14 @@
         "url": "https://www.runpod.io/blog/runpod-hybrid-cloud",
         "provenance": "Read",
         "entity": "runpod"
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "access",
+        "summary": "AWS made its NVIDIA Rubin-based EC2 P7-VeraRubin UltraServers (72 Rubin GPUs in one NVLink domain, US East N.",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "provenance": "Read",
+        "entity": "aws-capacity-blocks"
       }
     ],
     "watchlist": [

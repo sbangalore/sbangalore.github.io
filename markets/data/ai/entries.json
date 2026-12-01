@@ -392,7 +392,7 @@
   },
   {
     "id": "cursor",
-    "name": "Cursor",
+    "name": "Grok Build",
     "url": "https://cursor.com",
     "blurb": "AI-native coding environment that packages model access, codebase context, agent workflows, and editor UX.",
     "segment": "app_infra",
@@ -411,14 +411,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2022,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "coding agent",
       "ide",
       "codebase context"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] Formerly Cursor. SpaceX completed its acquisition of Cursor in August 2026, and on 30 Nov 2026 Cursor was renamed Grok Build, becoming the Grok Build desktop app.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Cursor is now Grok Build | Grok",
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "dust",
@@ -761,6 +771,16 @@
       "industrial robotics",
       "robot programming",
       "alphabet"
+    ],
+    "notes": "[2026-12-01] On Feb 25, 2026, Intrinsic moved out of Alphabet's Other Bets and into Google. It still operates under the Intrinsic name at intrinsic.ai.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Intrinsic is joining Google to accelerate the future of physical AI.",
+        "url": "https://blog.google/alphabet/intrinsic-joins-google/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -878,6 +898,16 @@
       "autonomous flight",
       "certification",
       "aviation autonomy"
+    ],
+    "notes": "[2026-12-01] Merlin is now a public company, Merlin, Inc., trading on Nasdaq under the ticker MRLN, and reported its third-quarter 2026 results on November 12, 2026.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Investor Relations - Merlin",
+        "url": "https://investors.merlinlabs.com/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1066,12 +1096,22 @@
     ],
     "cost_tier": "enterprise",
     "founded": 2017,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "pathology",
       "cancer diagnostics",
       "biomarker ai"
+    ],
+    "notes": "[2026-12-01] Tempus AI (also on this map) announced on Aug 22, 2025 that it was acquiring Paige for $81.25 million, paid mostly in Tempus common stock.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Tempus Announces the Acquisition of Paige - Tempus",
+        "url": "https://www.tempus.com/news/pr/tempus-announces-the-acquisition-of-paige/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1107,6 +1147,16 @@
       "diagnostics",
       "digital pathology",
       "biomarkers"
+    ],
+    "notes": "[2026-12-01] On 7 May 2026 Roche signed a definitive merger agreement to acquire PathAI for USD 750 million upfront plus up to USD 300 million in milestone payments, with closing expected in the second half of 2026 subject to regulatory approvals; no…",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Roche enters into a definitive merger agreement to acquire PathAI to transform AI-driven diagnostics",
+        "url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1156,7 +1206,7 @@
   {
     "id": "rogo",
     "name": "Rogo",
-    "url": "https://rogo.ai",
+    "url": "https://rogo.com",
     "blurb": "Finance-focused AI platform for research, banker workflows, meeting prep, pitch work, and model-assisted analysis.",
     "segment": "app_infra",
     "layers": [
@@ -1185,6 +1235,15 @@
       "finance ai",
       "investment banking",
       "research workflows"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Rogo | AI for the most ambitious firms in finance",
+        "url": "https://rogo.com/",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1365,7 +1424,7 @@
   {
     "id": "tesla-autonomy",
     "name": "Tesla Autonomy",
-    "url": "https://www.tesla.com/AI",
+    "url": "https://www.tesla.com/SI",
     "blurb": "Tesla autonomy stack spanning FSD, fleet data, onboard inference, robotaxi ambitions, and embodied AI work across vehicles and robots.",
     "segment": "robotics_embodied",
     "layers": [
@@ -1399,12 +1458,22 @@
       "fleet data",
       "on-device inference",
       "robotaxi"
+    ],
+    "notes": "[2026-12-01] Tesla's AI page now gives https://www.tesla.com/SI as its canonical URL and is titled \"SI & Robotics\"; it still covers FSD, Optimus and FSD inference chips.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "SI & Robotics | Tesla",
+        "url": "https://www.tesla.com/AI",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
     "id": "vercel-ai-sdk",
     "name": "Vercel AI SDK",
-    "url": "https://sdk.vercel.ai",
+    "url": "https://ai-sdk.dev",
     "blurb": "TypeScript toolkit for building AI applications with provider abstraction, streaming UI, tool calls, and agents.",
     "segment": "app_infra",
     "layers": [
@@ -1430,7 +1499,17 @@
       "streaming ui",
       "provider abstraction"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] The AI SDK documentation is now hosted at ai-sdk.dev, where docs for v7, v6 and v5 are published.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "AI SDK",
+        "url": "https://sdk.vercel.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "waabi",
@@ -1569,7 +1648,7 @@
   {
     "id": "zipline",
     "name": "Zipline",
-    "url": "https://www.flyzipline.com",
+    "url": "https://www.zipline.com",
     "blurb": "Autonomous delivery and logistics company using drones and fleet operations for healthcare, retail, and public-sector delivery.",
     "segment": "robotics_embodied",
     "layers": [
@@ -1599,6 +1678,15 @@
       "drone delivery",
       "healthcare logistics",
       "fleet operations"
+    ],
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Drone Delivery for Food, Groceries, and Medicine | Zipline",
+        "url": "https://www.zipline.com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
     ]
   },
   {
@@ -1836,7 +1924,7 @@
   {
     "id": "lambda",
     "name": "Lambda",
-    "url": "https://lambda.ai",
+    "url": "https://lambda.com",
     "blurb": "GPU cloud and workstations focused on ML training and inference workloads.",
     "segment": "cloud_platforms",
     "layers": [
@@ -1859,7 +1947,17 @@
       "training",
       "inference"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-01] Lambda moved its homepage from lambda.ai to lambda.com, and says services, accounts, contracts and support are unchanged.",
+    "verified_at": "2026-12-01",
+    "sources": [
+      {
+        "title": "Lambda has a new address: lambda.com",
+        "url": "https://lambda.com/blog/lambda-ai-is-now-lambda-com",
+        "provenance": "read",
+        "observed_date": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "modal",
