@@ -646,5 +646,200 @@
         "target_url": "https://www.pathai.com"
       }
     ]
+  },
+  "demand_waves": {
+    "description": "The rest of this map is a supply-side view: what companies provide. This section starts from the other end, with behaviours that are growing. Each card states what is forming, read from primary sources, and what the deal monitor shows about capital and competitors. Funding and acquisitions show investor and acquirer conviction, not customer demand, so adoption and spending are stated only where a source gives them. The 'could be made easier' line is a hypothesis. Several funded competitors in one wave is recorded as a signal, not a reason to rule the wave out.",
+    "kinds": {
+      "behavioral": "Behavioural change",
+      "technological": "Technological change",
+      "formation": "Market formation"
+    },
+    "items": [
+      {
+        "kind": "technological",
+        "label": "AI-assisted programming",
+        "forming": "SpaceX completed its all-stock acquisition of Cursor in August 2026 at an implied equity value of $60 billion.",
+        "friction": "Integrating AI into everyday software development.",
+        "capital": "One very large acquisition. Other rounds in this category were reported in the press but are not verified here.",
+        "sources": [
+          {
+            "title": "SpaceX acquires Cursor (Anysphere)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "technological",
+        "label": "Inference demand outgrowing existing chips and clouds",
+        "forming": "Capital is going to several inference suppliers at once: Groq raised $350 million, Tenstorrent $1.5 billion and Crusoe $3.9 billion, while AMD agreed to buy Taalas, Microchip bought Hailo and Unconventional AI agreed to buy NeuReality.",
+        "friction": "Cheaper, faster inference that buyers can reach without building their own stack.",
+        "capital": "Three raises and three acquisitions in six months. Several funded competitors at once is the pattern this view records as a signal.",
+        "sources": [
+          {
+            "title": "Groq raise",
+            "url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Tenstorrent raise",
+            "url": "https://tenstorrent.com/en/newsroom/tenstorrent-announces-series-e",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Crusoe raise",
+            "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "AMD acquires Taalas",
+            "url": "https://newsroom.amd.com/news/amd-acquires-taalas-ai-inference/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Microchip Technology acquires Hailo",
+            "url": "https://ir.microchip.com/news-events/press-releases/detail/1406/microchip-technology-signs-definitive-agreement-to-acquire-hailo",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Unconventional AI acquires NeuReality",
+            "url": "https://unconv.ai/blog/unconventional-ai-to-acquire-neureality/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "technological",
+        "label": "Companies putting AI agents in front of customers",
+        "forming": "Sierra is raising $1.75 billion at a $30 billion valuation. Salesforce agreed to buy Cresta and Dialpad is combining with Ada. Tooling to watch and test agents is being bought too: Dynatrace acquired Arize, and CrowdStrike agreed to buy Fiddler AI and Dreadnode.",
+        "friction": "Deploying agents with the monitoring and controls a business needs.",
+        "capital": "One large raise and five acquisitions, four of them by listed software companies; LangChain also raised $300 million.",
+        "sources": [
+          {
+            "title": "Sierra raise",
+            "url": "https://sierra.ai/blog/series-f-30b",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Salesforce acquires Cresta",
+            "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Dialpad acquires Ada",
+            "url": "https://www.dialpad.com/press/dialpad-and-ada/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Dynatrace acquires Arize AI",
+            "url": "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "CrowdStrike acquires Fiddler AI",
+            "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "LangChain raise",
+            "url": "https://www.langchain.com/blog/series-c",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "behavioral",
+        "label": "Robotics and autonomy adoption",
+        "forming": "Shield is raising $2.5 billion and agreed to buy the radar maker Echodyne for $5.3 billion. Axon is investing $1.2 billion in Skydio. Archer agreed to acquire Wisk, and Cognex agreed to buy RealSense.",
+        "friction": "Purchasing, financing, deploying and maintaining robots.",
+        "capital": "Capital is concentrated in defence and public-safety autonomy. No deal in the monitor is for financing or maintaining robots.",
+        "sources": [
+          {
+            "title": "Shield (formerly Shield AI) raise",
+            "url": "https://www.prnewswire.com/news-releases/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation-302930012.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Shield acquires Echodyne",
+            "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Skydio raise",
+            "url": "https://www.axon.com/newsroom/press-releases/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Archer Aviation acquires Wisk Aero",
+            "url": "https://wisk.aero/newsroom/archeracquireswisk",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Cognex acquires RealSense",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "technological",
+        "label": "Open-weight and sovereign AI",
+        "forming": "Mistral raised €3 billion at a valuation above €21 billion. Cohere and Aleph Alpha signed a combination agreement, and Palo Alto Networks agreed to buy Applied Compute, a platform for open-weight models, for $4.5 billion.",
+        "friction": "Running and adapting open-weight models without a large in-house team.",
+        "capital": "One large raise, one combination and one acquisition.",
+        "sources": [
+          {
+            "title": "Mistral AI raise",
+            "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Cohere acquires Aleph Alpha",
+            "url": "https://www.prnewswire.com/news-releases/cohere-and-aleph-alpha-sign-agreement-to-become-the-first-transatlantic-sovereign-ai-solution-302880732.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Palo Alto Networks acquires Applied Compute",
+            "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "label": "Personal health optimization",
+        "friction": "Frequent molecular measurements and actionable interpretation."
+      },
+      {
+        "label": "AI-powered entrepreneurship",
+        "friction": "Operating an entire business without large administrative teams."
+      },
+      {
+        "label": "Personalized AI",
+        "friction": "Connecting personal data, preferences and persistent context across services."
+      }
+    ]
   }
 }

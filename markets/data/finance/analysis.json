@@ -159,5 +159,182 @@
         "note": "Completed on 2026-09-02."
       }
     ]
+  },
+  "demand_waves": {
+    "description": "The rest of this map is a supply-side view: what companies provide. This section starts from the other end, with behaviours that are growing. Each card states what is forming, read from primary sources, and what the deal monitor shows about capital and competitors. Funding and acquisitions show investor and acquirer conviction, not customer demand, so adoption and spending are stated only where a source gives them. The 'could be made easier' line is a hypothesis. Several funded competitors in one wave is recorded as a signal, not a reason to rule the wave out.",
+    "kinds": {
+      "behavioral": "Behavioural change",
+      "technological": "Technological change",
+      "formation": "Market formation"
+    },
+    "items": [
+      {
+        "kind": "technological",
+        "label": "Financial professionals using AI for research and diligence",
+        "forming": "Three market-data incumbents bought AI and data-workflow companies within four months: LSEG agreed to buy Octus for $3.535 billion, Bloomberg bought Canoe Intelligence, and Nasdaq bought Dasseti.",
+        "friction": "Specialised financial workflows and research automation.",
+        "capital": "Acquirers are incumbents buying workflow and data ownership. No funding round in this category is in the deal monitor yet.",
+        "sources": [
+          {
+            "title": "LSEG acquires Octus",
+            "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-acquire-octus-public-private-credit-solutions",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Bloomberg acquires Canoe Intelligence",
+            "url": "https://www.prnewswire.com/news-releases/bloomberg-to-acquire-canoe-intelligence-taking-a-defining-step-in-its-mission-to-transform-private-markets-investing-302837466.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Nasdaq acquires Dasseti",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-to-acquire-dasseti-expanding-evestments-institutional-network",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "formation",
+        "label": "Prediction markets",
+        "forming": "Kalshi raised $1 billion at a $40 billion valuation in October 2026. IG Group agreed to buy the prediction-markets operator Underdog for up to about $1.3 billion. The CFTC approved a perpetual contract on Kalshi in May 2026.",
+        "friction": "Discovering, understanding and managing economic exposures across venues.",
+        "capital": "One venue raising at scale and one acquisition by a listed broker.",
+        "sources": [
+          {
+            "title": "Kalshi raise",
+            "url": "https://news.kalshi.com/p/kalshi-series-g-40-billion-valuation",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "IG Group acquires Underdog",
+            "url": "https://www.iggroup.com/investor-relations/press-releases/2026/acquisition-of-underdog",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "CFTC approves Kalshi's bitcoin perpetual contract",
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9240-26",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "formation",
+        "label": "Businesses holding and moving money in stablecoins and deposit tokens",
+        "forming": "The first federal stablecoin rule takes effect on 18 January 2027. Circle agreed to buy the cross-border payments company Tazapay. J.P. Morgan's deposit token went live on a second public chain, and Swift's shared ledger for tokenized deposits reached initial use with 17 banks.",
+        "friction": "Unified treasury and currency management across currencies and jurisdictions.",
+        "capital": "The activity in the deal monitor is by an issuer and by banks, not by new treasury software companies.",
+        "sources": [
+          {
+            "title": "Circle acquires Tazapay",
+            "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000267/final_sept82026announcem.htm",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "OCC final rule implementing the GENIUS Act",
+            "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "J.P. Morgan: JPM Coin deposit token goes live on Ethereum",
+            "url": "https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Swift's blockchain ledger ready for initial use with 17 banks",
+            "url": "https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "behavioral",
+        "label": "Institutions and retirement plans allocating to private assets",
+        "forming": "A proposed Labor Department rule would make valuation and liquidity explicit factors for 401(k) fiduciaries choosing alternative assets. The Financial Stability Board warned in May 2026 that valuation opacity in private credit can amplify stress.",
+        "friction": "Integrated diligence, valuation and monitoring of private assets.",
+        "capital": "The same three incumbent acquisitions (Octus, Canoe, Dasseti) are all aimed at private-markets data and workflow.",
+        "adoption": "The Labor Department says that historically almost no defined-contribution plans have used alternative assets, so retirement-plan adoption starts near zero.",
+        "sources": [
+          {
+            "title": "Department of Labor proposes rule on alternative investments in 401(k) plans",
+            "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20260330",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "FSB warns on private credit vulnerabilities",
+            "url": "https://www.fsb.org/2026/05/fsb-warns-on-private-credit-vulnerabilities/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "LSEG acquires Octus",
+            "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-acquire-octus-public-private-credit-solutions",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Bloomberg acquires Canoe Intelligence",
+            "url": "https://www.prnewswire.com/news-releases/bloomberg-to-acquire-canoe-intelligence-taking-a-defining-step-in-its-mission-to-transform-private-markets-investing-302837466.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "behavioral",
+        "label": "Investors trading around the clock",
+        "forming": "Nasdaq begins 23-hour, five-day equity trading on 6 December 2026, and the CFTC opened the way for single-stock perpetual futures in November 2026.",
+        "friction": "Continuous portfolio monitoring and risk management.",
+        "capital": "No deal in the monitor is aimed at this yet.",
+        "adoption": "An SEC commissioner says extended-hours trading is still under 1% of volume and concentrated in a few stocks.",
+        "sources": [
+          {
+            "title": "Nasdaq: 23-hour, five-day trading begins 6 December 2026",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "CFTC chairman on equity perpetual futures",
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9319-26",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "SEC commissioner: extended-hours trading is under 1% of volume",
+            "url": "https://www.sec.gov/newsroom/speeches-statements/peirce-remarks-sec-roundtable-091726",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "label": "Individuals managing sophisticated portfolios",
+        "friction": "AI-native investment research and portfolio management."
+      },
+      {
+        "label": "Small teams launching investment funds",
+        "friction": "Integrated research, execution, risk and fund operations."
+      },
+      {
+        "label": "Entrepreneurs acquiring small businesses",
+        "friction": "Acquisition sourcing, underwriting and operating infrastructure."
+      },
+      {
+        "label": "Companies deploying autonomous AI agents",
+        "friction": "Financial controls, permissions and transaction management."
+      }
+    ]
   }
 }
