@@ -63,7 +63,53 @@ const MAPS = {
       researchLedger: "./data/finance/research_ledger.json",
     },
   },
+  compute: {
+    key: "compute",
+    label: "Compute Markets",
+    kicker: "Compute as a financializable resource",
+    title: "Compute markets infrastructure",
+    lede: "How GPU capacity is produced, procured, contracted, financed, transferred, priced, verified, reconciled and settled, compared function by function with equities, commodities, electricity, FX, fixed income and crypto.",
+    assetLabel: "Resources",
+    assetSingular: "Compute resource",
+    assetCopy: "Which hardware generation, capacity form or physical input the product touches.",
+    coverageLabel: "Resource coverage",
+    verticalLabel: "",
+    verticalSingular: "",
+    verticalCopy: "",
+    verticalCoverageLabel: "",
+    stackLabel: "Financial functions",
+    stackFilterLabel: "Only financial or intermediary functions",
+    stackPredicate: (entry) => (entry.pb_functions || []).length > 0,
+    primaryFlow: ["Capacity flow", "Power to workload"],
+    secondaryFlow: ["Money and risk flow", "Workload back to capital"],
+    literatureTitle: "Compute pricing research and paper-to-product lineage",
+    unbuiltLabel: "Openings and no-go record",
+    unbuiltTitle: "Compute market structures and what blocks them",
+    unbuiltCountLabel: "ideas",
+    paths: {
+      taxonomy: "./data/compute/taxonomy.json",
+      entries: "./data/compute/entries.json",
+      unbuilt: "./data/compute/unbuilt.json",
+      literature: "./data/compute/literature.json",
+      marketStructure: "./data/compute/market_structure.json",
+      researchLedger: "./data/compute/research_ledger.json",
+      analysis: "./data/compute/analysis.json",
+    },
+  },
 };
+
+const OPTIONAL_FACETS = [
+  { key: "vertical", taxonomyKey: "verticals" },
+  { key: "mechanism", taxonomyKey: "market_mechanisms" },
+  { key: "adapter", taxonomyKey: "adapter_shapes" },
+  { key: "lifecycle", taxonomyKey: "lifecycle_functions" },
+  { key: "pb", taxonomyKey: "pb_functions" },
+];
+
+function facetEnabled(key) {
+  const facet = OPTIONAL_FACETS.find((item) => item.key === key);
+  return !facet || Boolean(taxonomy[facet.taxonomyKey]?.length);
+}
 
 const state = {
   map: "ai",
@@ -81,6 +127,8 @@ const state = {
     status: new Set(),
     mechanism: new Set(),
     adapter: new Set(),
+    lifecycle: new Set(),
+    pb: new Set(),
   },
 };
 
@@ -90,6 +138,7 @@ let unbuilt = { items: [] };
 let literature = { sources: [], recent_signals: [] };
 let marketStructure = { markets: [] };
 let researchLedger = { items: [] };
+let analysis = {};
 let lookup = {};
 
 const $ = (id) => document.getElementById(id);
@@ -115,6 +164,8 @@ function buildLookup() {
     vertical: listLookup("verticals"),
     mechanism: listLookup("market_mechanisms"),
     adapter: listLookup("adapter_shapes"),
+    lifecycle: listLookup("lifecycle_functions"),
+    pb: listLookup("pb_functions"),
   };
 }
 
@@ -170,9 +221,7 @@ function writeUrlState() {
   if (state.stackOnly) params.set("stack", "1");
   if (state.sort !== "segment") params.set("sort", state.sort);
   for (const [facet, values] of Object.entries(state.filters)) {
-    if (facet === "vertical" && !taxonomy.verticals?.length) continue;
-    if (facet === "mechanism" && !taxonomy.market_mechanisms?.length) continue;
-    if (facet === "adapter" && !taxonomy.adapter_shapes?.length) continue;
+    if (!facetEnabled(facet)) continue;
     if (values.size) params.set(facet, [...values].join(","));
   }
   const query = params.toString();
@@ -193,6 +242,9 @@ function textBlob(entry) {
     entry.notes,
     ...(entry.market_mechanisms || []).map((key) => itemLabel("mechanism", key)),
     ...(entry.adapter_shapes || []).map((key) => itemLabel("adapter", key)),
+    ...(entry.lifecycle || []).map((key) => itemLabel("lifecycle", key)),
+    ...(entry.pb_functions || []).map((key) => itemLabel("pb", key)),
+    entry.pb_note,
     ...(entry.tags || []),
     ...(entry.notable || []),
     ...entryVerticals(entry).map((key) => itemLabel("vertical", key)),
@@ -246,6 +298,8 @@ function entryMatches(entry) {
   if (state.filters.status.size && !state.filters.status.has(entry.status || "active")) return false;
   if (taxonomy.market_mechanisms?.length && !intersects(entry.market_mechanisms, state.filters.mechanism)) return false;
   if (taxonomy.adapter_shapes?.length && !intersects(entry.adapter_shapes, state.filters.adapter)) return false;
+  if (taxonomy.lifecycle_functions?.length && !intersects(entry.lifecycle, state.filters.lifecycle)) return false;
+  if (taxonomy.pb_functions?.length && !intersects(entry.pb_functions, state.filters.pb)) return false;
   return true;
 }
 
@@ -264,6 +318,8 @@ function matrixEntries() {
     if (state.filters.status.size && !state.filters.status.has(entry.status || "active")) return false;
     if (taxonomy.market_mechanisms?.length && !intersects(entry.market_mechanisms, state.filters.mechanism)) return false;
     if (taxonomy.adapter_shapes?.length && !intersects(entry.adapter_shapes, state.filters.adapter)) return false;
+    if (taxonomy.lifecycle_functions?.length && !intersects(entry.lifecycle, state.filters.lifecycle)) return false;
+    if (taxonomy.pb_functions?.length && !intersects(entry.pb_functions, state.filters.pb)) return false;
     return true;
   });
 }
@@ -318,9 +374,12 @@ function renderMapChrome() {
 function updateViewVisibility() {
   document.querySelectorAll("[data-view-section]").forEach((section) => {
     const views = (section.dataset.viewSection || "").split(" ");
+    const analysisKey = section.dataset.analysis;
+    const analysisData = analysisKey ? analysis[analysisKey] : null;
     const available =
       (section.id !== "verticalMaturityShell" || Boolean(taxonomy.verticals?.length)) &&
-      (section.id !== "marketStructureShell" || Boolean((marketStructure.markets || []).length));
+      (section.id !== "marketStructureShell" || Boolean((marketStructure.markets || []).length)) &&
+      (!analysisKey || Boolean(analysisData?.rows?.length || analysisData?.functions?.length || analysisData?.items?.length || analysisData?.audiences?.length || analysisData?.events?.length));
     section.hidden = !available || !views.includes(state.view);
   });
 }
@@ -346,6 +405,8 @@ function facetConfigs() {
     ...(taxonomy.verticals?.length ? [{ key: "vertical", title: config.verticalSingular, items: taxonomy.verticals, entryKey: "verticals" }] : []),
     ...(taxonomy.market_mechanisms?.length ? [{ key: "mechanism", title: "Mechanism", items: taxonomy.market_mechanisms, entryKey: "market_mechanisms" }] : []),
     ...(taxonomy.adapter_shapes?.length ? [{ key: "adapter", title: "Adapter shape", items: taxonomy.adapter_shapes, entryKey: "adapter_shapes" }] : []),
+    ...(taxonomy.lifecycle_functions?.length ? [{ key: "lifecycle", title: "Lifecycle function", items: taxonomy.lifecycle_functions, entryKey: "lifecycle" }] : []),
+    ...(taxonomy.pb_functions?.length ? [{ key: "pb", title: "Prime-brokerage function", items: taxonomy.pb_functions, entryKey: "pb_functions" }] : []),
     { key: "region", title: "Region", items: taxonomy.regions, entryKey: "region" },
     { key: "cost", title: "Cost", items: taxonomy.cost_tiers, entryKey: "cost_tier" },
     { key: "status", title: "Status", items: taxonomy.statuses, entryKey: "status" },
@@ -751,9 +812,7 @@ function activeFilterHtml() {
   if (state.query) chips.push({ label: `Search: ${state.query}`, facet: "query" });
   if (state.stackOnly) chips.push({ label: activeMap().stackLabel, facet: "stack" });
   for (const [facet, values] of Object.entries(state.filters)) {
-    if (facet === "vertical" && !taxonomy.verticals?.length) continue;
-    if (facet === "mechanism" && !taxonomy.market_mechanisms?.length) continue;
-    if (facet === "adapter" && !taxonomy.adapter_shapes?.length) continue;
+    if (!facetEnabled(facet)) continue;
     for (const value of values) {
       const kind = facet === "cost" ? "cost" : facet;
       chips.push({ label: itemLabel(kind, value), facet, value });
@@ -850,9 +909,249 @@ function openDetail(id) {
         ? `<section class="detail-section"><h3>Notable</h3><ul>${entry.notable.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>`
         : ""
     }
+    ${
+      entry.lifecycle?.length || entry.pb_functions?.length || entry.pb_note
+        ? `<section class="detail-section"><h3>Functions performed</h3>
+            <div class="badge-row">${(entry.lifecycle || []).map((key) => badge(itemLabel("lifecycle", key))).join("")}</div>
+            ${entry.pb_functions?.length ? `<p><strong>Prime-brokerage functions:</strong> ${entry.pb_functions.map((key) => escapeHtml(itemLabel("pb", key))).join(", ")}</p>` : ""}
+            ${entry.pb_note ? `<p>${escapeHtml(entry.pb_note)}</p>` : ""}
+          </section>`
+        : ""
+    }
     ${renderLineage(entry.lineage)}
+    ${renderSourceList(entry.sources)}
   `;
   $("detailDialog").showModal();
+}
+
+function renderSourceList(sources = []) {
+  const safe = sources.filter((ref) => /^https:\/\//.test(ref.url || ""));
+  if (!safe.length) return "";
+  return `
+    <section class="detail-section">
+      <h3>Sources</h3>
+      <ul class="source-refs">
+        ${safe
+          .map(
+            (ref) => `<li><a href="${escapeHtml(ref.url)}" target="_blank" rel="noreferrer">${escapeHtml(ref.title || ref.url)}</a> <small>${escapeHtml([ref.provenance, ref.observed_date].filter(Boolean).join(", "))}</small></li>`,
+          )
+          .join("")}
+      </ul>
+    </section>
+  `;
+}
+
+function statusLevel(key) {
+  return (analysis.status_levels || []).find((level) => level.key === key);
+}
+
+function statusChip(key) {
+  if (!key) return "";
+  const level = statusLevel(key);
+  return `<span class="status-chip status-chip--${escapeHtml(key)}" title="${escapeHtml(level?.description || "")}">${escapeHtml(level?.label || key)}</span>`;
+}
+
+function entryLink(name) {
+  const entry = entries.find((item) => item.id === name || item.name === name);
+  return entry ? `<button class="inline-entry" type="button" data-entry-id="${escapeHtml(entry.id)}">${escapeHtml(entry.name)}</button>` : `<span class="inline-name">${escapeHtml(name)}</span>`;
+}
+
+function renderStatusLegend(rootId) {
+  const root = $(rootId);
+  if (root) root.innerHTML = (analysis.status_levels || []).map((level) => statusChip(level.key)).join("");
+}
+
+function renderLifecycle() {
+  const lifecycle = analysis.lifecycle;
+  if (!lifecycle?.rows?.length) return;
+  const comparators = lifecycle.comparators || [];
+  $("lifecycleDescription").textContent = lifecycle.description || "";
+  renderStatusLegend("lifecycleLegend");
+  const head = `<tr><th scope="col">Function</th><th scope="col">Compute today</th>${comparators.map((item) => `<th scope="col">${escapeHtml(item.label)}</th>`).join("")}</tr>`;
+  const body = lifecycle.rows
+    .filter((row) => !state.filters.lifecycle.size || state.filters.lifecycle.has(row.key))
+    .map(
+      (row) => `
+      <tr>
+        <th scope="row">
+          <strong>${escapeHtml(row.label)}</strong>
+          <span class="lifecycle-layers">${(row.layers || []).map((key) => escapeHtml(itemLabel("layer", key).split(" — ")[0])).join(" · ")}</span>
+        </th>
+        <td class="lifecycle-compute">
+          ${statusChip(row.status)}
+          <p>${escapeHtml(row.compute)}</p>
+          ${row.examples?.length ? `<div class="inline-entries">${row.examples.map(entryLink).join("")}</div>` : ""}
+          ${row.difference ? `<p class="lifecycle-diff"><strong>Differs:</strong> ${escapeHtml(row.difference)}</p>` : ""}
+        </td>
+        ${comparators.map((item) => `<td>${escapeHtml(row.comparators?.[item.key] || "")}</td>`).join("")}
+      </tr>`,
+    )
+    .join("");
+  $("lifecycleTable").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+}
+
+function renderCapabilityMatrix() {
+  const matrix = analysis.capability_matrix;
+  if (!matrix?.rows?.length) return;
+  $("capabilityDescription").textContent = matrix.description || "";
+  renderStatusLegend("capabilityLegend");
+  const columns = matrix.columns || [];
+  const head = `<tr><th scope="col">Capability</th>${columns.map((col) => `<th scope="col">${escapeHtml(col.label)}</th>`).join("")}</tr>`;
+  const body = matrix.rows
+    .map(
+      (row) => `
+      <tr>
+        <th scope="row"><strong>${escapeHtml(row.label)}</strong>${row.why ? `<span>${escapeHtml(row.why)}</span>` : ""}</th>
+        ${columns
+          .map((col) => {
+            const cell = row.cells?.[col.key] || {};
+            return `<td>${statusChip(cell.status)}<p>${escapeHtml(cell.note || "")}</p></td>`;
+          })
+          .join("")}
+      </tr>`,
+    )
+    .join("");
+  $("capabilityTable").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+}
+
+function renderPrimeBrokerage() {
+  const pb = analysis.prime_brokerage;
+  if (!pb?.functions?.length) return;
+  $("primeBrokerDescription").textContent = pb.description || "";
+  $("primeBrokerVerdict").innerHTML = pb.verdict ? `<strong>Verdict.</strong> ${escapeHtml(pb.verdict)}` : "";
+  $("primeBrokerGrid").innerHTML = pb.functions
+    .map(
+      (fn, index) => `
+      <article class="analysis-card">
+        <div class="analysis-card__top">
+          <span class="analysis-card__rank">${index + 1}</span>
+          ${statusChip(fn.status)}
+        </div>
+        <strong>${escapeHtml(fn.label)}</strong>
+        <p>${escapeHtml(fn.finding)}</p>
+        ${fn.performers?.length ? `<div class="inline-entries"><span>Who does it</span>${fn.performers.map(entryLink).join("")}</div>` : ""}
+        ${fn.traditional_analog ? `<p class="analysis-card__meta"><strong>Traditional analog:</strong> ${escapeHtml(fn.traditional_analog)}</p>` : ""}
+        ${fn.constraint ? `<p class="analysis-card__meta"><strong>Constraint:</strong> ${escapeHtml(fn.constraint)}</p>` : ""}
+        ${renderInlineSources(fn.sources)}
+      </article>`,
+    )
+    .join("");
+  $("primeBrokerExclusions").innerHTML = pb.not_prime_brokers
+    ? `<strong>Not classified as prime brokers.</strong> ${escapeHtml(pb.not_prime_brokers.note)} ${(pb.not_prime_brokers.entries || []).map(entryLink).join("")}`
+    : "";
+}
+
+function renderInlineSources(sources = []) {
+  const safe = sources.filter((ref) => /^https:\/\//.test(ref.url || ""));
+  if (!safe.length) return "";
+  return `<ul class="analysis-sources">${safe.map((ref) => `<li><a href="${escapeHtml(ref.url)}" target="_blank" rel="noreferrer">${escapeHtml(ref.title || ref.url)}</a> <small>${escapeHtml([ref.provenance, ref.observed_date].filter(Boolean).join(", "))}</small></li>`).join("")}</ul>`;
+}
+
+function renderMissingCapabilities() {
+  const gaps = analysis.missing_capabilities;
+  if (!gaps?.items?.length) return;
+  $("gapsDescription").textContent = gaps.description || "";
+  const visible = state.view === "overview" ? gaps.items.slice(0, 4) : gaps.items;
+  $("gapsCount").textContent = state.view === "overview" ? `${visible.length} of ${gaps.items.length}` : `${gaps.items.length} capabilities`;
+  $("gapsGrid").innerHTML = visible
+    .map(
+      (gap) => `
+      <article class="analysis-card">
+        <div class="analysis-card__top">
+          <span class="analysis-card__rank">${escapeHtml(gap.rank)}</span>
+          <span class="verdict-chip verdict-chip--${escapeHtml(gap.reading)}">${escapeHtml(gaps.readings?.[gap.reading] || gap.reading)}</span>
+          ${statusChip(gap.status)}
+        </div>
+        <strong>${escapeHtml(gap.label)}</strong>
+        <p>${escapeHtml(gap.why_missing)}</p>
+        <dl>
+          <dt>Physical or contractual cause</dt><dd>${escapeHtml(gap.structural_cause || "")}</dd>
+          <dt>Demand evidence</dt><dd>${escapeHtml(gap.demand_evidence || "")}</dd>
+          <dt>Would change the reading</dt><dd>${escapeHtml(gap.tripwire || "")}</dd>
+        </dl>
+        ${renderInlineSources(gap.sources)}
+      </article>`,
+    )
+    .join("");
+}
+
+function renderDiscovery() {
+  const discovery = analysis.customer_discovery;
+  if (!discovery?.audiences?.length) return;
+  $("discoveryDescription").textContent = discovery.description || "";
+  $("discoveryGrid").innerHTML = discovery.audiences
+    .map(
+      (audience) => `
+      <article class="analysis-card">
+        <strong>${escapeHtml(audience.label)}</strong>
+        <p>${escapeHtml(audience.who || "")}</p>
+        <ol>${(audience.questions || []).map((q) => `<li>${escapeHtml(q)}</li>`).join("")}</ol>
+        ${audience.disqualifiers?.length ? `<p class="analysis-card__meta"><strong>Stop if:</strong> ${audience.disqualifiers.map(escapeHtml).join(" · ")}</p>` : ""}
+      </article>`,
+    )
+    .join("");
+  $("discoveryRules").innerHTML = (discovery.rules || []).map((rule) => `<li>${escapeHtml(rule)}</li>`).join("");
+}
+
+function renderLaunchTracker() {
+  const tracker = analysis.launch_tracker;
+  if (!tracker?.events?.length) return;
+  $("launchDescription").textContent = tracker.description || "";
+  const kinds = tracker.kinds || [];
+  const kindLabel = (key) => kinds.find((kind) => kind.key === key)?.label || key;
+  const events = [...tracker.events].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const visible = state.view === "overview" ? events.slice(0, 8) : events;
+  $("launchCount").textContent = state.view === "overview" ? `${visible.length} of ${events.length} events` : `${events.length} events`;
+  $("launchList").innerHTML = visible
+    .map(
+      (event) => `
+      <li class="launch-row">
+        <time datetime="${escapeHtml(event.date)}">${escapeHtml(event.date)}</time>
+        <span class="launch-kind launch-kind--${escapeHtml(event.kind)}">${escapeHtml(kindLabel(event.kind))}</span>
+        <div>
+          <strong>${event.entity ? entryLink(event.entity) : ""}</strong>
+          <p>${escapeHtml(event.summary)}</p>
+          ${/^https:\/\//.test(event.url || "") ? `<a href="${escapeHtml(event.url)}" target="_blank" rel="noreferrer">${escapeHtml(event.provenance || "source")}</a>` : ""}
+        </div>
+      </li>`,
+    )
+    .join("");
+  $("launchWatch").innerHTML = (tracker.watchlist || [])
+    .map((item) => `<li><strong>${escapeHtml(item.label)}</strong> ${escapeHtml(item.signal)}</li>`)
+    .join("");
+}
+
+function renderNoGo() {
+  const record = analysis.no_go_record;
+  if (!record?.items?.length) return;
+  $("noGoDescription").textContent = record.description || "";
+  $("noGoGrid").innerHTML = record.items
+    .map(
+      (item) => `
+      <article class="analysis-card">
+        <div class="analysis-card__top">
+          <span class="verdict-chip verdict-chip--${escapeHtml(item.outcome)}">${escapeHtml(item.outcome_label || item.outcome)}</span>
+          <small>${escapeHtml(item.decided)}</small>
+        </div>
+        <strong>${escapeHtml(item.label)}</strong>
+        <p>${escapeHtml(item.finding)}</p>
+        <dl>
+          <dt>Revive only if</dt><dd>${escapeHtml(item.revive_if || "")}</dd>
+          <dt>This review</dt><dd>${escapeHtml(item.this_review || "")}</dd>
+        </dl>
+      </article>`,
+    )
+    .join("");
+}
+
+function renderAnalysis() {
+  renderLifecycle();
+  renderCapabilityMatrix();
+  renderPrimeBrokerage();
+  renderMissingCapabilities();
+  renderDiscovery();
+  renderLaunchTracker();
+  renderNoGo();
 }
 
 function collectLiterature() {
@@ -1040,6 +1339,7 @@ function renderAll() {
   renderResearchLedger();
   renderLiterature();
   renderUnbuilt();
+  renderAnalysis();
   updateViewVisibility();
   $("searchInput").value = state.query;
   $("stackOnly").checked = state.stackOnly;
@@ -1162,6 +1462,7 @@ async function loadActiveDataset() {
     loadJson(paths.marketStructure),
     loadJson(paths.researchLedger),
   ]);
+  analysis = paths.analysis ? await loadJson(paths.analysis) : {};
   buildLookup();
 }
 

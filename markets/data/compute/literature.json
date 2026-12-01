@@ -1,0 +1,91 @@
+{
+  "description": "Research on compute pricing, derivatives and market design. Search snippets are leads only; 'full text read' or 'abstract read' is stated where it applies.",
+  "sources": [
+    {
+      "id": "arxiv-qfin",
+      "name": "arXiv q-fin",
+      "type": "preprint server",
+      "url": "https://arxiv.org/list/q-fin/new",
+      "focus": [
+        "pricing",
+        "market microstructure"
+      ]
+    },
+    {
+      "id": "ssrn",
+      "name": "SSRN",
+      "type": "working papers",
+      "url": "https://www.ssrn.com",
+      "focus": [
+        "compute futures",
+        "securitization"
+      ]
+    },
+    {
+      "id": "fia-marketvoice",
+      "name": "FIA MarketVoice",
+      "type": "industry",
+      "url": "https://www.fia.org/marketvoice",
+      "focus": [
+        "listed derivatives",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "cftc-filings",
+      "name": "CFTC product filings",
+      "type": "regulator",
+      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings",
+      "focus": [
+        "contract specs",
+        "review status"
+      ]
+    }
+  ],
+  "recent_signals": [
+    {
+      "id": "borrageiro-2026",
+      "title": "Markets for Compute and Inference: Structure, Financing, and Risk Transfer",
+      "authors": "Gabriel Borrageiro",
+      "year": 2026,
+      "published_date": "2026-11-15",
+      "venue": "arXiv; abstract read",
+      "url": "https://arxiv.org/abs/2611.20242",
+      "signal": "Surveys compute market structure, financing and risk transfer.",
+      "map_implication": "Closest academic analog to this map; compare taxonomies."
+    },
+    {
+      "id": "bandi-su-2026",
+      "title": "(Early) AI Compute Asset Pricing",
+      "authors": "Federico M. Bandi, Yinan Su",
+      "year": 2026,
+      "published_date": "2026-07-13",
+      "venue": "arXiv; abstract read",
+      "url": "https://arxiv.org/abs/2607.12156",
+      "signal": "Pricing framework and synthetic futures panel; notes non-storability complicates spot-futures links.",
+      "map_implication": "Supports treating storage as structurally infeasible."
+    },
+    {
+      "id": "xing-2026",
+      "title": "AI Token Futures Market: Commoditization of Compute and Derivatives Contract Design",
+      "authors": "Yicai Xing",
+      "year": 2026,
+      "published_date": "2026-03",
+      "venue": "arXiv; reported (snippet)",
+      "url": "https://arxiv.org/abs/2603.21690",
+      "signal": "Contract design for token-denominated futures.",
+      "map_implication": "Inference capacity may standardize sooner than GPU-hours."
+    },
+    {
+      "id": "fia-benchmarks-2026",
+      "title": "Compute futures: benchmark firms split on what to price",
+      "authors": "FIA MarketVoice",
+      "year": 2026,
+      "published_date": "2026-11-13",
+      "venue": "Industry; read",
+      "url": "https://www.fia.org/marketvoice/articles/compute-futures-benchmark-firms-split-what-price",
+      "signal": "Index providers disagree on on-demand vs reserved vs output units.",
+      "map_implication": "Standard deliverable is the top missing capability."
+    }
+  ]
+}

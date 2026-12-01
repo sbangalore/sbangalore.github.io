@@ -36,7 +36,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- .atlas/candidate_inbox.json; then
+          if git diff --quiet -- .atlas/candidate_inbox.json && git diff --quiet -- .atlas/page_state.json && ! git ls-files --others --exclude-standard -- .atlas | grep -q .; then
             echo "No candidate changes"
             exit 0
           fi
@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add .atlas/candidate_inbox.json
+          git add .atlas/candidate_inbox.json .atlas/page_state.json
           git commit -m "Refresh atlas evidence candidates"
           git push --force-with-lease origin "$branch"
           if ! gh pr view "$branch" >/dev/null 2>&1; then

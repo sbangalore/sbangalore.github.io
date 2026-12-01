@@ -1,0 +1,540 @@
+{
+  "segments": [
+    {
+      "key": "energy_power",
+      "label": "Energy & Power Contracting",
+      "description": "Power purchase agreements, utility interconnection, behind-the-meter generation and power marketers. The input compute is made from.",
+      "color": "#a3a31a",
+      "flow": "input"
+    },
+    {
+      "key": "capacity_owners",
+      "label": "Infrastructure Owners & Developers",
+      "description": "Datacenter developers, hyperscaler campuses, and power-rich sites converted to AI/HPC. They own the shell, power and often the hardware.",
+      "color": "#64748b",
+      "flow": "production"
+    },
+    {
+      "key": "gpu_clouds",
+      "label": "GPU Clouds & Capacity Producers",
+      "description": "Operators that turn hardware into sellable GPU-hours. Selling your own capacity does not make a firm a broker or prime broker.",
+      "color": "#0ea5e9",
+      "flow": "production"
+    },
+    {
+      "key": "marketplaces_spot",
+      "label": "Marketplaces & Spot Venues",
+      "description": "Venues where many suppliers list capacity and buyers take it at posted, bid or auction prices, including decentralized networks.",
+      "color": "#4f6ef7",
+      "flow": "venue"
+    },
+    {
+      "key": "brokers_procurement",
+      "label": "Brokers & Procurement Platforms",
+      "description": "Agents and platforms that source, compare, negotiate or resell capacity across providers, and inference-capacity resellers.",
+      "color": "#22c55e",
+      "flow": "access"
+    },
+    {
+      "key": "orchestration",
+      "label": "Orchestration & Workload Execution",
+      "description": "Schedulers and multi-cloud control planes that place work on capacity. They make capacity portable, which is a precondition for fungibility.",
+      "color": "#14b8a6",
+      "flow": "access"
+    },
+    {
+      "key": "exchanges_derivatives",
+      "label": "Exchanges & Derivatives",
+      "description": "Listed or announced futures, event contracts and perpetuals on compute prices, and the venues that run them.",
+      "color": "#ef4444",
+      "flow": "venue"
+    },
+    {
+      "key": "data_benchmarks",
+      "label": "Price Data & Performance Benchmarks",
+      "description": "Rental price indices, transaction data, and performance or reliability benchmarks that define what a unit of compute is.",
+      "color": "#ec4899",
+      "flow": "data_rail"
+    },
+    {
+      "key": "financing_credit",
+      "label": "Lenders, Lessors & Credit",
+      "description": "GPU-backed loans, delayed-draw facilities, ABS, equipment leasing and vendor finance, including traditional banks and private credit.",
+      "color": "#a855f7",
+      "flow": "capital"
+    },
+    {
+      "key": "finops_reconciliation",
+      "label": "FinOps, Commitments & Reconciliation",
+      "description": "Cost visibility, commitment portfolio management and usage reconciliation. The closest existing analog to portfolio management for compute.",
+      "color": "#f59e0b",
+      "flow": "post_trade"
+    },
+    {
+      "key": "verification_attestation",
+      "label": "Delivery Verification & Attestation",
+      "description": "Proof that contracted compute was delivered as specified: hardware attestation, verifiable computation, acceptance testing.",
+      "color": "#84cc16",
+      "flow": "post_trade"
+    },
+    {
+      "key": "clearing_settlement",
+      "label": "Clearing, Billing & Settlement",
+      "description": "Central counterparties for compute derivatives and consolidated billing or merchant-of-record services across providers.",
+      "color": "#334155",
+      "flow": "post_trade"
+    },
+    {
+      "key": "insurance_guarantees",
+      "label": "Insurance & Guarantees",
+      "description": "Commitment guarantees, residual-value cover, equipment and construction insurance, and capacity backstops.",
+      "color": "#d97706",
+      "flow": "risk"
+    }
+  ],
+  "layers": [
+    {
+      "key": "venue_liquidity",
+      "label": "L1 — Venue / Liquidity",
+      "description": "Where capacity or a compute contract is matched: marketplaces, auctions, exchanges."
+    },
+    {
+      "key": "connectivity_execution",
+      "label": "L2 — Connectivity / Execution",
+      "description": "Brokerage, procurement APIs and the schedulers that turn a purchase into a running workload."
+    },
+    {
+      "key": "data_feeds",
+      "label": "L3 — Data / Feeds",
+      "description": "Price, availability and performance data."
+    },
+    {
+      "key": "analytics_apps",
+      "label": "L4 — Analytics / Applications",
+      "description": "Cost, commitment, risk and underwriting tools on top of the data."
+    },
+    {
+      "key": "infra_plumbing",
+      "label": "L5 — Infrastructure / Plumbing",
+      "description": "Clearing, billing, settlement, identity, credit and collateral plumbing."
+    },
+    {
+      "key": "physical_production",
+      "label": "C1 — Physical production",
+      "description": "Compute-only. Power, sites, cooling and hardware that must exist before a unit can be sold. A financial asset has no production function; electricity does."
+    },
+    {
+      "key": "delivery_metering",
+      "label": "C2 — Delivery & metering",
+      "description": "Compute-only. A GPU-hour is delivered at a quality level (interconnect, failures, throughput) that must be measured. Securities settle by title transfer; electricity is metered but homogeneous."
+    },
+    {
+      "key": "workload_portability",
+      "label": "C3 — Workload portability",
+      "description": "Compute-only. Whether a buyer can actually use a substitute unit depends on software stack, data location, network fabric and region. Financial units are substitutable by definition."
+    },
+    {
+      "key": "contract_rights",
+      "label": "C4 — Contract rights & consent",
+      "description": "Compute-only in practice. Reserved capacity is a bilateral service contract; assignment usually needs provider consent, KYC and export-control screening of the new user."
+    }
+  ],
+  "asset_classes": [
+    {
+      "key": "hopper",
+      "label": "Hopper (H100/H200)"
+    },
+    {
+      "key": "blackwell",
+      "label": "Blackwell (B200/GB200/B300)"
+    },
+    {
+      "key": "amd_instinct",
+      "label": "AMD Instinct"
+    },
+    {
+      "key": "custom_accelerators",
+      "label": "TPU / Trainium / other ASICs"
+    },
+    {
+      "key": "consumer_gpu",
+      "label": "Consumer & prosumer GPUs",
+      "description": "RTX-class cards, common on peer marketplaces."
+    },
+    {
+      "key": "cpu_cloud",
+      "label": "General cloud (CPU / VM)",
+      "description": "Where reservation markets, RI resale and commitment management already exist."
+    },
+    {
+      "key": "inference_capacity",
+      "label": "Inference tokens & serving capacity"
+    },
+    {
+      "key": "datacenter_power",
+      "label": "Datacenter MW & power"
+    },
+    {
+      "key": "gpu_hardware",
+      "label": "Owned GPU hardware (collateral)"
+    },
+    {
+      "key": "multi_resource",
+      "label": "Multi-resource"
+    }
+  ],
+  "regions": [
+    {
+      "key": "americas",
+      "label": "Americas"
+    },
+    {
+      "key": "emea",
+      "label": "EMEA"
+    },
+    {
+      "key": "apac",
+      "label": "APAC"
+    },
+    {
+      "key": "global",
+      "label": "Global / Distributed"
+    }
+  ],
+  "access": [
+    {
+      "key": "rest_api",
+      "label": "REST API"
+    },
+    {
+      "key": "web_console",
+      "label": "Web console"
+    },
+    {
+      "key": "cli_sdk",
+      "label": "CLI / SDK"
+    },
+    {
+      "key": "on_chain",
+      "label": "On-chain"
+    },
+    {
+      "key": "bilateral_contract",
+      "label": "Bilateral contract"
+    },
+    {
+      "key": "exchange_listed",
+      "label": "Exchange-listed"
+    }
+  ],
+  "cost_tiers": [
+    {
+      "key": "free",
+      "label": "Free",
+      "description": "For venues/data/infra: public data or API access at no cost. For brokers: zero-commission core product. Never refers to trading fees on venues.",
+      "color": "#10b981"
+    },
+    {
+      "key": "freemium",
+      "label": "Freemium",
+      "description": "Meaningful free tier; paid tiers unlock depth or rate limits.",
+      "color": "#84cc16"
+    },
+    {
+      "key": "paid",
+      "label": "Paid",
+      "description": "Subscription required for useful access; self-serve pricing.",
+      "color": "#f59e0b"
+    },
+    {
+      "key": "enterprise",
+      "label": "Enterprise",
+      "description": "Negotiated licensing; sales process required.",
+      "color": "#ef4444"
+    }
+  ],
+  "statuses": [
+    {
+      "key": "active",
+      "label": "Active"
+    },
+    {
+      "key": "acquired",
+      "label": "Acquired",
+      "description": "Still operating, but absorbed into another listed or unlisted entity."
+    },
+    {
+      "key": "defunct",
+      "label": "Defunct",
+      "description": "Kept for reference — illustrates ecosystem churn."
+    },
+    {
+      "key": "announced",
+      "label": "Announced / pending",
+      "description": "Publicly announced but not yet live, or under regulatory review."
+    }
+  ],
+  "lifecycle_functions": [
+    {
+      "key": "infra_ownership",
+      "label": "Infrastructure ownership"
+    },
+    {
+      "key": "capacity_production",
+      "label": "Capacity production"
+    },
+    {
+      "key": "procurement",
+      "label": "Procurement"
+    },
+    {
+      "key": "brokerage",
+      "label": "Brokerage"
+    },
+    {
+      "key": "reservation_contracting",
+      "label": "Reservation & contracting"
+    },
+    {
+      "key": "workload_execution",
+      "label": "Workload execution"
+    },
+    {
+      "key": "capacity_financing",
+      "label": "Capacity financing"
+    },
+    {
+      "key": "secondary_transfer",
+      "label": "Secondary capacity transfer"
+    },
+    {
+      "key": "spot_forward",
+      "label": "Spot & forward markets"
+    },
+    {
+      "key": "derivatives_hedging",
+      "label": "Derivatives & hedging"
+    },
+    {
+      "key": "market_data",
+      "label": "Market data"
+    },
+    {
+      "key": "benchmarks",
+      "label": "Performance & pricing benchmarks"
+    },
+    {
+      "key": "credit_risk",
+      "label": "Credit risk"
+    },
+    {
+      "key": "delivery_verification",
+      "label": "Delivery verification"
+    },
+    {
+      "key": "usage_reconciliation",
+      "label": "Usage reconciliation"
+    },
+    {
+      "key": "clearing_settlement",
+      "label": "Clearing & settlement"
+    },
+    {
+      "key": "portfolio_management",
+      "label": "Portfolio management"
+    },
+    {
+      "key": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "key": "energy_hardware_financing",
+      "label": "Energy & hardware financing"
+    }
+  ],
+  "pb_functions": [
+    {
+      "key": "pb_procurement",
+      "label": "1. Consolidated institutional procurement"
+    },
+    {
+      "key": "pb_portfolio",
+      "label": "2. Multi-provider capacity portfolios"
+    },
+    {
+      "key": "pb_reservation_finance",
+      "label": "3. Reservation financing"
+    },
+    {
+      "key": "pb_transferable",
+      "label": "4. Transferable capacity commitments"
+    },
+    {
+      "key": "pb_secondary",
+      "label": "5. Provider-approved secondary transactions"
+    },
+    {
+      "key": "pb_credit",
+      "label": "6. Credit facilities"
+    },
+    {
+      "key": "pb_billing",
+      "label": "7. Consolidated billing & settlement"
+    },
+    {
+      "key": "pb_guarantee",
+      "label": "8. Capacity & delivery guarantees"
+    },
+    {
+      "key": "pb_price_risk",
+      "label": "9. Compute price risk management"
+    },
+    {
+      "key": "pb_rights",
+      "label": "10. Cross-provider contractual rights management"
+    }
+  ],
+  "market_mechanisms": [
+    {
+      "key": "on_demand",
+      "label": "On-demand list price",
+      "description": "Provider posts a per-hour price; buyer takes it."
+    },
+    {
+      "key": "spot_auction",
+      "label": "Spot / auction",
+      "description": "Price set by bids, auctions or interruptible pricing."
+    },
+    {
+      "key": "reserved_contract",
+      "label": "Reserved term contract",
+      "description": "Committed capacity for a fixed term, usually bilateral."
+    },
+    {
+      "key": "broker_rfq",
+      "label": "Broker / RFQ",
+      "description": "Intermediary sources quotes across providers."
+    },
+    {
+      "key": "resale",
+      "label": "Resale of committed capacity",
+      "description": "Holder of unused committed capacity sells it on."
+    },
+    {
+      "key": "decentralized_network",
+      "label": "Decentralized network",
+      "description": "Token-coordinated supply and settlement."
+    },
+    {
+      "key": "listed_derivative",
+      "label": "Listed derivative / event contract",
+      "description": "Cash-settled future, perp or event contract on a compute price."
+    },
+    {
+      "key": "asset_backed_lending",
+      "label": "Asset- or contract-backed lending",
+      "description": "Loans secured by GPUs and/or offtake contracts, including ABS."
+    },
+    {
+      "key": "lease",
+      "label": "Lease / vendor finance",
+      "description": "Equipment lease, sale-leaseback or vendor financing."
+    },
+    {
+      "key": "index_publication",
+      "label": "Index / benchmark",
+      "description": "Published price index or performance rating."
+    },
+    {
+      "key": "commitment_management",
+      "label": "Commitment management",
+      "description": "Buys, sells or optimizes reservations and savings commitments for a customer."
+    }
+  ],
+  "matrix_cells": {
+    "description": "Same semantics as the finance map. 'structural' = definitionally empty. 'opportunity' = flagged for review with a note on what the evidence does and does not show. An empty cell alone is never treated as demand.",
+    "structural": [
+      {
+        "layer": "venue_liquidity",
+        "segment": "data_benchmarks",
+        "reason": "An index administrator running the venue that settles on its own index is the benchmark conflict that post-LIBOR rules wall off; Ornn and Silicon Data license indices to exchanges instead."
+      },
+      {
+        "layer": "venue_liquidity",
+        "segment": "finops_reconciliation",
+        "reason": "A cost tool that started matching trades would be reclassified as a marketplace."
+      },
+      {
+        "layer": "physical_production",
+        "segment": "data_benchmarks",
+        "reason": "Measuring capacity is not producing it."
+      },
+      {
+        "layer": "physical_production",
+        "segment": "finops_reconciliation",
+        "reason": "Reconciliation sits after delivery."
+      },
+      {
+        "layer": "physical_production",
+        "segment": "exchanges_derivatives",
+        "reason": "Cash-settled contracts never touch the physical unit."
+      },
+      {
+        "layer": "workload_portability",
+        "segment": "financing_credit",
+        "reason": "Lenders take collateral and contract risk; they do not move workloads."
+      },
+      {
+        "layer": "workload_portability",
+        "segment": "energy_power",
+        "reason": "Power contracts are site-bound by construction."
+      }
+    ],
+    "opportunity": [
+      {
+        "layer": "contract_rights",
+        "segment": "brokers_procurement",
+        "note": "Flagged for review, not demand. Provider-consented assignment exists for CPU reservations (AWS RI Marketplace) and as a feature at a few GPU resellers; no cross-provider rights registry was found. Willingness to pay for transferability is unverified (see the transferable-reservation row)."
+      },
+      {
+        "layer": "delivery_metering",
+        "segment": "exchanges_derivatives",
+        "note": "Listed compute contracts are cash-settled on price indices, so no settlement-grade delivery standard exists. Whether hedgers need physical delivery is unknown."
+      },
+      {
+        "layer": "delivery_metering",
+        "segment": "insurance_guarantees",
+        "note": "No product found that insures delivered GPU performance against a metered standard. Absence may reflect that SLA credits and reserved contracts already allocate the risk."
+      },
+      {
+        "layer": "contract_rights",
+        "segment": "clearing_settlement",
+        "note": "No clearing house or registry records ownership of compute entitlements. Physical delivery would need one; cash-settled futures do not."
+      }
+    ]
+  },
+  "legend_flows": {
+    "description": "Two flows run in opposite directions. CAPACITY flows from power and sites through operators and intermediaries to running workloads. MONEY AND RISK flow back: metered usage is reconciled and billed, prices are observed and indexed, and those prices feed hedging, underwriting and the credit that funds the next build. Most firms sit in both flows.",
+    "capital_chain": [
+      "energy_power",
+      "capacity_owners",
+      "gpu_clouds",
+      "brokers_procurement",
+      "orchestration"
+    ],
+    "data_chain": [
+      "finops_reconciliation",
+      "clearing_settlement",
+      "data_benchmarks",
+      "exchanges_derivatives",
+      "financing_credit"
+    ],
+    "scope_note": "Scope: capacity as an economic resource (GPU-hours, reserved clusters, power, hardware as collateral). Model APIs and serving platforms are mapped in the AI map; they appear here only where they sell or resell capacity. Equipment lessors and banks are included when they finance compute."
+  },
+  "field_notes": {
+    "lifecycle": "Lifecycle functions the entity performs, from the 19-step compute transaction lifecycle.",
+    "pb_functions": "Compute prime-brokerage functions the entity performs, judged strictly: selling your own capacity is not procurement on a client's behalf.",
+    "pb_note": "Why the entity is or is not classified as performing intermediary functions.",
+    "sources": "Public sources with provenance (Read = opened and supports the claim; Reported = secondary) and observation date."
+  }
+}

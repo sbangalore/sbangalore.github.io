@@ -1,0 +1,1764 @@
+{
+  "status_levels": [
+    {
+      "key": "established",
+      "label": "Established",
+      "description": "Operating at scale with multiple providers or a regulated venue; paying users are documented."
+    },
+    {
+      "key": "emerging",
+      "label": "Emerging",
+      "description": "Live products or announced regulated listings exist, but scale, liquidity or repeat use is not yet shown."
+    },
+    {
+      "key": "unvalidated",
+      "label": "Possible, unvalidated",
+      "description": "Technically and legally possible; no public evidence that buyers pay for it at scale."
+    },
+    {
+      "key": "restricted",
+      "label": "Legally / contractually restricted",
+      "description": "Blocked or gated by provider terms, export controls, KYC or securities/commodities rules rather than by technology."
+    },
+    {
+      "key": "infeasible",
+      "label": "Structurally infeasible",
+      "description": "Conflicts with a physical property of compute (non-storable, perishable, location-bound, heterogeneous)."
+    }
+  ],
+  "lifecycle": {
+    "description": "One row per step in a compute transaction, from building capacity to insuring it. 'Compute today' gives the status and named firms; the six columns give the equivalent infrastructure in established markets. 'Differs' notes where compute's physical or contractual nature changes the function rather than just its maturity.",
+    "comparators": [
+      {
+        "key": "equities",
+        "label": "Equities"
+      },
+      {
+        "key": "commodities",
+        "label": "Commodities"
+      },
+      {
+        "key": "electricity",
+        "label": "Electricity"
+      },
+      {
+        "key": "fx",
+        "label": "FX"
+      },
+      {
+        "key": "fixed_income",
+        "label": "Fixed income"
+      },
+      {
+        "key": "crypto",
+        "label": "Crypto"
+      }
+    ],
+    "rows": [
+      {
+        "key": "infra_ownership",
+        "label": "Infrastructure ownership",
+        "layers": [
+          "physical_production"
+        ],
+        "status": "established",
+        "compute": "Hyperscalers, neoclouds and converted miners own sites and GPUs; SPVs and JVs (Meta–Blue Owl Hyperion) move ownership off balance sheet.",
+        "examples": [
+          "meta-hyperion-jv",
+          "iren",
+          "coreweave",
+          "terawulf"
+        ],
+        "difference": "The asset depreciates in 3–6 years and its earning power depends on the next chip generation.",
+        "comparators": {
+          "equities": "Issuers own operating assets; shareholders own claims.",
+          "commodities": "Mines, fields, storage and pipelines owned by producers and traders.",
+          "electricity": "Generators, transmission owners, utilities.",
+          "fx": "No physical asset.",
+          "fixed_income": "Issuers; collateral pools for securitized debt.",
+          "crypto": "Validators and miners own hardware."
+        }
+      },
+      {
+        "key": "capacity_production",
+        "label": "Capacity production",
+        "layers": [
+          "physical_production"
+        ],
+        "status": "established",
+        "compute": "Operators turn hardware into sellable GPU-hours; quality varies by interconnect, failure rate and operations.",
+        "examples": [
+          "coreweave",
+          "lambda",
+          "nebius",
+          "crusoe",
+          "runpod"
+        ],
+        "difference": "Output is a time-bound service of variable quality, not a homogeneous good.",
+        "comparators": {
+          "equities": "Issuance (primary offerings).",
+          "commodities": "Extraction, refining, grading to a standard.",
+          "electricity": "Generation dispatched by an ISO.",
+          "fx": "Central banks and credit creation.",
+          "fixed_income": "Issuance by governments and corporates.",
+          "crypto": "Block production."
+        }
+      },
+      {
+        "key": "procurement",
+        "label": "Procurement",
+        "layers": [
+          "connectivity_execution"
+        ],
+        "status": "emerging",
+        "compute": "Mostly bilateral RFPs. Multi-provider procurement through Shadeform, Compute Exchange, Andromeda, Lepton; group buying of hyperscaler commitments through Pump.",
+        "examples": [
+          "shadeform",
+          "compute-exchange",
+          "andromeda",
+          "pump",
+          "nvidia-dgx-cloud-lepton"
+        ],
+        "difference": "Buyers must also check software compatibility, location and reliability, not just price.",
+        "comparators": {
+          "equities": "Institutional order management systems.",
+          "commodities": "Physical supply agreements, tenders.",
+          "electricity": "Utility procurement auctions, retail suppliers.",
+          "fx": "Corporate treasury platforms (360T, FXall).",
+          "fixed_income": "Primary dealers, auctions.",
+          "crypto": "OTC desks and aggregators."
+        }
+      },
+      {
+        "key": "brokerage",
+        "label": "Brokerage",
+        "layers": [
+          "connectivity_execution"
+        ],
+        "status": "emerging",
+        "compute": "Agents and marketplaces source capacity for a fee. Few state whether they act as agent or principal.",
+        "examples": [
+          "shadeform",
+          "liquid-compute",
+          "compute-exchange",
+          "mithril"
+        ],
+        "difference": "No regulated broker category; no best-execution duty.",
+        "comparators": {
+          "equities": "Registered broker-dealers with best-execution duty.",
+          "commodities": "Physical and futures brokers (FCMs, IBs).",
+          "electricity": "Energy brokers and marketers.",
+          "fx": "Interdealer brokers.",
+          "fixed_income": "Interdealer brokers, electronic RFQ.",
+          "crypto": "Exchanges, OTC brokers, prime brokers."
+        }
+      },
+      {
+        "key": "reservation_contracting",
+        "label": "Reservation & contracting",
+        "layers": [
+          "contract_rights"
+        ],
+        "status": "established",
+        "compute": "Term contracts (1–3 years) and reservations (AWS Capacity Blocks, CUDs) are the dominant way capacity is bought.",
+        "examples": [
+          "aws-capacity-blocks",
+          "coreweave",
+          "sf-compute"
+        ],
+        "difference": "A reservation is a service contract, not a security; there is no standard master agreement like ISDA.",
+        "comparators": {
+          "equities": "Not applicable (spot settlement).",
+          "commodities": "Term supply contracts under standard forms.",
+          "electricity": "PPAs, capacity contracts, EEI master agreement.",
+          "fx": "Forwards under ISDA.",
+          "fixed_income": "Repo and term funding under GMRA.",
+          "crypto": "Staking lockups."
+        }
+      },
+      {
+        "key": "workload_execution",
+        "label": "Workload execution",
+        "layers": [
+          "connectivity_execution",
+          "workload_portability"
+        ],
+        "status": "established",
+        "compute": "Schedulers and multi-cloud tools place work: Slurm, Kubernetes, Run:ai, SkyPilot, dstack.",
+        "examples": [
+          "skypilot",
+          "dstack",
+          "slurm-schedmd",
+          "nvidia-run-ai"
+        ],
+        "difference": "Execution is the 'delivery'. Portability across providers determines whether units are substitutes.",
+        "comparators": {
+          "equities": "Order routing and execution algorithms.",
+          "commodities": "Logistics and delivery.",
+          "electricity": "Dispatch and scheduling.",
+          "fx": "Execution algorithms.",
+          "fixed_income": "Execution platforms.",
+          "crypto": "Transaction submission."
+        }
+      },
+      {
+        "key": "capacity_financing",
+        "label": "Capacity financing",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "status": "established",
+        "compute": "Delayed-draw term loans secured by GPUs plus offtake contracts, now rated up to A; banks, private credit and on-chain lenders.",
+        "examples": [
+          "blackstone-credit",
+          "jpmorgan",
+          "coreweave",
+          "usd-ai",
+          "macquarie"
+        ],
+        "difference": "Lenders underwrite the offtaker more than the hardware; collateral value falls fast.",
+        "comparators": {
+          "equities": "Margin lending.",
+          "commodities": "Trade and inventory finance, prepayments.",
+          "electricity": "Project finance against PPAs.",
+          "fx": "Not applicable.",
+          "fixed_income": "Repo against bonds.",
+          "crypto": "Crypto lending against tokens."
+        }
+      },
+      {
+        "key": "secondary_transfer",
+        "label": "Secondary capacity transfer",
+        "layers": [
+          "contract_rights",
+          "venue_liquidity"
+        ],
+        "status": "restricted",
+        "compute": "Most GPU-cloud terms forbid resale or require consent. Exceptions: SF Compute resale with authorization, AWS RI Marketplace (capped), Touchmark by design.",
+        "examples": [
+          "sf-compute",
+          "aws-ri-marketplace",
+          "touchmark",
+          "computable"
+        ],
+        "difference": "Transfer needs consent, KYC and export screening of the new user; there is no title registry.",
+        "comparators": {
+          "equities": "Secondary trading with central depository.",
+          "commodities": "Resale of cargoes and warehouse receipts.",
+          "electricity": "Transmission rights and capacity release.",
+          "fx": "Novation of forwards.",
+          "fixed_income": "Secondary bond trading.",
+          "crypto": "Token transfer on-chain."
+        }
+      },
+      {
+        "key": "spot_forward",
+        "label": "Spot & forward markets",
+        "layers": [
+          "venue_liquidity"
+        ],
+        "status": "emerging",
+        "compute": "Posted spot prices on marketplaces; dated forwards on SF Compute; auctions (Architect, Fluence, OneChronos); inference-token forwards (Compute Exchange, Touchmark).",
+        "examples": [
+          "vast-ai",
+          "sf-compute",
+          "compute-exchange",
+          "architect-liquid-inference",
+          "fluence"
+        ],
+        "difference": "Non-storable: a forward cannot be arbitraged against inventory, so spot and forward prices are linked only by expectations.",
+        "comparators": {
+          "equities": "Continuous lit markets.",
+          "commodities": "Spot and forward physical markets.",
+          "electricity": "Day-ahead and real-time ISO markets.",
+          "fx": "Spot and forward interbank market.",
+          "fixed_income": "Cash bond market, when-issued.",
+          "crypto": "Spot exchanges."
+        }
+      },
+      {
+        "key": "derivatives_hedging",
+        "label": "Derivatives & hedging",
+        "layers": [
+          "venue_liquidity"
+        ],
+        "status": "restricted",
+        "compute": "NYMEX GPU futures under CFTC approval review to 2027-01-08; ICE has no listing date; Nodal announced. Event contracts (Kalshi, Polymarket US) and offshore perps (Polymarket, Architect AX) trade; the HIP-3 H100 perp delisted with zero OI.",
+        "examples": [
+          "cme-silicon-data-futures",
+          "ice-ornn-futures",
+          "nodal-compute-desk",
+          "kalshi-compute",
+          "polymarket-compute",
+          "hip3-h100-perp"
+        ],
+        "difference": "Cash-settled hedges carry basis: index configuration (on-demand US H100) rarely matches a buyer's reserved cluster.",
+        "comparators": {
+          "equities": "Listed options and futures.",
+          "commodities": "Deep futures markets with physical delivery.",
+          "electricity": "Power futures, options, FTRs.",
+          "fx": "Forwards, swaps, options.",
+          "fixed_income": "Rate futures and swaps.",
+          "crypto": "Perpetuals and options."
+        }
+      },
+      {
+        "key": "market_data",
+        "label": "Market data",
+        "layers": [
+          "data_feeds"
+        ],
+        "status": "emerging",
+        "compute": "Daily indices (Silicon Data, Ornn, Compute Desk) on Bloomberg; public price APIs from marketplaces.",
+        "examples": [
+          "silicon-data",
+          "ornn",
+          "compute-desk",
+          "vast-ai"
+        ],
+        "difference": "Most transactions are private bilateral contracts; indices sample a fraction and disagree.",
+        "comparators": {
+          "equities": "Consolidated tape and exchange feeds.",
+          "commodities": "Price reporting agencies (Platts, Argus).",
+          "electricity": "ISO price publications.",
+          "fx": "Bank and venue feeds, WM fix.",
+          "fixed_income": "TRACE, dealer runs.",
+          "crypto": "Exchange feeds, aggregators."
+        }
+      },
+      {
+        "key": "benchmarks",
+        "label": "Performance & pricing benchmarks",
+        "layers": [
+          "data_feeds",
+          "delivery_metering"
+        ],
+        "status": "emerging",
+        "compute": "Price benchmarks (Silicon Data IOSCO-aligned; CF Benchmarks draft under UK BMR) and performance ratings (MLPerf, ClusterMAX, Artificial Analysis).",
+        "examples": [
+          "silicon-data",
+          "cf-benchmarks-gpu",
+          "clustermax",
+          "mlcommons"
+        ],
+        "difference": "Two benchmark kinds are needed: what a unit costs and what a unit delivers.",
+        "comparators": {
+          "equities": "Index providers under benchmark regulation.",
+          "commodities": "PRA assessments with grade specs.",
+          "electricity": "Nodal and hub indices.",
+          "fx": "WM/Reuters fix.",
+          "fixed_income": "SOFR, bond indices.",
+          "crypto": "Reference rates (CF Benchmarks)."
+        }
+      },
+      {
+        "key": "credit_risk",
+        "label": "Credit risk",
+        "layers": [
+          "infra_plumbing",
+          "analytics_apps"
+        ],
+        "status": "emerging",
+        "compute": "Agencies rate GPU-backed deals Ba2 to A; KBRA publishes re-leasing research. No buyer-side credit scoring for compute contracts found.",
+        "examples": [
+          "kbra",
+          "clustermax",
+          "coreweave"
+        ],
+        "difference": "Concentration: a few labs and hyperscalers are the credit behind most contracts.",
+        "comparators": {
+          "equities": "Broker margin and CCP risk models.",
+          "commodities": "Trade credit insurance, counterparty limits.",
+          "electricity": "ISO credit requirements and collateral.",
+          "fx": "CSA margining.",
+          "fixed_income": "Ratings, CDS.",
+          "crypto": "Exchange margin; lending protocol liquidations."
+        }
+      },
+      {
+        "key": "delivery_verification",
+        "label": "Delivery verification",
+        "layers": [
+          "delivery_metering"
+        ],
+        "status": "unvalidated",
+        "compute": "Attestation proves hardware identity (NVIDIA NRAS); verifiable-compute protocols (TOPLOC, Gensyn) target decentralized networks. No neutral check that a contracted cluster performed as specified.",
+        "examples": [
+          "nvidia-attestation",
+          "gensyn",
+          "prime-intellect",
+          "clustermax"
+        ],
+        "difference": "Settlement of a security needs no performance check; compute does.",
+        "comparators": {
+          "equities": "Not needed; title transfer is delivery.",
+          "commodities": "Inspection and grading at delivery points.",
+          "electricity": "Revenue meters, ISO settlement data.",
+          "fx": "Not needed.",
+          "fixed_income": "Not needed.",
+          "crypto": "Consensus validates state transitions."
+        }
+      },
+      {
+        "key": "usage_reconciliation",
+        "label": "Usage reconciliation",
+        "layers": [
+          "delivery_metering",
+          "analytics_apps"
+        ],
+        "status": "emerging",
+        "compute": "FinOps tools reconcile hyperscaler bills; neocloud coverage is new (Vantage–CoreWeave, 2026-11-12). SLA credits are capped (CoreWeave 50%) and claim windows short.",
+        "examples": [
+          "vantage",
+          "ibm-apptio-kubecost",
+          "rafay",
+          "shadeform"
+        ],
+        "difference": "Disputes are about quality (failed nodes, degraded links) as much as hours.",
+        "comparators": {
+          "equities": "Trade matching and confirmation (DTCC CTM).",
+          "commodities": "Delivery reconciliation, assay disputes.",
+          "electricity": "Meter-to-settlement reconciliation, ISO resettlement.",
+          "fx": "Confirmation matching.",
+          "fixed_income": "Confirmation and settlement matching.",
+          "crypto": "On-chain state is the record."
+        }
+      },
+      {
+        "key": "clearing_settlement",
+        "label": "Clearing & settlement",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "status": "emerging",
+        "compute": "Cash-settled futures would clear at CME Clearing, ICE Clear US or Nodal Clear. Physical capacity settles bilaterally; consolidated billing (Shadeform) is the closest multi-provider settlement. Compute Clear self-describes as physical settlement.",
+        "examples": [
+          "cme-clearing",
+          "nodal-clear",
+          "shadeform",
+          "compute-clear"
+        ],
+        "difference": "No counterparty guarantees physical delivery of GPU-hours.",
+        "comparators": {
+          "equities": "NSCC/DTC.",
+          "commodities": "Exchange clearing with physical delivery.",
+          "electricity": "ISO settlement as counterparty.",
+          "fx": "CLS.",
+          "fixed_income": "Fedwire Securities, Euroclear.",
+          "crypto": "Exchange custody; on-chain settlement."
+        }
+      },
+      {
+        "key": "portfolio_management",
+        "label": "Portfolio management",
+        "layers": [
+          "analytics_apps"
+        ],
+        "status": "emerging",
+        "compute": "Commitment managers handle hyperscaler RIs, Savings Plans and CUDs (ProsperOps, Archera, nOps). No vendor manages a portfolio of neocloud contracts.",
+        "examples": [
+          "prosperops",
+          "archera",
+          "nops",
+          "skypilot"
+        ],
+        "difference": "A portfolio must balance price, availability, locality and software fit, not just cost.",
+        "comparators": {
+          "equities": "Asset managers, OMS/PMS.",
+          "commodities": "Commodity trading books.",
+          "electricity": "Utility portfolio and load-serving management.",
+          "fx": "Treasury management.",
+          "fixed_income": "Fixed-income portfolio managers.",
+          "crypto": "Fund managers, vaults."
+        }
+      },
+      {
+        "key": "insurance",
+        "label": "Insurance",
+        "layers": [
+          "infra_plumbing"
+        ],
+        "status": "emerging",
+        "compute": "GPU residual-value cover (Arbol, launched 2026-11-19; American Compute), commitment guarantees (Archera, nOps), datacenter SLA parametric cover (Lockton/Parametrix). No cover for delivered GPU performance.",
+        "examples": [
+          "arbol",
+          "archera",
+          "lockton-parametrix",
+          "american-compute"
+        ],
+        "difference": "Insurable events are hardware failure and price declines, not title loss.",
+        "comparators": {
+          "equities": "SIPC, D&O.",
+          "commodities": "Cargo and political-risk insurance.",
+          "electricity": "Weather and outage covers.",
+          "fx": "Not common.",
+          "fixed_income": "Bond insurance, CDS.",
+          "crypto": "Custody insurance, protocol cover."
+        }
+      },
+      {
+        "key": "energy_hardware_financing",
+        "label": "Energy & hardware financing",
+        "layers": [
+          "physical_production",
+          "infra_plumbing"
+        ],
+        "status": "established",
+        "compute": "PPAs, behind-the-meter power, hyperscaler lease backstops for converted miners, vendor finance and leasebacks from NVIDIA, equipment leasing (HPE).",
+        "examples": [
+          "constellation-energy",
+          "brookfield",
+          "nvidia-capital",
+          "hpe-financial-services",
+          "hut-8"
+        ],
+        "difference": "Supplier financing (NVIDIA backstops) creates circular exposure absent in most commodities.",
+        "comparators": {
+          "equities": "Not applicable.",
+          "commodities": "Reserve-based lending, prepay deals.",
+          "electricity": "Project finance, tax equity.",
+          "fx": "Not applicable.",
+          "fixed_income": "Project bonds, munis.",
+          "crypto": "Miner equipment financing."
+        }
+      }
+    ]
+  },
+  "capability_matrix": {
+    "description": "Rows are capabilities that make a resource financializable. Columns compare traditional financial instruments (equities, rates, FX, listed derivatives), wholesale electricity, and GPU compute as of 2026-12-01. Electricity is the closest physical analog: non-storable, metered, location-bound, yet deeply financialized. Status labels describe compute's market, not its potential.",
+    "columns": [
+      {
+        "key": "financial",
+        "label": "Traditional financial instruments"
+      },
+      {
+        "key": "electricity",
+        "label": "Electricity"
+      },
+      {
+        "key": "compute",
+        "label": "Compute"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Standardized unit",
+        "why": "Fungibility is the precondition for every later row.",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "CUSIPs/ISINs, contract specs; one share equals another."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "MWh at a node and hour; grid physics makes electrons identical."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "GPU-hour by model is a partial standard. Interconnect, region, failure rate and software stack still change what a unit is worth; index contracts specify H100/B200 hours only."
+          }
+        }
+      },
+      {
+        "label": "Continuous spot price discovery",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Lit exchanges, consolidated tape."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "ISO real-time and day-ahead markets (PJM, ERCOT, CAISO)."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Posted prices on marketplaces (Vast.ai, RunPod, SF Compute) and daily indices (Silicon Data, Ornn). No central book; most volume is bilateral term contracts."
+          }
+        }
+      },
+      {
+        "label": "Forward curve",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Yield curves, FX forwards, futures strips."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Monthly and seasonal blocks on ICE, Nodal, EEX."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Dated capacity on SF Compute and event-contract curves on Kalshi; exchange futures not trading as of review."
+          }
+        }
+      },
+      {
+        "label": "Listed futures",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "CME, ICE, Eurex."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Cash- and physically-settled power futures."
+          },
+          "compute": {
+            "status": "restricted",
+            "note": "CME/Silicon Data and ICE/Ornn announced; Nodal/Compute Desk announced. CFTC review reported extended to 2027-01-08. Gated by regulatory approval, not technology."
+          }
+        }
+      },
+      {
+        "label": "Options and structured hedges",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Listed and OTC options, swaps."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Options on power futures, heat-rate options, tolling agreements."
+          },
+          "compute": {
+            "status": "unvalidated",
+            "note": "Kalshi threshold contracts approximate a strip of binaries. No listed options; no public OTC compute swap dealer found."
+          }
+        }
+      },
+      {
+        "label": "Central clearing",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "OCC, LCH, DTCC/NSCC, CME Clearing."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "ICE Clear, Nodal Clear; ISOs act as settlement counterparties for physical markets."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Announced futures would clear at CME Clearing / Nodal Clear on a cash basis. No counterparty guarantees physical delivery of GPU-hours."
+          }
+        }
+      },
+      {
+        "label": "Benchmark index",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "S&P, SOFR, WM/Reuters FX fix under IOSCO principles."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Hub and nodal index prices published by ISOs."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Silicon Data SDH100RT (on Bloomberg), Ornn OCPI, Compute Desk. Methodologies are young and sample bilateral quotes or transactions."
+          }
+        }
+      },
+      {
+        "label": "Real-time metering of delivery",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Settlement is title transfer; there is nothing to meter."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Revenue-grade meters and ISO settlement data."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Providers meter hours; DCGM telemetry and NVIDIA attestation exist. No neutral settlement-grade meter of delivered performance."
+          }
+        }
+      },
+      {
+        "label": "Storage / inventory",
+        "why": "Storability links spot and forward prices.",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Securities are held indefinitely."
+          },
+          "electricity": {
+            "status": "unvalidated",
+            "note": "Batteries and hydro store a small share; mostly non-storable."
+          },
+          "compute": {
+            "status": "infeasible",
+            "note": "An unused GPU-hour is gone. Only the right to future hours can be held, which is a contract, not inventory."
+          }
+        }
+      },
+      {
+        "label": "Title registry and transfer",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Central securities depositories, book-entry transfer."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "ISO scheduling and FTR/CRR registries; renewable certificate registries."
+          },
+          "compute": {
+            "status": "restricted",
+            "note": "No registry. Reserved capacity is a bilateral service contract; assignment needs provider consent under CoreWeave, Lambda, Nebius and Crusoe terms. AWS RI Marketplace and SF Compute resale are provider-run exceptions."
+          }
+        }
+      },
+      {
+        "label": "Provider-approved secondary market",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Exchanges and ATSs."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "FTR auctions, capacity release on gas pipelines."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "AWS RI Marketplace (Standard RIs, 12% fee, $50k lifetime seller cap); SF Compute contract resale with authorization. Most GPU clouds prohibit resale."
+          }
+        }
+      },
+      {
+        "label": "Collateral eligibility",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Haircut schedules, tri-party repo."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Contracted generation and PPAs back project finance."
+          },
+          "compute": {
+            "status": "established",
+            "note": "GPUs plus customer contracts secure DDTLs and notes, including investment-grade ratings (CoreWeave DDTL 4.0, IREN). Hardware alone without an offtake contract rarely does."
+          }
+        }
+      },
+      {
+        "label": "Buyer-side credit (margin, financing of positions)",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Margin lending, prime brokerage."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Retail energy suppliers and marketers carry trade credit; ISOs set collateral."
+          },
+          "compute": {
+            "status": "unvalidated",
+            "note": "No public product finances a buyer's reservation commitment. Prepayments, card credit and vendor deferral (HPE) are the substitutes."
+          }
+        }
+      },
+      {
+        "label": "Prime brokerage",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Goldman, Morgan Stanley, crypto primes."
+          },
+          "electricity": {
+            "status": "emerging",
+            "note": "Energy marketers and clearing FCMs bundle access, credit and scheduling for smaller participants."
+          },
+          "compute": {
+            "status": "unvalidated",
+            "note": "Pieces exist across separate firms (see the hypothesis test). No firm combines procurement, credit, transfer and hedging."
+          }
+        }
+      },
+      {
+        "label": "Insurance and guarantees",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Deposit insurance, SIPC, credit insurance, CDS."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Weather and outage insurance, parametric covers."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "Arbol parametric GPU residual-value cover (2026-11-19); commitment guarantees from Archera/nOps on hyperscaler instruments; data-center SLA parametric covers. No cover for delivered GPU performance."
+          }
+        }
+      },
+      {
+        "label": "Regulated market oversight",
+        "why": "",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "SEC, CFTC, FCA."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "FERC, ISOs' market monitors."
+          },
+          "compute": {
+            "status": "emerging",
+            "note": "CFTC oversight only for listed derivatives. Spot compute is unregulated as a market, but resale is subject to export controls (BIS remote-access rule, 2026-11-19) and sanctions."
+          }
+        }
+      },
+      {
+        "label": "Physical delivery across locations",
+        "why": "Transmission rights make electricity locations tradable.",
+        "cells": {
+          "financial": {
+            "status": "established",
+            "note": "Location-free."
+          },
+          "electricity": {
+            "status": "established",
+            "note": "Transmission rights and congestion pricing."
+          },
+          "compute": {
+            "status": "restricted",
+            "note": "Network latency, data gravity and residency/export rules bind workloads to regions. No 'transmission right' analog."
+          }
+        }
+      }
+    ]
+  },
+  "prime_brokerage": {
+    "description": "A prime broker consolidates an institution's access, financing, custody and risk across many venues. The hypothesis is that compute buyers need the same across many providers. Each function below is classified on public evidence, counting a firm only if it performs the function for clients. Selling your own capacity does not count.",
+    "verdict": "No firm performs more than three of the ten functions in verified operation. Liquid Compute lists the widest set (hedging desk, lending against contracted compute, facilitated transfer) but none was verified live and its exchange is pending CFTC designation. The financial functions with real volume (credit, residual-value cover) serve suppliers and their lenders, not buyers. The buyer-side functions a prime broker would need most, transferable commitments and provider-approved secondaries, are blocked mainly by provider contract terms. Compute prime brokerage is an assembly of pieces held by different firms, not yet a business.",
+    "functions": [
+      {
+        "key": "pb_procurement",
+        "label": "Consolidated institutional procurement",
+        "status": "emerging",
+        "finding": "Multi-provider sourcing exists through aggregators and procurement venues, and Pump group-buys hyperscaler commitments.",
+        "performers": [
+          "shadeform",
+          "compute-exchange",
+          "andromeda",
+          "pump"
+        ],
+        "traditional_analog": "Prime broker as single point of access to many executing brokers.",
+        "constraint": "Large buyers still negotiate directly with the few providers that can deliver thousands of interconnected GPUs.",
+        "sources": []
+      },
+      {
+        "key": "pb_portfolio",
+        "label": "Multi-provider capacity portfolios",
+        "status": "emerging",
+        "finding": "Workload-level portfolios via SkyPilot and Lepton; commitment portfolios via ProsperOps and Archera, but only for hyperscalers.",
+        "performers": [
+          "skypilot",
+          "nvidia-dgx-cloud-lepton",
+          "prosperops",
+          "archera",
+          "mithril"
+        ],
+        "traditional_analog": "Consolidated multi-venue position view.",
+        "constraint": "No vendor manages neocloud contract portfolios; non-standard terms make positions hard to compare.",
+        "sources": []
+      },
+      {
+        "key": "pb_reservation_finance",
+        "label": "Reservation financing",
+        "status": "unvalidated",
+        "finding": "No public product lends to a buyer against its reservation commitment. Liquid Compute lists lending against contracted compute without terms; HPE finances owned hardware, not reservations. Buyers use prepayment, cards or equity.",
+        "performers": [
+          "liquid-compute",
+          "hpe-financial-services"
+        ],
+        "traditional_analog": "Margin financing of positions.",
+        "constraint": "Lender would hold a non-transferable service contract as collateral; recovery depends on provider consent to reassign.",
+        "sources": []
+      },
+      {
+        "key": "pb_transferable",
+        "label": "Transferable capacity commitments",
+        "status": "restricted",
+        "finding": "Designed into SF Compute, Touchmark and Computable. Elsewhere, terms make the right non-transferable (CoreWeave, Lambda, Nebius) or prohibit resale (Crusoe).",
+        "performers": [
+          "sf-compute",
+          "touchmark",
+          "computable"
+        ],
+        "traditional_analog": "Fungible, freely transferable positions.",
+        "constraint": "Providers control who uses their hardware for KYC, export-control and credit reasons.",
+        "sources": [
+          {
+            "title": "SF Compute terms",
+            "url": "https://sfcompute.com/legal",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Crusoe terms",
+            "url": "https://legal.crusoe.ai/",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Lambda terms",
+            "url": "https://lambda.com/legal/terms-of-service",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "key": "pb_secondary",
+        "label": "Provider-approved secondary transactions",
+        "status": "emerging",
+        "finding": "AWS RI Marketplace is the precedent: Standard RIs only, 12% fee, $50,000 lifetime seller cap; Capacity Blocks and Savings Plans excluded. SF Compute approves resale on its own marketplace.",
+        "performers": [
+          "aws-ri-marketplace",
+          "sf-compute"
+        ],
+        "traditional_analog": "Exchange-listed secondary trading.",
+        "constraint": "Providers benefit from breakage on unused commitments and have little reason to enable resale.",
+        "sources": [
+          {
+            "title": "AWS RI Marketplace rules",
+            "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-market-general.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "key": "pb_credit",
+        "label": "Credit facilities",
+        "status": "emerging",
+        "finding": "Deep and growing on the supply side: GPU-backed DDTLs, notes and on-chain loans to operators. Buyer-side credit facilities for compute purchases were not found beyond Liquid Compute's listed (unverified) offer.",
+        "performers": [
+          "blackstone-credit",
+          "jpmorgan",
+          "usd-ai",
+          "liquid-compute"
+        ],
+        "traditional_analog": "Prime broker lending against a client's portfolio.",
+        "constraint": "Supply-side credit works because offtake contracts are the collateral; buyers have no comparable asset.",
+        "sources": []
+      },
+      {
+        "key": "pb_billing",
+        "label": "Consolidated billing & settlement",
+        "status": "established",
+        "finding": "Shadeform bills once across 30+ clouds; Modal and Parasail resell under one invoice; marketplaces bill for hosts.",
+        "performers": [
+          "shadeform",
+          "modal",
+          "parasail",
+          "vast-ai",
+          "sf-compute"
+        ],
+        "traditional_analog": "Consolidated statements and settlement.",
+        "constraint": "Merchant-of-record status is usually unstated, which matters for disputes and credit.",
+        "sources": []
+      },
+      {
+        "key": "pb_guarantee",
+        "label": "Capacity & delivery guarantees",
+        "status": "unvalidated",
+        "finding": "Guarantees exist for sellers (NVIDIA's backstop of CoreWeave unsold capacity, Google lease backstops) and for commitment value (Archera's H100 CUD guarantee). Nobody guarantees a buyer that a cluster will be delivered and perform.",
+        "performers": [
+          "nvidia-capital",
+          "archera",
+          "nops"
+        ],
+        "traditional_analog": "Settlement guarantees from a CCP or prime broker.",
+        "constraint": "SLA credits are capped (CoreWeave 50%, sole remedy) and failures are correlated across a cluster.",
+        "sources": []
+      },
+      {
+        "key": "pb_price_risk",
+        "label": "Compute price risk management",
+        "status": "emerging",
+        "finding": "Indices exist; event contracts and offshore perps trade thinly; US futures await approval. Arbol sells index-settled residual-value cover. Jump reportedly trades compute contracts. No dealer offers client hedges publicly.",
+        "performers": [
+          "silicon-data",
+          "ornn",
+          "kalshi-compute",
+          "polymarket-compute",
+          "arbol",
+          "liquid-compute"
+        ],
+        "traditional_analog": "Prime broker access to listed and OTC hedges.",
+        "constraint": "Basis risk is large: two H100 indices showed weekly correlation of 0.17 in one working paper (reported), and reservations rarely match index configuration.",
+        "sources": []
+      },
+      {
+        "key": "pb_rights",
+        "label": "Cross-provider contractual rights management",
+        "status": "unvalidated",
+        "finding": "No registry or service tracks assignment, cancellation, SLA and export-control rights across a buyer's contracts. Compute Clear self-describes physical settlement but is unverified.",
+        "performers": [
+          "compute-clear"
+        ],
+        "traditional_analog": "Custody and corporate-actions processing.",
+        "constraint": "Every provider writes its own terms; the BIS remote-access rule (2026-11-19) adds intermediary screening obligations.",
+        "sources": [
+          {
+            "title": "Skadden summary of BIS remote-access rule",
+            "url": "https://www.skadden.com/insights/publications/2026/11/ai-diffusion-2-bis-introduces-new-export-controls",
+            "provenance": "reported",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "not_prime_brokers": {
+      "note": "These GPU clouds sell their own capacity. They produce capacity but do not act for buyers across providers, so they are not classified as prime brokers even when they offer reservations or financing to themselves:",
+      "entries": [
+        "coreweave",
+        "lambda",
+        "nebius",
+        "crusoe",
+        "fluidstack",
+        "runpod",
+        "together-ai",
+        "voltage-park"
+      ]
+    }
+  },
+  "missing_capabilities": {
+    "description": "Ranked by how much each absence limits compute from functioning as a financial resource. 'Reading' states whether the absence looks like an opportunity, a consequence of compute's physical and contractual nature, or both. Demand evidence is stated separately; an empty cell is never counted as demand.",
+    "readings": {
+      "opportunity": "Opportunity",
+      "structural": "Structural consequence",
+      "mixed": "Mixed"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "label": "Standard deliverable specification",
+        "reading": "mixed",
+        "status": "emerging",
+        "why_missing": "Every index and contract defines the unit differently: on-demand US H100 (NYMEX/Silicon Data), transaction-weighted (Ornn), bulk reserved (Compute Desk), output-based (NativX). None specifies interconnect, cluster size or SLA.",
+        "structural_cause": "Heterogeneous quality and fast hardware generations resist a single grade, as with early oil and power before hub standards.",
+        "demand_evidence": "FIA panel (2026-11-13) documented benchmark firms' disagreement; buyers' willingness to pay for a standard is unshown.",
+        "tripwire": "An exchange or large buyer adopts a delivery grade with cluster and SLA terms.",
+        "sources": [
+          {
+            "title": "FIA: benchmark firms split",
+            "url": "https://www.fia.org/marketvoice/articles/compute-futures-benchmark-firms-split-what-price",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "label": "Provider-consented assignment and transfer",
+        "reading": "mixed",
+        "status": "restricted",
+        "why_missing": "Reserved capacity cannot be moved without consent at most providers; only SF Compute and the capped AWS RI Marketplace allow it.",
+        "structural_cause": "Providers must screen end users (KYC, export controls, sanctions) and gain from unused commitments.",
+        "demand_evidence": "SF Compute names resale customers; transferable-reservation premium still unverified (atlas row, 2026-11-09).",
+        "tripwire": "Two buyers pay a disclosed premium for transferability; a non-marketplace provider publishes assignment terms.",
+        "sources": []
+      },
+      {
+        "rank": 3,
+        "label": "Listed, cleared hedging with liquidity",
+        "reading": "mixed",
+        "status": "restricted",
+        "why_missing": "US futures await CFTC approval (NYMEX review to 2027-01-08); offshore perps are thin or delisted.",
+        "structural_cause": "Non-storability means no cash-and-carry arbitrage; hedgers face large basis to any index.",
+        "demand_evidence": "Category record: listing ahead of hedgers failed (HIP-3 perp zero OI). No named hedger is public.",
+        "tripwire": "Sustained open interest above $50M in any compute contract.",
+        "sources": [
+          {
+            "title": "NYMEX consent to extend review",
+            "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexvolexten261105.pdf",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "label": "Buyer-side reservation financing",
+        "reading": "opportunity",
+        "status": "unvalidated",
+        "why_missing": "Supply-side credit is deep; nothing finances a buyer's multi-year commitment except prepayment and equity.",
+        "structural_cause": "Partly structural: a non-transferable service contract is weak collateral. Becomes financeable only if transfer (row 2) exists.",
+        "demand_evidence": "Indirect: startups raise equity to prepay compute. No buyer request is publicly documented.",
+        "tripwire": "A lender offers terms against a portfolio of assignable reservations.",
+        "sources": []
+      },
+      {
+        "rank": 5,
+        "label": "Delivery verification to a settlement standard",
+        "reading": "opportunity",
+        "status": "unvalidated",
+        "why_missing": "Attestation proves which hardware ran, not that a contracted cluster performed. SLA remedies are capped credits.",
+        "structural_cause": "Failures are correlated and hard to attribute (software vs hardware vs network).",
+        "demand_evidence": "Neutral cluster acceptance testing services were not found; ClusterMAX ratings show buyers value reliability data.",
+        "tripwire": "A buyer or lender pays for third-party acceptance testing before contract start.",
+        "sources": []
+      },
+      {
+        "rank": 6,
+        "label": "Neutral transaction data",
+        "reading": "mixed",
+        "status": "emerging",
+        "why_missing": "Indices sample a fraction of private contracts and disagree; one working paper reports 0.17 weekly correlation between two H100 indices (reported).",
+        "structural_cause": "Most capacity trades in confidential multi-year bilateral contracts.",
+        "demand_evidence": "Three funded index providers already compete; the gap is coverage, not existence.",
+        "tripwire": "A trade repository or reporting requirement emerges with listed futures.",
+        "sources": []
+      },
+      {
+        "rank": 7,
+        "label": "Cross-provider rights and obligations registry",
+        "reading": "opportunity",
+        "status": "unvalidated",
+        "why_missing": "No system records who holds which entitlements, with what cancellation, SLA and transfer rights, across providers.",
+        "structural_cause": "Needs provider participation; terms are confidential.",
+        "demand_evidence": "No demand evidence found. Listed as possible infrastructure, not a validated need.",
+        "tripwire": "Physical-delivery futures or multi-provider prime brokerage launch and need it.",
+        "sources": []
+      },
+      {
+        "rank": 8,
+        "label": "Delivered-performance insurance",
+        "reading": "mixed",
+        "status": "unvalidated",
+        "why_missing": "Insurance covers residual value (Arbol) and facilities (Lockton), not delivered GPU performance.",
+        "structural_cause": "Correlated cluster failures and moral hazard make it hard to price.",
+        "demand_evidence": "No buyer demand found; reserved contracts with SLA credits already allocate some risk.",
+        "tripwire": "An insurer prices delivery cover on metered telemetry.",
+        "sources": []
+      },
+      {
+        "rank": 9,
+        "label": "Physical storage or inventory",
+        "reading": "structural",
+        "status": "infeasible",
+        "why_missing": "An unused GPU-hour disappears; nothing can be warehoused.",
+        "structural_cause": "Physics. Only rights to future hours can be held, which turns storage into a contract-transfer problem (row 2).",
+        "demand_evidence": "Not applicable.",
+        "tripwire": "None: this is a permanent property of compute.",
+        "sources": []
+      },
+      {
+        "rank": 10,
+        "label": "Location-free delivery",
+        "reading": "structural",
+        "status": "restricted",
+        "why_missing": "Latency, data gravity, residency rules and export controls bind workloads to regions; there is no transmission-right analog.",
+        "structural_cause": "Physics plus law; the BIS remote-access rule (2026-11-19) catches access through intermediaries.",
+        "demand_evidence": "Not applicable as an opportunity; it limits how far a single price can apply.",
+        "tripwire": "Regional contracts and basis indices for location spreads.",
+        "sources": [
+          {
+            "title": "Skadden summary of BIS remote-access rule",
+            "url": "https://www.skadden.com/insights/publications/2026/11/ai-diffusion-2-bis-introduces-new-export-controls",
+            "provenance": "reported",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  "customer_discovery": {
+    "description": "Questions are about past behavior and named decisions, not hypotheticals. Use only information the interviewee is authorized to share; do not ask for, or use, any current or former employer's confidential data.",
+    "rules": [
+      "Ask what they did last time, what it cost and who approved it. Never ask whether they would use a compute prime broker.",
+      "An empty matrix cell is not evidence of demand. Count a capability as wanted only when a buyer has paid for a workaround or lost money for lack of it.",
+      "Separate the research audience from the paying customer.",
+      "Do not pitch or build an overlapping commercial product before employment and IP clearance; interviews are research only."
+    ],
+    "audiences": [
+      {
+        "label": "Buyers (AI labs, application companies, enterprises)",
+        "who": "Head of infrastructure, compute procurement lead, CFO or treasury owner of the GPU budget.",
+        "questions": [
+          "Walk me through your last capacity purchase over $1M: how many providers quoted, how long it took, who signed?",
+          "What share of your committed capacity sat idle last quarter, and what did you do with it?",
+          "Have you ever tried to sell, sublet or reassign capacity? What did the provider say and what did the contract allow?",
+          "How do you reconcile what you were billed with what you actually received (hours, failed nodes, throughput)? Who does it and how long does it take?",
+          "When did a provider fail to deliver as contracted? What remedy did you get, and was it worth enforcing?",
+          "How do you budget for GPU price changes across a 1–3 year plan? Has anyone asked you to hedge it?",
+          "How were your reservations financed: prepayment, card, vendor terms, debt? What did that cost you?",
+          "Which of these jobs would you pay a third party for, and from whose budget?"
+        ],
+        "disqualifiers": [
+          "No idle or stranded capacity in the past year",
+          "Single-provider strategy by design",
+          "Procurement handled entirely through hyperscaler commit"
+        ]
+      },
+      {
+        "label": "Suppliers (GPU clouds, neoclouds, site owners)",
+        "who": "Revenue, capacity planning, CFO, legal (for assignment clauses).",
+        "questions": [
+          "What share of capacity is under term contract vs on-demand, and how has that moved over 12 months?",
+          "When a customer asks to assign or resell capacity, what do you require? How many requests in the last year, and how many approved?",
+          "What would make you comfortable approving a transfer to a new end user (KYC, credit, export screening, minimum term)?",
+          "How do you fill unsold capacity today? What do brokers and marketplaces cost you?",
+          "Do your lenders require contracted revenue? Would a third-party guarantee of buyer payments change your financing terms?",
+          "Would you list or reference a compute futures price in contracts? Who on your side would approve that?"
+        ],
+        "disqualifiers": [
+          "Fully contracted to one hyperscaler or lab",
+          "Legal will not discuss assignment terms"
+        ]
+      },
+      {
+        "label": "Lenders, lessors and insurers",
+        "who": "Private credit, bank structured finance, equipment lessors, specialty insurers.",
+        "questions": [
+          "In your last GPU-backed deal, what drove the advance rate: hardware, the offtake contract, or the sponsor?",
+          "How do you mark residual value today, and which index or appraisal do you trust?",
+          "What happens to collateral if the offtaker defaults: has anyone tested re-leasing or resale at scale?",
+          "Would you lend against a diversified pool of shorter buyer contracts instead of one large offtaker? What would you need to see?",
+          "Have you hedged rental-price or residual exposure? With what instrument and at what cost?",
+          "What reporting from the borrower is manual today (utilization, delivery, customer payments)?"
+        ],
+        "disqualifiers": [
+          "Only lends against investment-grade offtakers",
+          "No mandate for hardware-backed credit"
+        ]
+      },
+      {
+        "label": "Intermediaries (brokers, marketplaces, FinOps vendors, exchanges)",
+        "who": "Founders and heads of product at brokers, marketplaces, commitment managers and venues.",
+        "questions": [
+          "Do you take inventory risk or act as agent? When did you last hold capacity you could not place?",
+          "How many providers let you resell or assign their capacity, and on what terms?",
+          "What share of your buyers ask for consolidated billing, credit terms or delivery guarantees? Which have you priced?",
+          "Who has asked for a hedge, and did any of them trade once one existed?",
+          "What do you do when a provider under-delivers: who eats the cost?",
+          "Which part of your business would you hand to a neutral third party (settlement, KYC, credit, verification)?"
+        ],
+        "disqualifiers": [
+          "No provider resale agreements",
+          "Revenue is purely referral fees"
+        ]
+      }
+    ]
+  },
+  "launch_tracker": {
+    "description": "Dated events since June 2025, newest first. 'Read' means the linked source was opened and supports the summary; 'Reported' is secondary. The weekly atlas collector now watches compute news feeds and the resale and assignment terms of major providers; changes land in a review inbox, never directly here.",
+    "kinds": [
+      {
+        "key": "formation",
+        "label": "Formation"
+      },
+      {
+        "key": "launch",
+        "label": "Launch"
+      },
+      {
+        "key": "contract",
+        "label": "Contract"
+      },
+      {
+        "key": "funding",
+        "label": "Funding / M&A"
+      },
+      {
+        "key": "financing",
+        "label": "Financing"
+      },
+      {
+        "key": "access",
+        "label": "New access"
+      },
+      {
+        "key": "regulatory",
+        "label": "Regulatory"
+      }
+    ],
+    "events": [
+      {
+        "date": "2025-06-03",
+        "kind": "contract",
+        "summary": "Meta signs a 20-year virtual PPA for Constellation's Clinton nuclear plant.",
+        "url": "https://www.utilitydive.com/news/meta-constellation-ppa-could-be-first-of-many-deals-for-existing-reactors/750567/",
+        "provenance": "Reported",
+        "entity": "constellation-energy"
+      },
+      {
+        "date": "2025-06-11",
+        "kind": "access",
+        "summary": "NVIDIA DGX Cloud Lepton marketplace opens to developers across partner clouds.",
+        "url": "https://developer.nvidia.com/blog/introducing-nvidia-dgx-cloud-lepton-a-unified-ai-platform-built-for-developers",
+        "provenance": "Read",
+        "entity": "nvidia-dgx-cloud-lepton"
+      },
+      {
+        "date": "2025-06",
+        "kind": "launch",
+        "summary": "Lockton and Parametrix launch parametric SLA insurance for datacenters.",
+        "url": "https://global.lockton.com/news-insights/lockton-and-parametrix-partner-to-deliver-sla-insurance-for-data-centers",
+        "provenance": "Reported",
+        "entity": "lockton-parametrix"
+      },
+      {
+        "date": "2025-07-29",
+        "kind": "launch",
+        "summary": "OneChronos and Auctionomics announce smart-market auctions for GPU forwards.",
+        "url": "https://www.businesswire.com/news/home/20250729678918/en",
+        "provenance": "Reported",
+        "entity": "onechronos-auctionomics"
+      },
+      {
+        "date": "2025-07-31",
+        "kind": "financing",
+        "summary": "CoreWeave closes $2.6B DDTL 3.0 backing its OpenAI contract.",
+        "url": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Closes-2-6-Billion-Secured-Debt-Financing-Facility-Strengthening-Market-Position-as-AI-Cloud-Leader/default.aspx",
+        "provenance": "Reported",
+        "entity": "coreweave"
+      },
+      {
+        "date": "2025-08-04",
+        "kind": "formation",
+        "summary": "Foundry rebrands as Mithril, an aggregating 'omnicloud'.",
+        "url": "https://mithril.ai/blog/foundry-is-now-mithril",
+        "provenance": "Read",
+        "entity": "mithril"
+      },
+      {
+        "date": "2025-09",
+        "kind": "contract",
+        "summary": "NVIDIA agrees to buy CoreWeave's unsold capacity through 2032 ($6.3B).",
+        "url": "https://www.thestar.com.my/tech/tech-news/2025/09/15/coreweave-nvidia-sign-new-63-billion-deal-for-cloud-computing-capacity",
+        "provenance": "Reported",
+        "entity": "nvidia-capital"
+      },
+      {
+        "date": "2025-10-21",
+        "kind": "financing",
+        "summary": "Meta and Blue Owl form the Hyperion JV with a 16-year Meta residual-value guarantee.",
+        "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/",
+        "provenance": "Read",
+        "entity": "meta-hyperion-jv"
+      },
+      {
+        "date": "2025-11-03",
+        "kind": "contract",
+        "summary": "IREN signs a $9.7B five-year Microsoft contract with a 20% prepayment.",
+        "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-secures-97bn-ai-cloud-contract-microsoft",
+        "provenance": "Reported",
+        "entity": "iren"
+      },
+      {
+        "date": "2025-11-26",
+        "kind": "funding",
+        "summary": "SF Compute raises a $40M Series A (DCVC, Wing).",
+        "url": "https://sfcompute.com/news/sf-compute-series-a",
+        "provenance": "Read",
+        "entity": "sf-compute"
+      },
+      {
+        "date": "2025-12-15",
+        "kind": "funding",
+        "summary": "NVIDIA acquires SchedMD, maker of the Slurm scheduler.",
+        "url": "https://blogs.nvidia.com/blog/nvidia-acquires-schedmd",
+        "provenance": "Reported",
+        "entity": "slurm-schedmd"
+      },
+      {
+        "date": "2025-12-17",
+        "kind": "contract",
+        "summary": "Hut 8 signs a 15-year, $7B River Bend lease to Fluidstack for Anthropic, backstopped by Google.",
+        "url": "https://www.barchart.com/story/news/36663812/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value-of-7-0-billion",
+        "provenance": "Reported",
+        "entity": "hut-8"
+      },
+      {
+        "date": "2026-01-21",
+        "kind": "funding",
+        "summary": "Lightning AI and Voltage Park complete their merger.",
+        "url": "https://www.businesswire.com/news/home/20260121371691/en",
+        "provenance": "Reported",
+        "entity": "voltage-park"
+      },
+      {
+        "date": "2026-03-31",
+        "kind": "financing",
+        "summary": "CoreWeave closes $8.5B DDTL 4.0, rated A3 / A (low): the first investment-grade GPU-backed financing.",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx",
+        "provenance": "Read",
+        "entity": "coreweave"
+      },
+      {
+        "date": "2026-05-07",
+        "kind": "financing",
+        "summary": "Lambda upsizes its senior secured facility to $1B.",
+        "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-credit-facility",
+        "provenance": "Read",
+        "entity": "lambda"
+      },
+      {
+        "date": "2026-05-14",
+        "kind": "launch",
+        "summary": "Shadeform profiles Capacity Solutions for managed cluster development.",
+        "url": "https://cerebralvalley.beehiiv.com/p/gpu-clouds-everywhere-are-sold-out-shadeform-is-building-the-solution",
+        "provenance": "Read",
+        "entity": "shadeform"
+      },
+      {
+        "date": "2026-05-19",
+        "kind": "launch",
+        "summary": "ICE and Ornn announce cash-settled GPU futures on OCPI, subject to approval.",
+        "url": "https://ir.theice.com/press/news-details/2026/ICE-and-Ornn-to-Launch-GPU-Compute-Futures-Contracts/default.aspx",
+        "provenance": "Read",
+        "entity": "ice-ornn-futures"
+      },
+      {
+        "date": "2026-06-01",
+        "kind": "financing",
+        "summary": "IREN closes $3.65B investment-grade GPU financing (Fitch A).",
+        "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-closes-365bn-investment-grade-gpu-financing",
+        "provenance": "Reported",
+        "entity": "iren"
+      },
+      {
+        "date": "2026-06-16",
+        "kind": "access",
+        "summary": "Google Cloud shares CUDs across projects by default for new billing accounts.",
+        "url": "https://docs.cloud.google.com/compute/docs/instances/committed-use-discounts-overview",
+        "provenance": "Read",
+        "entity": null
+      },
+      {
+        "date": "2026-06-24",
+        "kind": "funding",
+        "summary": "RunPod raises $100M led by Summit Partners at a $1B valuation.",
+        "url": "https://www.runpod.io/press/runpod-raises-100m-summit-partners",
+        "provenance": "Read",
+        "entity": "runpod"
+      },
+      {
+        "date": "2026-06-24",
+        "kind": "funding",
+        "summary": "Ornn raises a $33M seed led by a16z crypto.",
+        "url": "https://siliconangle.com/2026/06/24/ornn-raises-33m/",
+        "provenance": "Reported",
+        "entity": "ornn"
+      },
+      {
+        "date": "2026-07-14",
+        "kind": "launch",
+        "summary": "Kalshi publishes GPU forward curves for B200, H200 and A100.",
+        "url": "https://www.financemagnates.com/fintech/kalshi-extends-its-exchange-model-to-gpu-pricing/",
+        "provenance": "Reported",
+        "entity": "kalshi-compute"
+      },
+      {
+        "date": "2026-07-17",
+        "kind": "launch",
+        "summary": "Compute Exchange opens a used H100/A100 hardware marketplace.",
+        "url": "https://siliconangle.com/2026/07/17/compute-exchange-opens-secondary-market-used-nvidia-h100-a100-gpus/",
+        "provenance": "Read",
+        "entity": "compute-exchange"
+      },
+      {
+        "date": "2026-07-21",
+        "kind": "funding",
+        "summary": "SkyPilot raises a $20M seed led by Lux and launches SkyPilot Platform.",
+        "url": "https://fortune.com/2026/07/21/skypilot-from-databricks-cofounder-raises-20m-to-be-the-switzerland-of-ai-compute/",
+        "provenance": "Reported",
+        "entity": "skypilot"
+      },
+      {
+        "date": "2026-07-28",
+        "kind": "access",
+        "summary": "CF Benchmarks publishes a draft UK-BMR H100 rental index methodology.",
+        "url": "https://docs.cfbenchmarks.com",
+        "provenance": "Read",
+        "entity": "cf-benchmarks-gpu"
+      },
+      {
+        "date": "2026-08-11",
+        "kind": "regulatory",
+        "summary": "NYMEX files H100/B200 rental-index futures for CFTC §40.3 approval.",
+        "url": "https://www.cftc.gov/filings/ptc/ptc08112615405.pdf",
+        "provenance": "Read",
+        "entity": "cme-silicon-data-futures"
+      },
+      {
+        "date": "2026-08-14",
+        "kind": "launch",
+        "summary": "Compute Exchange launches inference-token forwards up to six months.",
+        "url": "https://cryptobriefing.com/compute-exchange-ai-token-forward-contracts/",
+        "provenance": "Read",
+        "entity": "compute-exchange"
+      },
+      {
+        "date": "2026-08-14",
+        "kind": "launch",
+        "summary": "Touchmark launches a forward market for reserved inference.",
+        "url": "https://www.ycombinator.com/companies/touchmark",
+        "provenance": "Read",
+        "entity": "touchmark"
+      },
+      {
+        "date": "2026-08-19",
+        "kind": "regulatory",
+        "summary": "CFTC requests comment on compute derivatives, including perpetuals.",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9286-26",
+        "provenance": "Read",
+        "entity": null
+      },
+      {
+        "date": "2026-08-20",
+        "kind": "regulatory",
+        "summary": "Polymarket US self-certifies event contracts on Ornn GPU and token indices.",
+        "url": "https://www.cftc.gov/filings/ptc/ptc08202618957.pdf",
+        "provenance": "Read",
+        "entity": "polymarket-compute"
+      },
+      {
+        "date": "2026-08-28",
+        "kind": "financing",
+        "summary": "Bullish provides a $100M stablecoin facility to USD.AI for GPU-backed loans.",
+        "url": "https://cointelegraph.com/news/bullish-provides-usdai-100m-stablecoin-facility-gpu-backed-loans",
+        "provenance": "Reported",
+        "entity": "usd-ai"
+      },
+      {
+        "date": "2026-08-31",
+        "kind": "financing",
+        "summary": "Nscale closes about $3B in SPV delayed-draw loans, one tranche rated Baa1.",
+        "url": "https://www.lightreading.com/ai-machine-learning/nscale-closes-approximately-3b-in-financing-for-ward-county-texas-and-madison-north-carolina-ai-deployments",
+        "provenance": "Reported",
+        "entity": "nscale"
+      },
+      {
+        "date": "2026-09-03",
+        "kind": "launch",
+        "summary": "Nodal Exchange and Compute Desk announce financially settled compute futures.",
+        "url": "https://www.nodalexchange.com/wp-content/uploads/Nodal-Exchange-and-Compute-Desk-to-launch-Compute-Futures-Contracts-Sep-3-2026.pdf",
+        "provenance": "Read",
+        "entity": "nodal-compute-desk"
+      },
+      {
+        "date": "2026-09-15",
+        "kind": "funding",
+        "summary": "Liquid Compute (formerly Pluto) raises a $15M seed; DCM and DCO applications pending.",
+        "url": "https://pulse2.com/liquid-compute-raises-15-million-seed-round/",
+        "provenance": "Read",
+        "entity": "liquid-compute"
+      },
+      {
+        "date": "2026-09-21",
+        "kind": "regulatory",
+        "summary": "CFTC extends its review of the NYMEX compute futures.",
+        "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexcompcontr260921.pdf",
+        "provenance": "Read",
+        "entity": "cme-silicon-data-futures"
+      },
+      {
+        "date": "2026-09-29",
+        "kind": "regulatory",
+        "summary": "ICE notice: OCPI futures have no listing date; reference data from 2026-10-05.",
+        "url": "https://www.ice.com/publicdocs/futures_us/exchange_notices/ICE_Futures_US_Exchange_Notice_ORNN_Compute_4Q2026_20260929.pdf",
+        "provenance": "Read",
+        "entity": "ice-ornn-futures"
+      },
+      {
+        "date": "2026-09-29",
+        "kind": "financing",
+        "summary": "FT reports NVIDIA and Howden Re discussing insurance for GPU-backed loan shortfalls.",
+        "url": "https://thenextweb.com/news/nvidia-insurers-ai-chip-loans-neoclouds-ft",
+        "provenance": "Reported",
+        "entity": "nvidia-capital"
+      },
+      {
+        "date": "2026-10-07",
+        "kind": "launch",
+        "summary": "Architect launches Liquid Inference, a per-request inference auction.",
+        "url": "https://architect.co/insights/press/architect-launches-liquid-inference/",
+        "provenance": "Read",
+        "entity": "architect-liquid-inference"
+      },
+      {
+        "date": "2026-10-12",
+        "kind": "formation",
+        "summary": "Jump Trading reportedly hires a team to trade compute contracts.",
+        "url": "https://fourweekmba.com/ai-jump-trading-hires-ito-team-to-trade-ai-compute-contracts/",
+        "provenance": "Reported",
+        "entity": "jump-trading-compute"
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "access",
+        "summary": "Nebius services agreement takes effect, keeping consent requirements for transfer.",
+        "url": "https://docs.nebius.com/legal/agreement",
+        "provenance": "Read",
+        "entity": "nebius"
+      },
+      {
+        "date": "2026-10-27",
+        "kind": "funding",
+        "summary": "Archera raises a $15M Series C for insured cloud commitments.",
+        "url": "https://pulse2.com/archera-raises-15-million-series-c-led-by-pivot-investment-partners/",
+        "provenance": "Reported",
+        "entity": "archera"
+      },
+      {
+        "date": "2026-11-04",
+        "kind": "regulatory",
+        "summary": "NYMEX consents to extend CFTC review of compute futures to 2027-01-08.",
+        "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexvolexten261105.pdf",
+        "provenance": "Read",
+        "entity": "cme-silicon-data-futures"
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "access",
+        "summary": "Vantage launches native CoreWeave cost integration.",
+        "url": "https://www.vantage.sh/blog/coreweave-cost-management",
+        "provenance": "Read",
+        "entity": "vantage"
+      },
+      {
+        "date": "2026-11-13",
+        "kind": "launch",
+        "summary": "FIA Expo panel shows benchmark providers split on how to price compute.",
+        "url": "https://www.fia.org/marketvoice/articles/compute-futures-benchmark-firms-split-what-price",
+        "provenance": "Read",
+        "entity": null
+      },
+      {
+        "date": "2026-11-19",
+        "kind": "regulatory",
+        "summary": "BIS interim final rule on remote access to advanced chips; AI Diffusion framework removed.",
+        "url": "https://www.skadden.com/insights/publications/2026/11/ai-diffusion-2-bis-introduces-new-export-controls",
+        "provenance": "Reported",
+        "entity": null
+      },
+      {
+        "date": "2026-11-19",
+        "kind": "launch",
+        "summary": "Arbol launches parametric GPU residual-value insurance.",
+        "url": "https://www.artemis.bm/news/arbol-launches-parametric-insurance-for-gpu-residual-value-risk/",
+        "provenance": "Read",
+        "entity": "arbol"
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "launch",
+        "summary": "Polymarket launches an offshore H100 rental perpetual on the Ornn index.",
+        "url": "https://magica.com/news/polymarket-h100-compute-rental-perpetual",
+        "provenance": "Reported",
+        "entity": "polymarket-compute"
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "launch",
+        "summary": "Hyperliquid H100 perp shown as delisted with zero volume and open interest.",
+        "url": "https://hyperliquidguide.com/markets/xyz/h100",
+        "provenance": "Reported",
+        "entity": "hip3-h100-perp"
+      }
+    ],
+    "watchlist": [
+      {
+        "label": "CFTC decision on NYMEX GPU futures",
+        "signal": "Approval or further extension by 2027-01-08; ICE listing date; first open interest."
+      },
+      {
+        "label": "Provider resale terms",
+        "signal": "Any GPU cloud other than SF Compute publishing assignment or resale terms (page-watched weekly)."
+      },
+      {
+        "label": "Buyer-side financing",
+        "signal": "A lender offering terms against a buyer's reservation commitments, or Liquid Compute publishing lending terms."
+      },
+      {
+        "label": "Liquid Compute / PMEX designation",
+        "signal": "DCM designation and DCO registration for a compute-native exchange and clearinghouse."
+      },
+      {
+        "label": "Compute Clear",
+        "signal": "Evidence of physical settlement in operation."
+      },
+      {
+        "label": "Defaults",
+        "signal": "First foreclosure or re-lease of GPU collateral; residual-value recoveries."
+      }
+    ]
+  },
+  "no_go_record": {
+    "description": "Earlier decisions from the consensus research registry and this atlas. They stand unless new evidence meets the stated revive condition.",
+    "items": [
+      {
+        "label": "Compute-perp venue (HIP-3 builder market)",
+        "decided": "Killed 2026-08-19",
+        "outcome": "preserved",
+        "outcome_label": "No-go preserved",
+        "finding": "A competing deployer's H100 perp showed zero volume and zero open interest three months after listing; hedgers went to cleared futures venues. Debt-financed venue stake was underwater without volume.",
+        "revive_if": "A named crypto-native GPU lender with a funded hedging mandate AND sustained open interest in cleared compute futures.",
+        "this_review": "Neither condition met. Exchange futures still not trading as of review (CFTC review reported extended to 2027-01-08). Preserved."
+      },
+      {
+        "label": "Compute price index or derivatives exchange",
+        "decided": "2026-09-07",
+        "outcome": "preserved",
+        "outcome_label": "No-go preserved",
+        "finding": "CME/Silicon Data, ICE/Ornn and Nodal/Compute Desk occupy benchmarks and clearing; Ornn sells index data. A new index or venue has no distribution wedge.",
+        "revive_if": "A paid mandate for hedger-specific basis analytics with permissioned exposure data (research only until then).",
+        "this_review": "More entrants since (Nodal/Compute Desk, Kalshi curves). Preserved; the narrower basis-diagnostic research question stays open."
+      },
+      {
+        "label": "Transferable inference reservations",
+        "decided": "2026-11-09",
+        "outcome": "narrowed",
+        "outcome_label": "Contested, unchanged",
+        "finding": "Touchmark documents consented resale; SF Compute runs GPU-hour resale with named customers. Price buyers pay for transferability alone is unverified.",
+        "revive_if": "Two buyers pay a disclosed premium for transferability; one approved assignment settles; recovery beats rollover or cancellation after fees.",
+        "this_review": "Provider terms reviewed: most GPU clouds require consent or prohibit resale (Crusoe), SF Compute allows it with authorization. Supports 'contested', no new demand evidence."
+      },
+      {
+        "label": "Mining-site to AI/HPC conversion diligence",
+        "decided": "2026-07-02",
+        "outcome": "preserved",
+        "outcome_label": "Risky, preserved",
+        "finding": "Most likely failure is bespoke consulting done better by existing brokers, engineering firms and investor diligence teams.",
+        "revive_if": "A paid diligence memo from a lender or buyer.",
+        "this_review": "Conversions are now financed with hyperscaler backstops (Google for TeraWulf, Cipher, Hut 8), where large banks run diligence. No change."
+      },
+      {
+        "label": "Compute exchange / marketplace as a new venue",
+        "decided": "This review",
+        "outcome": "structural",
+        "outcome_label": "Not recommended",
+        "finding": "Listing a contract ahead of a hedger failed across compute and adjacent categories (funding-rate swaps, FX and bond perps). Marketplaces exist at every tier (Vast.ai, RunPod, SF Compute, Shadeform, Lepton).",
+        "revive_if": "Sustained open interest above $50M in any compute contract, or a supplier group that commits capacity to a neutral venue.",
+        "this_review": "Consistent with the financial-product-innovation package's category rule."
+      }
+    ]
+  },
+  "reviewed_at": "2026-12-01"
+}
