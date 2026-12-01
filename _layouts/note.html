@@ -12,6 +12,7 @@ layout: default
     {% for key in page.maps %}{% assign map = site.data.atlas_maps | where: "key", key | first %}
     <li><a href="{{ site.baseurl }}{{ map.url }}&amp;view=research">← {{ map.label }} map</a></li>
     {% endfor %}
+    {% if page.maps == empty or page.maps == nil %}<li><a href="{{ site.baseurl }}/markets/">← Infrastructure Atlas</a></li>{% endif %}
     <li><a href="{{ site.baseurl }}/writing/">All research notes</a></li>
   </ul>
   {% endcapture %}
