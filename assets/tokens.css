@@ -1,0 +1,77 @@
+/* Single source for color, type, spacing and radius. Spacing, radii and the 12/14/22/28 type steps
+   mirror product-design-system/system/tokens.json 0.2.0. */
+:root {
+  color-scheme: light;
+  --bg: #f6f7f1;
+  --bg-quiet: #eef1e9;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-inset: #f1f4ed;
+  --rule: #d9ddd2;
+  --rule-strong: #b8c0b2;
+  --text: #101411;
+  --text-soft: #555e57;
+  --text-faint: #6f7972;
+  --accent: #315cff;
+  --accent-strong: #1d46d6;
+  --on-accent: #ffffff;
+  --patina: #0b7a61;
+  --warning: #a9681f;
+  --danger: #b42318;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-sheet: 16px;
+  --radius-pill: 999px;
+
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --type-caption: 0.75rem;
+  --type-small: 0.875rem;
+  --type-body: 1.0625rem;
+  --type-lede: 1.25rem;
+  --type-heading: 1.375rem;
+  --type-title: 1.75rem;
+  --type-display: clamp(2.25rem, 5.2vw, 3.5rem);
+
+  --shell: 1080px;
+  --shell-wide: 1440px;
+  --gutter: 16px;
+  --measure: 68ch;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --bg: #0d100f;
+  --bg-quiet: #121714;
+  --surface: #171c19;
+  --surface-raised: #1d2420;
+  --surface-inset: #101511;
+  --rule: #303832;
+  --rule-strong: #465048;
+  --text: #f3f6ee;
+  --text-soft: #aab4ad;
+  --text-faint: #8a958d;
+  --accent: #8ea4ff;
+  --accent-strong: #b9c6ff;
+  --on-accent: #0d100f;
+  --patina: #39c69f;
+  --warning: #d79a4a;
+  --danger: #ff8c82;
+}
+
+@media (min-width: 761px) {
+  :root {
+    --gutter: 24px;
+  }
+}

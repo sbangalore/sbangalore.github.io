@@ -1,0 +1,54 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+---
+{% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
+<header class="page-head">
+  <h1>Writing</h1>
+  <p class="lede">Current research is published as dated notes next to the atlas. Posts from 2019–2021 are kept in a separate archive.</p>
+</header>
+
+<section class="block" aria-labelledby="current">
+  <div class="block__head">
+    <h2 id="current">Current research</h2>
+    <p>Dated notes on market openings and what would test them.</p>
+  </div>
+  <ul class="link-list">
+    {% for note in notes %}
+    <li>
+      <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
+      <a href="{{ site.baseurl }}{{ note.url }}">{{ note.title }}</a>
+      {% if note.summary %}<p>{{ note.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+    {% for map in site.data.atlas_maps %}
+    <li>
+      <span class="meta">Live feed</span>
+      <a href="{{ site.baseurl }}{{ map.url }}&amp;view=research">{{ map.label }}: research ledger and literature</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="block" aria-labelledby="archive">
+  <div class="block__head">
+    <h2 id="archive">Archive, 2019–2021</h2>
+    <p>Earlier posts on finance, software and study methods, kept as published.</p>
+  </div>
+  {% assign year = "" %}
+  {% for post in site.posts %}
+    {% assign post_year = post.date | date: "%Y" %}
+    {% if post_year != year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h3 class="year-label">{{ post_year }}</h3>
+      <ul class="link-list link-list--quiet">
+      {% assign year = post_year %}
+    {% endif %}
+    <li>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time>
+      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+    </li>
+  {% endfor %}
+  </ul>
+</section>

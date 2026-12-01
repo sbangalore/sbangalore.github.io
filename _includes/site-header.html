@@ -1,0 +1,18 @@
+{% assign section = "" %}
+{% if page.url contains "/markets/" %}{% assign section = "atlas" %}
+{% elsif page.url contains "/writing/" or page.url contains "/series/" or page.layout == "post" %}{% assign section = "writing" %}
+{% elsif page.url contains "/about/" %}{% assign section = "about" %}{% endif %}
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="{{ site.baseurl }}/">{{ site.name }}</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="{{ site.baseurl }}/markets/"{% if section == "atlas" %} aria-current="true"{% endif %}>Atlas</a>
+      <a href="{{ site.baseurl }}/writing/"{% if section == "writing" %} aria-current="true"{% endif %}>Writing</a>
+      <a href="{{ site.baseurl }}/about/"{% if section == "about" %} aria-current="true"{% endif %}>About</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>
+      <span data-theme-toggle-icon aria-hidden="true">☀</span>
+      <span data-theme-toggle-label>Light</span>
+    </button>
+  </div>
+</header>

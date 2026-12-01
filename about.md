@@ -13,8 +13,8 @@ I have led machine-learning platform work at Apple, built production systems at 
 
 Current public artifacts:
 
-- [Infrastructure Atlas](/markets/?map=finance)
-- [Writing archive](/writing/)
+- Infrastructure Atlas: [AI infrastructure](/markets/?map=ai), [financial markets](/markets/?map=finance), [compute markets](/markets/?map=compute)
+- [Research notes and writing archive](/writing/)
 - [Resume](/Sean_Bangalore_Resume.pdf)
 
 Contact: [bsudarshan@outlook.com](mailto:bsudarshan@outlook.com)

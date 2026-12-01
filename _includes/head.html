@@ -1,0 +1,46 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+{% assign page_title = page.title | default: page.tag %}
+<title>{% if page_title %}{{ page_title }} - {% endif %}{{ site.name }}</title>
+{% include meta.html %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="{{ site.baseurl }}/feed.xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+  rel="stylesheet"
+/>
+<script>
+  (function () {
+    var key = "sbangalore-theme";
+    var saved = null;
+    try { saved = localStorage.getItem(key); } catch (e) {}
+    var root = document.documentElement;
+    function apply(theme) {
+      root.dataset.theme = theme;
+      root.style.colorScheme = theme === "night" ? "dark" : "light";
+      document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
+        var night = theme === "night";
+        button.querySelector("[data-theme-toggle-icon]").textContent = night ? "◐" : "☀";
+        button.querySelector("[data-theme-toggle-label]").textContent = night ? "Dark" : "Light";
+        button.setAttribute("aria-label", night ? "Dark theme, switch to light" : "Light theme, switch to dark");
+      });
+    }
+    apply(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day"));
+    window.setTheme = function (next) {
+      apply(next);
+      try { localStorage.setItem(key, next); } catch (e) {}
+    };
+    addEventListener("DOMContentLoaded", function () {
+      apply(root.dataset.theme);
+      document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          window.setTheme(root.dataset.theme === "night" ? "day" : "night");
+        });
+      });
+    });
+  })();
+</script>
+{% assign asset_version = site.time | date: "%Y%m%d%H%M" %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/tokens.css?v={{ asset_version }}" />
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/site.css?v={{ asset_version }}" />
