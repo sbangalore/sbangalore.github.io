@@ -1993,5 +1993,93 @@
         "target_url": "https://hydrahost.com"
       }
     ]
+  },
+  "demand_waves": {
+    "description": "The rest of this map is a supply-side view: what companies provide. This section starts from the other end, with behaviours that are growing. Each card states what is forming, read from primary sources, and what the deal monitor shows about capital and competitors. Funding and acquisitions show investor and acquirer conviction, not customer demand, so adoption and spending are stated only where a source gives them. The 'could be made easier' line is a hypothesis. Several funded competitors in one wave is recorded as a signal, not a reason to rule the wave out.",
+    "kinds": {
+      "behavioral": "Behavioural change",
+      "technological": "Technological change",
+      "formation": "Market formation"
+    },
+    "items": [
+      {
+        "kind": "formation",
+        "label": "Compute becoming a capital-intensive asset class",
+        "forming": "GPU capacity is being financed like infrastructure. Nscale closed about $3 billion of term loans and raised $3.36 billion in convertible notes, Lambda closed a $1 billion investment-grade term loan marketed to insurers and fixed-income investors, and Crusoe held the initial closing of a $3.9 billion round.",
+        "friction": "Pricing and transferring the financial risk of owning compute.",
+        "capital": "Four financings of $1 billion or more between late August and early October 2026. Ornn, which builds a compute price index and market, raised a $33 million seed.",
+        "sources": [
+          {
+            "title": "Lambda debt financing",
+            "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-fixed-rate-financing",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Crusoe raise",
+            "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Ornn raise",
+            "url": "https://a16zcrypto.com/posts/article/investing-in-ornn",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Nscale closes about $3 billion in term loans",
+            "url": "https://www.nscale.com/press-releases/nscale-3-billion-delayed-draw-term-loans",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Nscale raises $3.36 billion in pre-IPO convertible financing",
+            "url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "kind": "technological",
+        "label": "GPU clouds buying their way up the stack",
+        "forming": "Capacity providers are acquiring the software that sits between GPUs and the customer: Nscale agreed to buy Anyscale, and Nebius bought the inference-optimisation company Inferize.",
+        "friction": "Getting a working training or inference service, not raw GPU hours.",
+        "capital": "Two acquisitions by capacity owners. Platforms that sit on top of GPUs are also raising: Together AI $800 million and Modal $750 million.",
+        "sources": [
+          {
+            "title": "Nscale acquires Anyscale",
+            "url": "https://www.prnewswire.com/news-releases/nscale-acquires-anyscale-enhancing-its-full-stack-ai-cloud-platform-302838058.html",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Nebius acquires Inferize",
+            "url": "https://nebius.com/newsroom/nebius-acquires-inferize-to-strengthen-nebius-token-factorys-production-inference-stack",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Together AI raise",
+            "url": "https://www.together.ai/blog/announcing-our-series-c",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          },
+          {
+            "title": "Modal raise",
+            "url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
+            "provenance": "read",
+            "observed_date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "label": "Electrification and distributed energy",
+        "friction": "Financing and monetizing energy assets."
+      }
+    ]
   }
 }

@@ -1051,6 +1051,34 @@ function dealParties(deal) {
   return `${verb} ${deal.counterparty}`;
 }
 
+function renderDemandWaves() {
+  const waves = analysis.demand_waves;
+  if (!waves?.items?.length) return;
+  $("wavesDescription").textContent = waves.description || "";
+  const visible = state.view === "overview" ? waves.items.slice(0, 4) : waves.items;
+  $("wavesCount").textContent = visible.length < waves.items.length ? `${visible.length} of ${waves.items.length} waves` : `${waves.items.length} waves`;
+  $("wavesGrid").innerHTML = visible
+    .map(
+      (wave) => `
+      <article class="analysis-card">
+        <div class="analysis-card__top">
+          <span class="verdict-chip">${escapeHtml(waves.kinds?.[wave.kind] || wave.kind)}</span>
+        </div>
+        <strong>${escapeHtml(wave.label)}</strong>
+        <p>${escapeHtml(wave.forming)}</p>
+        <dl>
+          <dt>Could be made easier (hypothesis)</dt><dd>${escapeHtml(wave.friction || "")}</dd>
+          <dt>Capital and competitors</dt><dd>${escapeHtml(wave.capital || "")}</dd>
+          <dt>Customer adoption and spending</dt><dd>${escapeHtml(wave.adoption || "Not yet sourced.")}</dd>
+        </dl>
+        ${renderInlineSources(wave.sources)}
+      </article>`,
+    )
+    .join("");
+  $("wavesCandidates").innerHTML = (waves.candidates || []).map((item) => `<li><strong>${escapeHtml(item.label)}</strong> ${escapeHtml(item.friction)}</li>`).join("");
+  $("wavesCandidatesBlock").hidden = !(waves.candidates || []).length;
+}
+
 function renderDeals() {
   const tracker = analysis.deals;
   if (!tracker?.items?.length) return;
@@ -1223,6 +1251,7 @@ function renderAnalysis() {
   renderLaunchTracker();
   renderNoGo();
   renderEconomicOverlay();
+  renderDemandWaves();
   renderDeals();
 }
 
