@@ -14,7 +14,6 @@
       "cheap_test": "Quote identical reserved capacity with and without assignment, alongside a cancellation or rollover option. Collect a real payment for assignment and execute a transfer before building a venue.",
       "result": "Desk research only. No buyer interviews or paid tests.",
       "belief_update": "Two buyers choose and pay for transferability at a disclosed price",
-      "public_artifact": "https://sbangalore.github.io/markets/research/2026-11-09-commercial-openings.html#transferable-inference-reservations",
       "maps_to": {
         "segment": "serving_inference",
         "layers": [],
