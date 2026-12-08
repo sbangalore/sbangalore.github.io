@@ -644,6 +644,19 @@
         "provenance": "Read",
         "entity": "pathai",
         "target_url": "https://www.pathai.com"
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "debt",
+        "target": "Crusoe",
+        "counterparty": "Neuberger Specialty Finance",
+        "amount": "$700 million",
+        "valuation": "",
+        "status": "announced",
+        "startup": true,
+        "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+        "provenance": "Read",
+        "entity": "crusoe"
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "candidate_count": 14,
+  "candidate_count": 13,
   "candidates": [
     {
       "authority": "research",
@@ -49,12 +49,107 @@
       "url": "https://doi.org/10.22266/ijies2026.1231.45"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-3260edbc8fee4def",
+      "authority": "primary",
+      "candidate_id": "atlas-9dab188c561a3a3e",
+      "lane": "compute",
+      "matched_terms": [
+        "page changed"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_terms",
+      "source_id": "watch-azure-reservation-exchange",
+      "source_name": "Azure reservation exchange and refund",
+      "title": "Changed: Azure reservation exchange and refund",
+      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-36911b50221154ce",
       "lane": "compute",
       "matched_terms": [
         "gpu"
       ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_terms",
+      "source_id": "watch-gcp-cud",
+      "source_name": "Google Cloud committed use discounts",
+      "title": "Changed: Google Cloud committed use discounts",
+      "url": "https://docs.cloud.google.com/compute/docs/instances/committed-use-discounts-overview"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-010f8a05fc93dc19",
+      "lane": "compute",
+      "matched_terms": [
+        "compute",
+        "resale",
+        "compute market"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_terms",
+      "source_id": "watch-sfcompute-terms",
+      "source_name": "SF Compute marketplace terms",
+      "title": "Changed: SF Compute marketplace terms",
+      "url": "https://sfcompute.com/legal"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-719802c406fcb271",
+      "lane": "compute",
+      "matched_terms": [
+        "page changed"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_terms",
+      "source_id": "watch-nebius-agreement",
+      "source_name": "Nebius services agreement",
+      "title": "Changed: Nebius services agreement",
+      "url": "https://docs.nebius.com/legal/agreement"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-123e24a81fbcb8db",
+      "lane": "compute",
+      "matched_terms": [
+        "neocloud",
+        "neocloud"
+      ],
       "promotion_policy": "corroborate",
       "proposed_targets": [
         "entries",
@@ -63,22 +158,69 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-01T18:56:08+00:00",
+      "published_at": "2026-12-07T13:44:00+00:00",
       "review_status": "unreviewed",
       "source_class": "trade_press",
       "source_id": "dcd-news",
       "source_name": "DatacenterDynamics news",
-      "title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/"
+      "title": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-f6da080c27bf9a13",
+      "authority": "primary",
+      "candidate_id": "atlas-53e046a818edab46",
+      "lane": "finance",
+      "matched_terms": [
+        "event contract"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-04T15:07:03+00:00",
+      "review_status": "unreviewed",
+      "source_class": "regulator",
+      "source_id": "cftc-press-releases",
+      "source_name": "Commodity Futures Trading Commission",
+      "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-c73ba93f29edc4a4",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu",
+        "compute",
+        "blackwell"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-03T22:07:58+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "github-dstack",
+      "source_name": "dstack releases",
+      "title": "0.22.10",
+      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.10"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-7c457ff577bec10a",
       "lane": "compute",
       "matched_terms": [
         "gpu"
       ],
-      "promotion_policy": "corroborate",
+      "promotion_policy": "eligible",
       "proposed_targets": [
         "entries",
         "analysis.launch_tracker",
@@ -86,36 +228,13 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-01T18:31:15+00:00",
+      "published_at": "2026-12-02T00:18:01+00:00",
       "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/"
-    },
-    {
-      "authority": "secondary",
-      "candidate_id": "atlas-f06b517716296f14",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "corroborate",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-01T16:45:06+00:00",
-      "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/"
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "The Future of AI Training: Are GPUs Enough?",
+      "url": "https://www.runpod.io/blog/future-of-ai-training-gpu"
     },
     {
       "authority": "primary",
@@ -185,147 +304,9 @@
       "source_name": "Runpod blog",
       "title": "Serverless GPU benchmarks: cold starts and cost per token",
       "url": "https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-5ab702af5a01c928",
-      "lane": "finance",
-      "matched_terms": [
-        "event contract"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-23T21:00:00+00:00",
-      "review_status": "unreviewed",
-      "source_class": "regulator",
-      "source_id": "cftc-press-releases",
-      "source_name": "Commodity Futures Trading Commission",
-      "title": "CFTC Publishes Final Rule Concerning Data Reporting Requirements for Certain Event Contracts",
-      "url": "https://www.cftc.gov/PressRoom/PressReleases/9330-26"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-e30cd2972c7cc4f2",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu",
-        "gpu cloud"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-23T00:32:21+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "Streamline GPU Cloud Management with Runpod\u2019s New REST API",
-      "url": "https://www.runpod.io/blog/runpod-rest-api-gpu-management"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-7689bb5ccc1e02b7",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-17T22:44:11+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "GPU Memory Math: Sizing VRAM for Full-Parameter Tuning",
-      "url": "https://www.runpod.io/blog/gpu-memory-math-tuning-sizing"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-0bf2f07d9ee2bec8",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-17T22:44:11+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "The GPU Supply Supercycle: What AI Builders Need to Know",
-      "url": "https://www.runpod.io/blog/the-gpu-supply-supercycle-is-here"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-087a87154db5e575",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-17T22:44:11+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "Runpod Slashes GPU Prices: More Power, Less Cost for AI Builders",
-      "url": "https://www.runpod.io/blog/runpod-slashes-gpu-prices-more-power-less-cost-for-ai-builders"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-2575b658d207c9a2",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-17T22:44:11+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "How a Solo Dev Built an AI for Dads, No GPU, No Team, Just $5",
-      "url": "https://www.runpod.io/blog/solo-dev-ai-for-dads-runpod"
     }
   ],
-  "generated_at": "2026-12-01T20:41:43.040083+00:00",
+  "generated_at": "2026-12-08T02:58:35.069006+00:00",
   "publication_rule": "Collectors create evidence candidates only. Public atlas claims require review and a separate commit.",
   "schema_version": 1,
   "source_runs": [
@@ -356,9 +337,8 @@
     },
     {
       "candidate_count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
       "source_id": "github-onnx-runtime",
-      "status": "error"
+      "status": "ok"
     },
     {
       "candidate_count": 0,
@@ -376,7 +356,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 8,
+      "candidate_count": 4,
       "source_id": "runpod-blog",
       "status": "ok"
     },
@@ -386,7 +366,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 3,
+      "candidate_count": 1,
       "source_id": "dcd-news",
       "status": "ok"
     },
@@ -401,7 +381,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "github-dstack",
       "status": "ok"
     },
@@ -416,17 +396,17 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-azure-reservation-exchange",
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-gcp-cud",
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-sfcompute-terms",
       "status": "ok"
     },
@@ -436,7 +416,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-nebius-agreement",
       "status": "ok"
     },

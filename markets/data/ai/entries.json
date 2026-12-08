@@ -2269,12 +2269,22 @@
     ],
     "cost_tier": "enterprise",
     "founded": 2013,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "drone data",
       "reality capture",
       "inspection"
+    ],
+    "notes": "[2026-12-08] Procore announced on July 29, 2026 that it would acquire DroneDeploy for approximately $845 million in cash, and DroneDeploy's homepage now calls it \"a Procore company.\"",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "DroneDeploy | Understanding the built world with reality capture, robotics and AI",
+        "url": "https://www.dronedeploy.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2311,6 +2321,15 @@
       "synthetic data",
       "simulation",
       "perception"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Home - Parallel Domain",
+        "url": "https://paralleldomain.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2344,7 +2363,16 @@
       "rlhf",
       "data engine"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Scale: Reliable AI Systems for Critical Decisions",
+        "url": "https://scale.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "snorkel",
@@ -2374,7 +2402,16 @@
       "programmatic labeling",
       "data development"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Expert Data Development for Frontier AI | Snorkel AI",
+        "url": "https://snorkel.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "tempus-ai",
@@ -2439,12 +2476,21 @@
       "etl",
       "rag"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Convert Documents into Structured, AI-Ready Data | Unstructured",
+        "url": "https://unstructured.io",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "bitfarms-keel",
-    "name": "Bitfarms / Keel Infrastructure",
-    "url": "https://bitfarms.com",
+    "name": "Keel Infrastructure",
+    "url": "https://www.keelinfra.com",
     "blurb": "Bitcoin-mining operator pivoting toward AI/HPC data-center development, including Panther Creek and other power-secured sites.",
     "segment": "datacenter_power",
     "layers": [
@@ -2472,7 +2518,16 @@
       "panther creek",
       "power-secured sites"
     ],
-    "notes": "Partnered with T5 to advance HPC/AI development at Panther Creek and announced a broader pivot toward AI data-center infrastructure."
+    "notes": "Partnered with T5 to advance HPC/AI development at Panther Creek and announced a broader pivot toward AI data-center infrastructure. [2026-12-08] Formerly Bitfarms / Keel Infrastructure. On April 1, 2026, Bitfarms finished moving its corporate domicile from Canada to the U.S. and rebranded as Keel Infrastructure Corp.; its shares began trading as KEEL on Nasdaq and the TSX on April 6, 2026.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Bitfarms Officially Rebrands as Keel Infrastructure; Completes U.S. Redomiciliation",
+        "url": "https://investor.bitfarms.com/news-releases/news-release-details/bitfarms-officially-rebrands-keel-infrastructure-completes-us",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "cleanspark",
@@ -2503,6 +2558,15 @@
       "bitcoin miner conversion",
       "ai data centers",
       "energy-backed compute"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "CleanSpark | Next-Generation Data Center Developer",
+        "url": "https://www.cleanspark.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2536,7 +2600,16 @@
       "coreweave",
       "energized capacity"
     ],
-    "notes": "A core example of miner-to-HPC conversion: 200 MW plus optioned capacity for CoreWeave-style AI compute hosting."
+    "notes": "A core example of miner-to-HPC conversion: 200 MW plus optioned capacity for CoreWeave-style AI compute hosting.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "High-Density Computing at Scale | Core Scientific",
+        "url": "https://corescientific.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "crusoe",
@@ -2603,6 +2676,15 @@
       "datacenter real estate",
       "colocation",
       "interconnection"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Digital Realty | Data Center Services & Colocation",
+        "url": "https://www.digitalrealty.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2670,7 +2752,16 @@
       "utilities",
       "large load interconnection"
     ],
-    "notes": "Utility-side power acceleration: partnerships with PGE and National Grid point to latent-capacity discovery as a new AI infrastructure category."
+    "notes": "Utility-side power acceleration: partnerships with PGE and National Grid point to latent-capacity discovery as a new AI infrastructure category.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "GridCARE - Power Acceleration for AI",
+        "url": "https://www.gridcare.ai/",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "hut-8",
@@ -2703,7 +2794,16 @@
       "beacon point",
       "power infrastructure"
     ],
-    "notes": "Commercialized the first phase of a 1 GW Beacon Point AI data-center campus with a long-term 352 MW IT lease announced in 2026."
+    "notes": "Commercialized the first phase of a 1 GW Beacon Point AI data-center campus with a long-term 352 MW IT lease announced in 2026.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Hut 8",
+        "url": "https://www.hut8.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "iren",
@@ -2738,7 +2838,16 @@
       "liquid cooling",
       "power-secured campus"
     ],
-    "notes": "Signed a multi-year Microsoft agreement in 2025 to deliver NVIDIA GB300 GPU cloud infrastructure from its Childress, Texas campus."
+    "notes": "Signed a multi-year Microsoft agreement in 2025 to deliver NVIDIA GB300 GPU cloud infrastructure from its Childress, Texas campus.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "IREN | Next-Gen Data Centers for AI, HPC & Sustainable Compute",
+        "url": "https://iren.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "riot-platforms",
@@ -2771,7 +2880,16 @@
       "bitcoin miner conversion",
       "power capacity"
     ],
-    "notes": "January 2026 AMD data-center lease starts at 25 MW critical IT load with expansion potential up to 200 MW at the Rockdale site."
+    "notes": "January 2026 AMD data-center lease starts at 25 MW critical IT load with expansion potential up to 200 MW at the Rockdale site.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Riot Platforms |",
+        "url": "https://www.riotplatforms.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "schneider-electric",
@@ -2804,6 +2922,15 @@
       "power distribution",
       "energy management",
       "datacenter infrastructure"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Schneider Electric Global | Your Energy Technology Partner",
+        "url": "https://www.se.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2836,7 +2963,16 @@
       "power-secured infrastructure",
       "bitcoin miner conversion"
     ],
-    "notes": "Announced a 1+ GW Eastern Kentucky HPC campus in May 2026 and earlier GPU-cluster infrastructure delivery for Core42/G42."
+    "notes": "Announced a 1+ GW Eastern Kentucky HPC campus in May 2026 and earlier GPU-cluster infrastructure delivery for Core42/G42.",
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "TeraWulf: Leading the Digital Energy Revolution",
+        "url": "https://www.terawulf.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
+    ]
   },
   {
     "id": "vertiv",
@@ -2871,6 +3007,15 @@
       "power distribution",
       "racks",
       "thermal"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Vertiv homepage",
+        "url": "https://www.vertiv.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
@@ -2913,6 +3058,15 @@
       "validation",
       "vehicle os",
       "physical ai"
+    ],
+    "verified_at": "2026-12-08",
+    "sources": [
+      {
+        "title": "Applied Intuition | Physical AI that moves the world™",
+        "url": "https://www.appliedintuition.com",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
+      }
     ]
   },
   {
