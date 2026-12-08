@@ -481,7 +481,8 @@
       }
     ],
     "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Agreement (effective 2026-10-22) bars transfer or assignment without consent.",
-    "country": "NL"
+    "country": "NL",
+    "verified_at": "2026-12-08"
   },
   {
     "id": "crusoe",
@@ -705,11 +706,17 @@
         "url": "https://www.runpod.io/blog/solo-dev-ai-for-dads-runpod",
         "provenance": "read",
         "observed_date": "2026-12-01"
+      },
+      {
+        "title": "The Future of AI Training: Are GPUs Enough?",
+        "url": "https://www.runpod.io/blog/future-of-ai-training-gpu",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
       }
     ],
     "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms prohibit reselling purchased credits without consent.",
     "country": "US",
-    "verified_at": "2026-12-01"
+    "verified_at": "2026-12-08"
   },
   {
     "id": "together-ai",
@@ -1899,8 +1906,15 @@
         "url": "https://dstack.ai/partners",
         "provenance": "reported",
         "observed_date": "2026-12-01"
+      },
+      {
+        "title": "Release 0.22.10 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.10",
+        "provenance": "read",
+        "observed_date": "2026-12-08"
       }
-    ]
+    ],
+    "verified_at": "2026-12-08"
   },
   {
     "id": "nvidia-run-ai",

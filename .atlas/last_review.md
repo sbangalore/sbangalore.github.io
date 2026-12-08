@@ -1,10 +1,9 @@
-Reviewed 20 items on 2026-12-01.
+Reviewed 27 items on 2026-12-08.
 
 ### Published automatically
-- `ai` azure-ai: {'name': 'Microsoft Foundry', 'note': 'Microsoft now calls Azure AI Foundry "Microsoft Foundry" and still serves it at the same azure.microsoft.com product URL.'} https://azure.microsoft.com/en-us/products/ai-foundry
-- `ai` google-vertex-ai: {'name': 'Gemini platform', 'note': 'Google Cloud\'s Vertex AI page (cloud.google.com/vertex-ai) now presents the product as "Gemini platform", with Model Garden, Agent Studio, training, prediction and MLOps tools.'} https://cloud.google.com/vertex-ai
-- `ai` cerebras: {'url': 'https://www.cerebras.ai'} https://www.cerebras.net
-- `ai` groq: {'note': 'On August 17, 2026, Groq announced a $350 million Series A led by Disruptive, with planned participation from NVIDIA, valuing the company at $3.5 billion.'} https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud
+- `ai` dronedeploy: {'status': 'acquired', 'note': 'Procore announced on July 29, 2026 that it would acquire DroneDeploy for approximately $845 million in cash, and DroneDeploy\'s homepage now calls it "a Procore company."'} https://www.dronedeploy.com
+- `ai` bitfarms-keel: {'name': 'Keel Infrastructure', 'url': 'https://www.keelinfra.com', 'note': 'On April 1, 2026, Bitfarms finished moving its corporate domicile from Canada to the U.S. and rebranded as Keel Infrastructure Corp.; its shares began trading as KEEL on Nasdaq and the TSX on April 6, 2026.'} https://investor.bitfarms.com/news-releases/news-release-details/bitfarms-officially-rebrands-keel-infrastructure-completes-us
+- `ai` deal 2026-10-22 debt of Crusoe (Neuberger Specialty Finance) https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility
 
 ### Waiting for review
-- `ai` lambda: {'url': 'https://lambda.com', 'note': 'Lambda moved its homepage from lambda.ai to lambda.com, and says services, accounts, contracts and support are unchanged.'} (source is not the company's own site or a primary registry) https://lambda.com/blog/lambda-ai-is-now-lambda-com
+None.
