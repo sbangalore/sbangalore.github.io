@@ -6,13 +6,13 @@ permalink: /writing/
 {% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
 <header class="page-head">
   <h1>Writing</h1>
-  <p class="lede">Current research is published as dated notes next to the atlas. Posts from 2019–2021 are kept in a separate archive.</p>
+  <p class="lede">Research on compute, market structure, and AI systems, alongside earlier writing on finance and software.</p>
 </header>
 
 <section class="block" aria-labelledby="current">
   <div class="block__head">
     <h2 id="current">Current research</h2>
-    <p>Dated notes on market openings and what would test them.</p>
+    <p>Essays and working papers grounded in technical and commercial evidence.</p>
   </div>
   <ul class="link-list">
     {% for note in notes %}
@@ -28,6 +28,17 @@ permalink: /writing/
       <a href="{{ site.baseurl }}{{ map.url }}&amp;view=research">{{ map.label }}: research ledger and literature</a>
     </li>
     {% endfor %}
+  </ul>
+</section>
+
+<section class="block" aria-labelledby="papers">
+  <div class="block__head"><h2 id="papers">Working papers</h2></div>
+  <ul class="link-list">
+    <li>
+      <time datetime="2026-10-24">Oct 24, 2026</time>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7662659">Success Is Not State</a>
+      <p>A working paper on when read-after-write checks catch silent failures in AI agent workflows.</p>
+    </li>
   </ul>
 </section>
 

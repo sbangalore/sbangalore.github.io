@@ -1,0 +1,11 @@
+<ul class="link-list">
+  {% for project in site.data.portfolio_projects %}
+  {% if include.group == nil or include.group == project.group %}
+  <li>
+    <span class="meta">{{ project.status }}</span>
+    <a href="{{ project.url }}">{{ project.name }}</a>
+    <p>{{ project.summary }}{% if include.details %} {{ project.detail }}{% endif %}</p>
+  </li>
+  {% endif %}
+  {% endfor %}
+</ul>

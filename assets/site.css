@@ -159,6 +159,7 @@ a {
   .site-nav {
     order: 3;
     width: 100%;
+    column-gap: var(--space-3);
   }
 
   .site-nav a {
@@ -234,6 +235,10 @@ a {
   font-size: var(--type-lede);
   line-height: 1.45;
   text-wrap: pretty;
+}
+
+.lede + .lede {
+  margin-top: var(--space-2);
 }
 
 .block {
@@ -399,7 +404,7 @@ a.card:hover {
 
 .stat-row {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-4) var(--space-5);
   margin: 0;
 }
@@ -416,24 +421,6 @@ a.card:hover {
   color: var(--text-soft);
   font-size: var(--type-small);
   line-height: 1.4;
-}
-
-.principles {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-4) var(--space-5);
-  margin: 0;
-}
-
-.principles dt {
-  color: var(--patina);
-  font: 600 var(--type-caption) / 1.4 var(--font-mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.principles dd {
-  margin: var(--space-1) 0 0;
 }
 
 .notice {
@@ -677,11 +664,7 @@ a.card:hover {
   }
 
   .stat-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .principles {
-    grid-template-columns: 1fr;
+    column-gap: var(--space-3);
   }
 
   .link-list li {

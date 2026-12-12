@@ -1,0 +1,26 @@
+---
+layout: default
+title: Companies
+permalink: /companies/
+---
+<header class="page-head">
+  <h1>Companies</h1>
+  <p class="lede">Products I build, businesses I help operate, and ideas I’m testing.</p>
+</header>
+
+<section class="block" aria-labelledby="products">
+  <div class="block__head"><h2 id="products">Companies and products</h2></div>
+  {% include portfolio-projects.html group="product" details=true %}
+</section>
+
+<section class="block" aria-labelledby="experiments">
+  <div class="block__head"><h2 id="experiments">Research and experiments</h2></div>
+  {% include portfolio-projects.html group="experiment" details=true %}
+  <ul class="link-list">
+    <li>
+      <span class="meta">Published research</span>
+      <a href="{{ '/atlas/' | relative_url }}">Infrastructure Atlas</a>
+      <p>I maintain three interactive maps of AI, compute, and financial infrastructure. Each combines a sourced directory with analysis of market structure and commercial gaps.</p>
+    </li>
+  </ul>
+</section>
