@@ -5,16 +5,10 @@ permalink: /about/
 published: true
 ---
 
-I build infrastructure for intelligence, markets, and expensive decisions.
+I’m Sean Bangalore, an engineer, entrepreneur and independent researcher based in New York. I work on ML inference at [Baseten](https://www.baseten.co/).
 
-Most of my work sits below the visible product: model-serving paths, caching, latency budgets, reliability standards, market maps, and developer platforms that make complex systems easier to operate.
+At Apple, I led ML platform work and was the technical owner of the ML serving orchestration layer. I designed multi-region model-output caching and built a self-service platform for performance testing. At Amazon, I built production systems for bidding recommendations and budget allocation. At the Bank of Canada, I researched fixed-income markets and liquidity.
 
-I have led machine-learning platform work at Apple, built production systems at Amazon, and worked on market-structure research at the Bank of Canada. The through-line is simple: find the constraint, make it measurable, and build the smallest durable system around it.
+I founded [Octomil](https://octomil.com/) to make on-device model deployment and operations easier. My independent research follows how compute, capital, and physical infrastructure are allocated and priced. I publish that work through the [Infrastructure Atlas]({{ '/atlas/' | relative_url }}) and my [writing]({{ '/writing/' | relative_url }}).
 
-Current public artifacts:
-
-- Infrastructure Atlas: [AI infrastructure](/markets/?map=ai), [financial markets](/markets/?map=finance), [compute markets](/markets/?map=compute)
-- [Research notes and writing archive](/writing/)
-- [Resume](/Sean_Bangalore_Resume.pdf)
-
-Contact: [bsudarshan@outlook.com](mailto:bsudarshan@outlook.com)
+[Selected engineering work]({{ '/engineering/' | relative_url }}) · [Companies and projects]({{ '/companies/' | relative_url }}) · [Resume]({{ '/Sean_Bangalore_Resume.pdf' | relative_url }}) · [Email](mailto:bsudarshan@outlook.com)

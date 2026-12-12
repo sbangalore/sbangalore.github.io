@@ -1,0 +1,61 @@
+---
+layout: default
+title: Infrastructure Atlas
+permalink: /atlas/
+---
+<header class="page-head">
+  <h1>Infrastructure Atlas</h1>
+  <p class="lede">Three interactive maps of how AI infrastructure, financial markets, and compute markets are built. Use them to find providers, compare the functions they perform, and see the evidence behind observations and commercial judgments.</p>
+  <p class="meta">First published <time datetime="2026-06-14">June 14, 2026</time> · Data snapshot <time datetime="2026-12-08">December 8, 2026</time></p>
+</header>
+
+<section class="block" aria-labelledby="maps">
+  <div class="block__head"><h2 id="maps">Explore the maps</h2></div>
+  <div class="card-row">
+    {% for map in site.data.atlas_maps %}
+    <a class="card" href="{{ map.url | relative_url }}">
+      <h3>{{ map.label }}</h3>
+      <p>{{ map.blurb }}</p>
+      <span class="card__go">Open map →</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="block prose" aria-labelledby="findings">
+  <h2 id="findings">Selected findings</h2>
+  <ul>
+    <li><strong>GPU price exposure and GPU access are separate problems.</strong> An index-linked contract can hedge some rental price movements. Delivery still depends on the hardware, network topology, access window, and rights written into the underlying reservation. <a href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">Read the compute markets essay</a>.</li>
+    <li><strong>Complementary rights can be worth testing as one assembly.</strong> In a market where a buyer needs multiple permissions or parcels together, a buyer-funded failure payment is a design worth testing with an assembly specialist. This is a commercial hypothesis grounded in experimental research and existing contracting models. <a href="{{ '/markets/research/2026-10-19-market-structures.html' | relative_url }}#rights">Read the evidence and pilot design</a>.</li>
+  </ul>
+</section>
+
+<section class="block prose" aria-labelledby="methodology">
+  <h2 id="methodology">Methodology</h2>
+  <p>I assign entries to segments and infrastructure layers based on the functions they perform. One entry can span multiple layers, and companies can appear on more than one map. Coverage reflects this curated directory, so an empty cell carries no estimate of market size or demand.</p>
+  <p><strong>Observed facts</strong> are grounded in sources such as product documentation, regulatory filings, company releases, and published research. Entry details list references and, where available, when a source was last checked. The deal monitor distinguishes events such as an announcement and a completed transaction.</p>
+  <p><strong>Judgments</strong> include maturity ratings, interpretations of structural gaps, commercial hypotheses, and decisions against pursuing a market. The research views explain the reasoning and what evidence would change a judgment.</p>
+  <p>The review workflow rechecks entries against primary sources. Narrow factual changes can pass automated evidence checks. Changes to scores, verdicts, and opportunity analysis go through editorial review. <a href="https://github.com/sbangalore/sbangalore.github.io/blob/master/markets/SOURCES.md">Read the sourcing and review rules</a>.</p>
+</section>
+
+<section class="block prose" aria-labelledby="data">
+  <h2 id="data">Directory data</h2>
+  <p>The December 8 snapshot contains 451 entries across 41 map-specific segments. The files below are the live JSON used by each map. Entries link to sources whose reuse terms apply independently.</p>
+  <ul>
+    {% for map in site.data.atlas_maps %}
+    {% assign entries_url = '/markets/data/' | append: map.key | append: '/entries.json' %}
+    {% assign filename = map.key | append: '-directory.json' %}
+    <li><a href="{{ entries_url | relative_url }}" download="{{ filename }}">Download {{ map.label }} directory (JSON)</a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="block prose" aria-labelledby="changelog">
+  <h2 id="changelog">Changelog</h2>
+  <ul>
+    <li><time datetime="2026-12-08">December 8, 2026</time> · Published verified directory updates after primary-source checks. <a href="https://github.com/sbangalore/sbangalore.github.io/pull/30">Changes</a>.</li>
+    <li><time datetime="2026-12-01">December 1, 2026</time> · Published the compute markets map and added evidence of emerging demand across all three maps. <a href="https://github.com/sbangalore/sbangalore.github.io/pull/13">Compute map</a> · <a href="https://github.com/sbangalore/sbangalore.github.io/pull/28">Demand views</a>.</li>
+    <li><time datetime="2026-06-14">June 14, 2026</time> · Published the initial AI infrastructure and financial markets maps. <a href="https://github.com/sbangalore/sbangalore.github.io/commit/2305eac">Initial release</a>.</li>
+  </ul>
+  <p><a href="https://github.com/sbangalore/sbangalore.github.io/commits/master/markets/data">Full dataset revision history</a></p>
+</section>

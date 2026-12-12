@@ -3,27 +3,56 @@ layout: default
 ---
 {% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
 <header class="page-head">
-  <p class="kicker">Infrastructure for intelligence</p>
-  <h1>Make the hidden machinery legible.</h1>
-  <p class="lede">
-    I build and map the systems underneath expensive decisions: model-serving platforms, market structure,
-    capital rails, and the operational layers that make intelligence usable.
-  </p>
+  <h1>Sean Bangalore</h1>
+  <p class="lede">I’m an engineer, entrepreneur and independent researcher. I work on ML inference at Baseten. Previously, I led ML platform work at Apple, built distributed systems at Amazon, and researched financial markets at the Bank of Canada.</p>
+  <p class="lede">I study how compute and capital are allocated and priced.</p>
   <div class="button-row">
-    <a class="button" href="/Sean_Bangalore_Resume.pdf">Resume</a>
-    <a class="button" href="mailto:bsudarshan@outlook.com">Email</a>
+    <a class="button" href="{{ '/atlas/' | relative_url }}">Explore my research</a>
+    <a class="button" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
+    <a class="button" href="https://github.com/sbangalore">GitHub</a>
   </div>
 </header>
+
+<section class="block" aria-label="Selected results from Apple">
+  <dl class="stat-row">
+    <div><dt>7M+</dt><dd>daily queries on the query understanding system I designed</dd></div>
+    <div><dt>$10M+</dt><dd>in estimated annual savings from serving optimization</dd></div>
+    <div><dt>40%</dt><dd>fewer GPU inference requests with multi-region caching</dd></div>
+  </dl>
+</section>
+
+<section class="block" aria-labelledby="engineering">
+  <div class="block__head">
+    <h2 id="engineering">Selected engineering work</h2>
+    <a class="more-link" href="{{ '/engineering/' | relative_url }}">All engineering work →</a>
+  </div>
+  <div class="card-row">
+    <a class="card" href="{{ '/engineering/ml-output-caching/' | relative_url }}">
+      <h3>Caching model outputs at scale</h3>
+      <p>Where caching saves GPU work, how invalidation limits stale results, and what to measure before reducing capacity.</p>
+      <span class="card__go">Read the case study →</span>
+    </a>
+    <a class="card" href="{{ '/engineering/#ml-serving' | relative_url }}">
+      <h3>ML serving and query understanding</h3>
+      <p>Production orchestration, reliability standards, and a low-latency pipeline serving millions of daily requests.</p>
+      <span class="card__go">See the work →</span>
+    </a>
+    <a class="card" href="{{ '/engineering/#on-device' | relative_url }}">
+      <h3>Deploying models on devices</h3>
+      <p>Octomil ships models across device runtimes with staged rollouts, rollback, and cloud fallback.</p>
+      <span class="card__go">See the work →</span>
+    </a>
+  </div>
+</section>
 
 <section class="block" aria-labelledby="atlas">
   <div class="block__head">
     <h2 id="atlas">Infrastructure Atlas</h2>
-    <p>Three maps of who builds what, where the gaps are, and what the research says.</p>
+    <a class="more-link" href="{{ '/atlas/' | relative_url }}">Methodology and findings →</a>
   </div>
   <div class="card-row">
     {% for map in site.data.atlas_maps %}
-    <a class="card" href="{{ map.url }}">
-      <p class="kicker">Map</p>
+    <a class="card" href="{{ map.url | relative_url }}">
       <h3>{{ map.label }}</h3>
       <p>{{ map.blurb }}</p>
       <span class="card__go">Open map →</span>
@@ -32,55 +61,26 @@ layout: default
   </div>
 </section>
 
+<section class="block" aria-labelledby="companies">
+  <div class="block__head">
+    <h2 id="companies">Companies and projects</h2>
+    <a class="more-link" href="{{ '/companies/' | relative_url }}">Roles and project status →</a>
+  </div>
+  {% include portfolio-projects.html %}
+</section>
+
 <section class="block" aria-labelledby="research">
   <div class="block__head">
     <h2 id="research">Latest research</h2>
-    <a class="more-link" href="/writing/">All writing →</a>
+    <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
   </div>
   <ul class="link-list">
-    {% for note in notes limit: 3 %}
+    {% for note in notes limit: 2 %}
     <li>
       <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
-      <a href="{{ note.url }}">{{ note.title }}</a>
+      <a href="{{ note.url | relative_url }}">{{ note.title }}</a>
       {% if note.summary %}<p>{{ note.summary }}</p>{% endif %}
     </li>
     {% endfor %}
-  </ul>
-</section>
-
-<section class="block" aria-label="Proof points">
-  <dl class="stat-row">
-    <div><dt>7M+</dt><dd>daily queries through low-latency ML systems</dd></div>
-    <div><dt>$10M+</dt><dd>annual infrastructure savings from serving optimization</dd></div>
-    <div><dt>40%</dt><dd>GPU inference eliminated through caching architecture</dd></div>
-    <div><dt>3</dt><dd>domains: ML systems, markets, distributed products</dd></div>
-  </dl>
-</section>
-
-<section class="block" aria-labelledby="believe">
-  <div class="block__head">
-    <h2 id="believe">What I believe</h2>
-    <p>
-      The useful work is usually upstream of the demo: latency budgets, cost curves, failure modes, incentives,
-      and maps that show where the category is actually moving.
-    </p>
-  </div>
-  <dl class="principles">
-    <div><dt>Against</dt><dd>Glossy interfaces over systems nobody understands.</dd></div>
-    <div><dt>For</dt><dd>Tools that expose the constraint, price the tradeoff, and make the next decision clearer.</dd></div>
-    <div><dt>Method</dt><dd>Build the smallest artifact that changes the conversation, then let reality argue with it.</dd></div>
-  </dl>
-</section>
-
-<section class="block" aria-labelledby="projects">
-  <div class="block__head">
-    <h2 id="projects">Other projects</h2>
-  </div>
-  <ul class="link-list">
-    <li><span class="meta">cleartau.com</span><a href="https://cleartau.com">ClearTau</a><p>Applied systems work at the edge of markets, data, and intelligence.</p></li>
-    <li><span class="meta">octomil.com</span><a href="https://octomil.com">Octomil</a><p>Infrastructure and product work for operating, mapping, and reasoning over complex systems.</p></li>
-    <li><span class="meta">getloadline.com</span><a href="https://getloadline.com">Loadline</a><p>Research for miner-to-HPC conversion, power sites, and AI-ready capacity.</p></li>
-    <li><span class="meta">empirehoods.com</span><a href="https://empirehoods.com">Empire Hoods</a><p>A small business surface outside the software bubble.</p></li>
-    <li><span class="meta">2019–2021</span><a href="/writing/#archive">Writing archive</a><p>Older notes on finance, software, quantitative methods, and learning loops.</p></li>
   </ul>
 </section>

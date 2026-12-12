@@ -1,0 +1,24 @@
+- name: Octomil
+  url: https://octomil.com/
+  group: product
+  status: Available
+  summary: Deploys and manages AI models on consumer devices, with staged releases, rollback, and cloud fallback.
+  detail: I founded Octomil and built its cross-platform inference SDKs, fleet orchestration server, and CLI. The current product has a model catalog, SDK documentation, and public sign-up.
+- name: ClearTau
+  url: https://cleartau.com/
+  group: product
+  status: Live tool
+  summary: Helps people look up published hospital procedure prices and emergency department wait-time information.
+  detail: My work on ClearTau makes hospital pricing and availability data searchable by procedure or hospital. The site publishes its data sources and coverage limitations.
+- name: Empire Hoods
+  url: https://empirehoods.com/
+  group: product
+  status: Operating service
+  summary: Provides commercial kitchen exhaust cleaning and compliance documentation in New York City.
+  detail: I work on the operating side, from customer acquisition and quoting through subcontractor coordination and recurring service. Customers receive a dated report with before-and-after photos after each cleaning.
+- name: Loadline
+  url: https://getloadline.com/
+  group: experiment
+  status: In development
+  summary: Develops lending programs against eligible private-fund holdings with advisors, fund sponsors, and third-party lenders.
+  detail: I’m researching eligibility, pledge permissions, collateral reporting, and servicing for an initial lending program. Loadline is seeking founding program partners.
