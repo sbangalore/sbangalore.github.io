@@ -944,6 +944,7 @@ function openDetail(id) {
     ${renderSourceList(entry.sources)}
   `;
   $("detailDialog").showModal();
+  window.gtag?.("event", "atlas_entry_open", { atlas_map: state.map, item_id: entry.id });
 }
 
 function renderSourceList(sources = []) {
@@ -1468,6 +1469,7 @@ function bindEvents() {
     const button = event.target.closest("[data-map-key]");
     if (!button || button.dataset.mapKey === state.map) return;
     state.map = button.dataset.mapKey;
+    window.gtag?.("event", "atlas_map_select", { atlas_map: state.map });
     state.view = "overview";
     state.query = "";
     state.stackOnly = false;
@@ -1488,6 +1490,7 @@ function bindEvents() {
     if (!button || button.dataset.viewKey === state.view) return;
     setView(button.dataset.viewKey);
     rerenderWithUrl();
+    window.gtag?.("event", "atlas_view_select", { atlas_map: state.map, atlas_view: state.view });
   });
   $("searchInput").addEventListener("input", (event) => {
     state.query = event.target.value.trim();

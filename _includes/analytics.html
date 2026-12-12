@@ -5,6 +5,11 @@
   function gtag() { dataLayer.push(arguments); }
   gtag('js', new Date());
   gtag('config', '{{ site.google_analytics }}', { allow_google_signals: false });
+
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('a[href^="mailto:"]');
+    if (link) gtag('event', 'contact_click', { contact_method: 'email' });
+  });
 </script>
 {% endif %}
 
