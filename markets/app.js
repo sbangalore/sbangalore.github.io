@@ -144,6 +144,13 @@ let researchLedger = { items: [] };
 let analysis = {};
 let lookup = {};
 
+const VIEW_GUIDES = {
+  overview: "See where directory entries cluster before exploring flows and research.",
+  matrix: "Compare infrastructure layers and segments. Select a cell to see the matching entries.",
+  directory: "Find companies and products by name or filter by the functions they perform.",
+  research: "Read the evidence, market assessments, and open commercial questions.",
+};
+
 const $ = (id) => document.getElementById(id);
 const activeMap = () => MAPS[state.map] || MAPS.ai;
 
@@ -337,6 +344,29 @@ function renderStats() {
   $("statStackLabel").textContent = config.stackLabel;
 }
 
+function renderDirectorySummary() {
+  const counts = new Map();
+  for (const entry of entries) counts.set(entry.segment, (counts.get(entry.segment) || 0) + 1);
+  const top = taxonomy.segments
+    .map((segment) => ({ ...segment, count: counts.get(segment.key) || 0 }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 4);
+  const topThree = top.slice(0, 3).reduce((total, segment) => total + segment.count, 0);
+  const share = entries.length ? Math.round(topThree / entries.length * 100) : 0;
+  $("directoryConcentration").textContent =
+    `${share}% of the ${entries.length} listed entries are in the three largest categories. Select a category to browse it.`;
+  const largest = top[0]?.count || 1;
+  $("directoryCategoryBars").innerHTML = top.map(({ key, label, count }) => `
+    <li>
+      <button type="button" data-summary-segment="${escapeHtml(key)}">
+        <span>${escapeHtml(label)}</span>
+        <strong>${count}</strong>
+        <i aria-hidden="true" style="--share:${count / largest * 100}%"></i>
+      </button>
+    </li>
+  `).join("");
+}
+
 function renderMapChrome() {
   const config = activeMap();
   document.title = `${config.label} - Infrastructure Atlas`;
@@ -369,8 +399,11 @@ function renderMapChrome() {
     )
     .join("");
   $("viewSwitcher").querySelectorAll("[data-view-key]").forEach((button) => {
-    button.classList.toggle("is-active", button.dataset.viewKey === state.view);
+    const active = button.dataset.viewKey === state.view;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", active);
   });
+  $("viewGuide").textContent = VIEW_GUIDES[state.view];
   updateViewVisibility();
 }
 
@@ -943,6 +976,10 @@ function openDetail(id) {
     ${renderLineage(entry.lineage)}
     ${renderSourceList(entry.sources)}
   `;
+  const permalink = new URL(window.location.pathname, window.location.origin);
+  permalink.search = new URLSearchParams({ map: state.map, entry: entry.id });
+  $("entryPermalink").href = permalink.href;
+  $("entryShareStatus").textContent = "";
   $("detailDialog").showModal();
   window.gtag?.("event", "atlas_entry_open", { atlas_map: state.map, item_id: entry.id });
 }
@@ -1430,6 +1467,7 @@ function renderUnbuilt() {
 function renderAll() {
   renderMapChrome();
   renderStats();
+  renderDirectorySummary();
   renderFlowLegend();
   renderFacets();
   renderMatrix();
@@ -1512,6 +1550,26 @@ function bindEvents() {
     for (const key of Object.keys(state.filters)) state.filters[key].clear();
     rerenderWithUrl();
   });
+  $("directoryCategoryBars").addEventListener("click", (event) => {
+    const button = event.target.closest("[data-summary-segment]");
+    if (!button) return;
+    for (const key of Object.keys(state.filters)) state.filters[key].clear();
+    state.query = "";
+    state.stackOnly = false;
+    state.filters.segment.add(button.dataset.summarySegment);
+    setView("directory");
+    rerenderWithUrl();
+    $("directoryMain").querySelector('[data-view-key="directory"]').focus();
+    window.gtag?.("event", "atlas_view_select", { atlas_map: state.map, atlas_view: state.view });
+  });
+  $("copyEntryLink").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText($("entryPermalink").href);
+      $("entryShareStatus").textContent = "Link copied.";
+    } catch {
+      $("entryShareStatus").textContent = "Use the permalink to copy the address.";
+    }
+  });
   document.body.addEventListener("click", (event) => {
     const facetButton = event.target.closest("[data-facet][data-key]");
     if (facetButton) {
@@ -1582,6 +1640,8 @@ async function init() {
     await loadActiveDataset();
     bindEvents();
     renderAll();
+    const entry = new URLSearchParams(window.location.search).get("entry");
+    if (entry) openDetail(entry);
   } catch (error) {
     console.error(error);
     document.body.innerHTML = `<main class="fatal"><h1>Could not load the map</h1><p>${escapeHtml(error.message)}</p></main>`;

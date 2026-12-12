@@ -44,3 +44,7 @@
 {% assign asset_version = site.time | date: "%Y%m%d%H%M" %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/tokens.css?v={{ asset_version }}" />
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/site.css?v={{ asset_version }}" />
+
+{% if page.url == '/' or page.url == '/atlas/' or page.url == '/companies/' or page.url == '/about/' %}
+<link rel="stylesheet" href="{{ '/assets/portfolio/editorial.css' | relative_url }}?v={{ asset_version }}" />
+{% endif %}

@@ -1,0 +1,29 @@
+- map: ai
+  label: AI infrastructure
+  nodes:
+    - id: baseten
+      label: Baseten
+      role: Model serving
+    - id: coreweave
+      label: CoreWeave
+      role: AI cloud
+  connection: CoreWeave supplies GPU capacity
+- map: compute
+  label: Compute markets
+  nodes:
+    - id: coreweave
+      label: CoreWeave
+      role: GPU capacity
+    - id: cme-silicon-data-futures
+      label: CME Group
+      role: GPU rental futures
+  connection: CME applies exchange infrastructure to compute prices
+- map: finance
+  label: Financial markets
+  nodes:
+    - id: cme
+      label: CME Group
+      role: Derivatives exchange
+    - id: nasdaq
+      label: Nasdaq
+      role: Exchange and market infrastructure

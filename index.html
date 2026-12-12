@@ -2,18 +2,21 @@
 layout: default
 ---
 {% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
-<header class="page-head">
-  <h1>Sean Bangalore</h1>
-  <p class="lede">I’m an engineer, entrepreneur and independent researcher. I work on ML inference at Baseten. Previously, I led ML platform work at Apple, built distributed systems at Amazon, and researched financial markets at the Bank of Canada.</p>
-  <p class="lede">I study how compute and capital are allocated and priced.</p>
-  <div class="button-row">
-    <a class="button" href="{{ '/atlas/' | relative_url }}">Explore my research</a>
-    <a class="button" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
-    <a class="button" href="https://github.com/sbangalore">GitHub</a>
+<header class="page-head portfolio-hero">
+  <div class="portfolio-hero__intro">
+    <h1>Sean Bangalore</h1>
+    <p class="lede">I’m an engineer, entrepreneur and independent researcher. I work on ML inference at Baseten. Previously, I led ML platform work at Apple, built distributed systems at Amazon, and researched financial markets at the Bank of Canada.</p>
+    <p class="lede">I study how compute and capital are allocated and priced.</p>
+    <div class="button-row">
+      <a class="button button--primary" href="{{ '/atlas/' | relative_url }}">Explore the Atlas <span aria-hidden="true">↗</span></a>
+      <a class="button" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
+      <a class="button" href="https://github.com/sbangalore">GitHub</a>
+    </div>
   </div>
+  {% include atlas-relationships.html %}
 </header>
 
-<section class="block" aria-label="Selected results from Apple">
+<section class="block portfolio-record" aria-label="Selected results from Apple">
   <dl class="stat-row">
     <div><dt>7M+</dt><dd>daily queries on the query understanding system I designed</dd></div>
     <div><dt>$10M+</dt><dd>in estimated annual savings from serving optimization</dd></div>
@@ -21,49 +24,41 @@ layout: default
   </dl>
 </section>
 
+<section class="block portfolio-feature" aria-labelledby="atlas">
+  <div class="block__head">
+    <h2 id="atlas">Infrastructure Atlas</h2>
+    <a class="more-link" href="{{ '/atlas/' | relative_url }}">Methodology and findings →</a>
+  </div>
+  {% include atlas-preview.html %}
+</section>
+
 <section class="block" aria-labelledby="engineering">
   <div class="block__head">
     <h2 id="engineering">Selected engineering work</h2>
     <a class="more-link" href="{{ '/engineering/' | relative_url }}">All engineering work →</a>
   </div>
-  <div class="card-row">
-    <a class="card" href="{{ '/engineering/ml-output-caching/' | relative_url }}">
+  <div class="work-index">
+    <a class="work-index__item" href="{{ '/engineering/ml-output-caching/' | relative_url }}">
       <h3>Caching model outputs at scale</h3>
       <p>Where caching saves GPU work, how invalidation limits stale results, and what to measure before reducing capacity.</p>
-      <span class="card__go">Read the case study →</span>
+      <span class="work-index__go">Read the case study →</span>
     </a>
-    <a class="card" href="{{ '/engineering/#ml-serving' | relative_url }}">
+    <a class="work-index__item" href="{{ '/engineering/#ml-serving' | relative_url }}">
       <h3>ML serving and query understanding</h3>
       <p>Production orchestration, reliability standards, and a low-latency pipeline serving millions of daily requests.</p>
-      <span class="card__go">See the work →</span>
+      <span class="work-index__go">See the work →</span>
     </a>
-    <a class="card" href="{{ '/engineering/#on-device' | relative_url }}">
+    <a class="work-index__item" href="{{ '/engineering/#on-device' | relative_url }}">
       <h3>Deploying models on devices</h3>
       <p>Octomil ships models across device runtimes with staged rollouts, rollback, and cloud fallback.</p>
-      <span class="card__go">See the work →</span>
+      <span class="work-index__go">See the work →</span>
     </a>
-  </div>
-</section>
-
-<section class="block" aria-labelledby="atlas">
-  <div class="block__head">
-    <h2 id="atlas">Infrastructure Atlas</h2>
-    <a class="more-link" href="{{ '/atlas/' | relative_url }}">Methodology and findings →</a>
-  </div>
-  <div class="card-row">
-    {% for map in site.data.atlas_maps %}
-    <a class="card" href="{{ map.url | relative_url }}">
-      <h3>{{ map.label }}</h3>
-      <p>{{ map.blurb }}</p>
-      <span class="card__go">Open map →</span>
-    </a>
-    {% endfor %}
   </div>
 </section>
 
 <section class="block" aria-labelledby="companies">
   <div class="block__head">
-    <h2 id="companies">Companies and projects</h2>
+    <h2 id="companies">Selected ventures</h2>
     <a class="more-link" href="{{ '/companies/' | relative_url }}">Roles and project status →</a>
   </div>
   {% include portfolio-projects.html %}
@@ -71,7 +66,7 @@ layout: default
 
 <section class="block" aria-labelledby="research">
   <div class="block__head">
-    <h2 id="research">Latest research</h2>
+    <h2 id="research">Recent writing</h2>
     <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
   </div>
   <ul class="link-list">
@@ -84,3 +79,13 @@ layout: default
     {% endfor %}
   </ul>
 </section>
+
+<section class="block home-bio" aria-labelledby="home-about">
+  {% include portrait.html class="home-bio__portrait" %}
+  <div>
+    <h2 id="home-about">About me</h2>
+    <p>I’m based in New York. Outside work, I’m interested in diving, aviation, distance running, and travel.</p>
+    <a class="more-link" href="{{ '/about/' | relative_url }}">More about me →</a>
+  </div>
+</section>
+<script type="module" src="{{ '/assets/portfolio/atlas-preview.js' | relative_url }}"></script>

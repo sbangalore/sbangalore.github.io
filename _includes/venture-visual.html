@@ -1,0 +1,35 @@
+{% case include.kind %}
+{% when 'octomil' %}
+<div class="venture-visual deployment" aria-label="Octomil deployment architecture">
+  <span class="diagram-label">On-device deployment</span>
+  <div class="deployment__flow">
+    <span>Model<br>artifact</span><b aria-hidden="true">→</b>
+    <span>Release<br>policy</span><b aria-hidden="true">→</b>
+    <div class="deployment__fleet"><span>iOS</span><span>Android</span><span>Web</span></div>
+  </div>
+  <p>Staged rollout · hold · rollback</p>
+</div>
+{% when 'cleartau' %}
+<div class="venture-visual price-view" aria-label="ClearTau example of a published hospital price comparison">
+  <span class="diagram-label">Published hospital cash prices · May 2026</span>
+  <strong>Brain MRI</strong>
+  <div class="price-view__range">
+    <span><b>$91</b><small>Low</small></span>
+    <span><b>$1,764</b><small>Median</small></span>
+    <span><b>$19,240</b><small>High</small></span>
+  </div>
+  <a href="https://cleartau.com/concepts/brain-mri">View comparison and coverage →</a>
+</div>
+{% when 'empire' %}
+<figure class="venture-visual venture-photo">
+  <img src="{{ '/assets/portfolio/empire-hoods.webp' | relative_url }}" width="860" height="469" alt="Empire Hoods illustration of pressure washing a commercial kitchen exhaust hood" loading="lazy" decoding="async">
+  <figcaption>Empire Hoods service illustration</figcaption>
+</figure>
+{% when 'loadline' %}
+<div class="venture-visual capital-flow" aria-label="Loadline’s proposed collateral and capital flow">
+  <span class="diagram-label">Proposed lending program</span>
+  <div class="capital-flow__line"><span>Investor</span><small>Eligible fund holding as collateral →</small><span>Third-party lender</span></div>
+  <div class="capital-flow__line"><span>Investor</span><small>← Loan proceeds</small><span>Third-party lender</span></div>
+  <p>Eligibility and funding subject to approval.</p>
+</div>
+{% endcase %}

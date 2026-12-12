@@ -11,22 +11,14 @@ permalink: /atlas/
 
 <section class="block" aria-labelledby="maps">
   <div class="block__head"><h2 id="maps">Explore the maps</h2></div>
-  <div class="card-row">
-    {% for map in site.data.atlas_maps %}
-    <a class="card" href="{{ map.url | relative_url }}">
-      <h3>{{ map.label }}</h3>
-      <p>{{ map.blurb }}</p>
-      <span class="card__go">Open map →</span>
-    </a>
-    {% endfor %}
-  </div>
+  {% include atlas-preview.html %}
 </section>
 
 <section class="block prose" aria-labelledby="findings">
   <h2 id="findings">Selected findings</h2>
   <ul>
-    <li><strong>GPU price exposure and GPU access are separate problems.</strong> An index-linked contract can hedge some rental price movements. Delivery still depends on the hardware, network topology, access window, and rights written into the underlying reservation. <a href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">Read the compute markets essay</a>.</li>
-    <li><strong>Complementary rights can be worth testing as one assembly.</strong> In a market where a buyer needs multiple permissions or parcels together, a buyer-funded failure payment is a design worth testing with an assembly specialist. This is a commercial hypothesis grounded in experimental research and existing contracting models. <a href="{{ '/markets/research/2026-10-19-market-structures.html' | relative_url }}#rights">Read the evidence and pilot design</a>.</li>
+    <li id="gpu-price-and-access"><strong>GPU price exposure and GPU access are separate problems.</strong> An index-linked contract can hedge some rental price movements. Delivery still depends on the hardware, network topology, access window, and rights written into the underlying reservation. <a href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">Read the compute markets essay</a>. <a class="more-link" href="#gpu-price-and-access" aria-label="Permalink for GPU price exposure and access">Permalink</a></li>
+    <li id="complementary-rights"><strong>Complementary rights can be worth testing as one assembly.</strong> In a market where a buyer needs multiple permissions or parcels together, a buyer-funded failure payment is a design worth testing with an assembly specialist. This is a commercial hypothesis grounded in experimental research and existing contracting models. <a href="{{ '/markets/research/2026-10-19-market-structures.html' | relative_url }}#rights">Read the evidence and pilot design</a>. <a class="more-link" href="#complementary-rights" aria-label="Permalink for complementary rights">Permalink</a></li>
   </ul>
 </section>
 
@@ -59,3 +51,5 @@ permalink: /atlas/
   </ul>
   <p><a href="https://github.com/sbangalore/sbangalore.github.io/commits/master/markets/data">Full dataset revision history</a></p>
 </section>
+
+<script type="module" src="{{ '/assets/portfolio/atlas-preview.js' | relative_url }}"></script>
