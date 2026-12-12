@@ -39,6 +39,16 @@ title: Infrastructure Atlas
         <button type="button" data-view-key="research">Research</button>
       </nav>
 
+      <p class="atlas-view-guide" id="viewGuide"></p>
+
+      <section class="directory-summary" data-view-section="overview matrix" aria-labelledby="directorySummaryTitle">
+        <div>
+          <h2 id="directorySummaryTitle">Directory by category</h2>
+          <p id="directoryConcentration"></p>
+        </div>
+        <ol id="directoryCategoryBars" class="directory-summary__bars"></ol>
+      </section>
+
       <nav id="sectionIndex" class="section-index" data-view-section="overview" aria-label="On this page"></nav>
 
       <details class="legend">
@@ -128,7 +138,8 @@ title: Infrastructure Atlas
           </div>
         </div>
         <div id="matrixActiveFilters" class="active-filters matrix-active-filters"></div>
-        <div id="matrixRoot" class="matrix-root" role="grid"></div>
+        <p class="matrix-scroll-hint">Scroll sideways to compare segments. Select a cell to see the matching entries.</p>
+        <div id="matrixRoot" class="matrix-root" role="grid" aria-label="Segments by stack layer" tabindex="0"></div>
         <div>
           <div id="coverageHeading" class="rail-heading">Workload coverage</div>
           <div id="matrixAssetRoot" class="matrix-asset-root"></div>
@@ -354,6 +365,11 @@ title: Infrastructure Atlas
     <dialog id="detailDialog" class="detail-dialog">
       <button id="closeDialog" class="detail-close" type="button" aria-label="Close detail">×</button>
       <div id="detailRoot"></div>
+      <div class="detail-share">
+        <button type="button" class="button" id="copyEntryLink">Copy entry link</button>
+        <a id="entryPermalink" class="more-link">Permalink ↗</a>
+        <span id="entryShareStatus" role="status"></span>
+      </div>
     </dialog>
 
     {% include site-footer.html %}

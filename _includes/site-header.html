@@ -8,8 +8,7 @@
   <div class="site-header__inner">
     <a class="site-brand" href="{{ site.baseurl }}/">{{ site.name }}</a>
     <nav class="site-nav" aria-label="Site">
-      <a href="{{ site.baseurl }}/companies/"{% if section == "companies" %} aria-current="true"{% endif %}>Companies</a>
-      <a href="{{ site.baseurl }}/engineering/"{% if section == "engineering" %} aria-current="true"{% endif %}>Engineering</a>
+      <a href="{{ site.baseurl }}/engineering/"{% if section == "engineering" or section == "companies" %} aria-current="true"{% endif %}>Work</a>
       <a href="{{ site.baseurl }}/atlas/"{% if section == "atlas" %} aria-current="true"{% endif %}>Atlas</a>
       <a href="{{ site.baseurl }}/writing/"{% if section == "writing" %} aria-current="true"{% endif %}>Writing</a>
       <a href="{{ site.baseurl }}/about/"{% if section == "about" %} aria-current="true"{% endif %}>About</a>

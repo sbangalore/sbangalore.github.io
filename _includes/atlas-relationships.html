@@ -1,0 +1,23 @@
+<figure class="market-trace" data-atlas-trace>
+  <figcaption class="market-trace__head"><span>Infrastructure Atlas</span><a href="{{ '/atlas/' | relative_url }}">Explore →</a></figcaption>
+  <ol class="market-trace__lanes">
+    {% for lane in site.data.atlas_connections %}
+    <li>
+      <div class="market-trace__lane">
+        <span class="market-trace__dot" aria-hidden="true"></span>
+        <span>{{ lane.label }}</span>
+      </div>
+      <div class="market-trace__nodes">
+        {% for node in lane.nodes %}
+        <a href="{{ '/markets/' | relative_url }}?map={{ lane.map }}&amp;entry={{ node.id }}" data-trace-map="{{ lane.map }}" data-trace-entry="{{ node.id }}">
+          <strong>{{ node.label }}</strong>
+          <small>{{ node.role }}</small>
+        </a>
+        {% endfor %}
+      </div>
+      {% if lane.connection %}<p class="market-trace__connection">{{ lane.connection }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="market-trace__detail" data-trace-detail aria-live="polite">Explore a company to see its role in the map.</p>
+</figure>

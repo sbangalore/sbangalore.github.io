@@ -1,10 +1,13 @@
-<ul class="link-list">
+<ul class="venture-grid">
   {% for project in site.data.portfolio_projects %}
   {% if include.group == nil or include.group == project.group %}
-  <li>
-    <span class="meta">{{ project.status }}</span>
-    <a href="{{ project.url }}">{{ project.name }}</a>
-    <p>{{ project.summary }}{% if include.details %} {{ project.detail }}{% endif %}</p>
+  <li class="venture">
+    {% include venture-visual.html kind=project.visual %}
+    <div class="venture__body">
+      <span class="meta">{{ project.status }}</span>
+      <h3><a href="{{ project.url }}">{{ project.name }} <span aria-hidden="true">↗</span></a></h3>
+      <p>{{ project.summary }}{% if include.details %} {{ project.detail }}{% endif %}</p>
+    </div>
   </li>
   {% endif %}
   {% endfor %}

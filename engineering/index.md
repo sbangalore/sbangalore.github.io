@@ -6,6 +6,8 @@ permalink: /engineering/
 
 I work on ML inference at Baseten. This is a selection of systems I’ve designed and built, covering production serving and on-device deployment.
 
+[Companies and ventures]({{ '/companies/' | relative_url }})
+
 ## Caching model outputs at scale
 
 At Apple, I designed multi-region model-output caching with cascading invalidation. My [public résumé]({{ '/Sean_Bangalore_Resume.pdf' | relative_url }}) reports 40% fewer GPU inference requests and more than $10 million in estimated annual infrastructure savings from caching and serving optimization.

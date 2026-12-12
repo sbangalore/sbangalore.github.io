@@ -1,0 +1,23 @@
+<div class="atlas-preview" data-atlas-preview>
+  <div class="atlas-preview__chart">
+    <div class="tabs atlas-preview__tabs" aria-label="Preview a map">
+      {% for map in site.data.atlas_maps %}
+      <a href="{{ map.url | relative_url }}" data-preview-map="{{ map.key }}">{{ map.label }}</a>
+      {% endfor %}
+    </div>
+    <div class="atlas-preview__results" hidden data-preview-results>
+      <p class="atlas-preview__metric"><strong data-preview-count></strong><span>directory entries</span></p>
+      <div>
+        <h3>Largest categories</h3>
+        <ol class="atlas-bars" data-preview-bars></ol>
+      </div>
+    </div>
+  </div>
+  <div class="atlas-preview__story">
+    <p class="kicker">Featured finding</p>
+    <h3>Why GPUs are difficult to financialize</h3>
+    <p>A GPU rental index can hedge a price. Delivering a usable training cluster takes a different kind of contract.</p>
+    <a class="more-link" href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">Read the research →</a>
+    <a class="more-link" data-preview-open href="{{ '/markets/?map=ai' | relative_url }}">Open AI infrastructure map →</a>
+  </div>
+</div>
