@@ -11,9 +11,9 @@
     - {name: 'Niagara Falls, Ontario', lat: 43.09, lon: -79.08}
     - {name: Montréal, lat: 45.5, lon: -73.57}
     - {name: Québec City, lat: 46.81, lon: -71.21}
-    - {name: 'Kawartha Lakes, Ontario', lat: 44.54, lon: -78.78}
-    - {name: 'Algonquin Provincial Park, Ontario', lat: 45.59, lon: -78.36}
-    - {name: 'Whistler, British Columbia', lat: 50.12, lon: -122.95}
+    - {name: 'Kawartha Lakes, Ontario', lat: 44.54, lon: -78.78, photos: [kawartha-lakes]}
+    - {name: 'Algonquin Provincial Park, Ontario', lat: 45.59, lon: -78.36, photos: [algonquin]}
+    - {name: 'Whistler, British Columbia', lat: 50.12, lon: -122.95, photos: [whistler]}
 - country: Colombia
   places:
     - {name: Bogotá, lat: 4.71, lon: -74.07}
@@ -21,16 +21,16 @@
     - {name: Cartagena, lat: 10.39, lon: -75.48}
 - country: Egypt
   places:
-    - {name: 'Giza, Egypt', lat: 30, lon: 31.2, photo: giza}
-    - {name: 'Hurghada, Egypt', lat: 27.25, lon: 33.82, dive: Scuba dive in the Red Sea}
+    - {name: 'Giza, Egypt', lat: 30, lon: 31.2, photos: [giza]}
+    - {name: 'Hurghada, Egypt', lat: 27.25, lon: 33.82, dive: Scuba dive in the Red Sea, photos: [hurghada]}
 - country: Fiji
   places:
     - {name: Fiji, lat: -17.8, lon: 178, country_level: true}
 - country: France
   places:
-    - {name: Paris, lat: 48.86, lon: 2.35, photo: paris}
+    - {name: Paris, lat: 48.86, lon: 2.35, photos: [paris]}
     - {name: Saint-Tropez, lat: 43.27, lon: 6.64}
-    - {name: Cassis and the Calanques, lat: 43.21, lon: 5.53}
+    - {name: Cassis and the Calanques, lat: 43.21, lon: 5.53, photos: [calanques]}
     - {name: Camargue, lat: 43.54, lon: 4.58}
 - country: Germany
   places:
@@ -46,7 +46,7 @@
     - {name: 'Bengaluru (Bangalore), India', lat: 13, lon: 77.6}
 - country: Indonesia
   places:
-    - {name: 'Bali, Indonesia', lat: -8.4, lon: 115.2}
+    - {name: 'Bali, Indonesia', lat: -8.4, lon: 115.2, photos: [bali]}
 - country: Italy
   places:
     - {name: Tuscany, lat: 43.32, lon: 11.17}
@@ -58,18 +58,18 @@
 - country: Japan
   places:
     - {name: Tokyo, lat: 35.68, lon: 139.69}
-    - {name: Kyoto, lat: 35.01, lon: 135.77}
+    - {name: Kyoto, lat: 35.01, lon: 135.77, photos: [kyoto]}
     - {name: Osaka, lat: 34.69, lon: 135.5}
 - country: Mexico
   places:
-    - {name: Mexico City, lat: 19.43, lon: -99.13}
+    - {name: Mexico City, lat: 19.43, lon: -99.13, photos: [mexico-city]}
     - {name: Cancún, lat: 21.16, lon: -86.85}
 - country: Netherlands
   places:
     - {name: Netherlands, lat: 52.2, lon: 5.5, country_level: true}
 - country: Norway
   places:
-    - {name: 'Dronningstien, Norway', lat: 60.4, lon: 6.7, photo: norway}
+    - {name: 'Dronningstien, Norway', lat: 60.4, lon: 6.7, photos: [norway]}
 - country: Peru
   places:
     - {name: Lima, lat: -12.05, lon: -77.04}
@@ -78,17 +78,17 @@
     - {name: Philippines, lat: 12, lon: 122, country_level: true}
 - country: Saint-Martin / Sint Maarten
   places:
-    - {name: Saint-Martin / Sint Maarten, lat: 18.0, lon: -63.1, dive: Scuba dive}
+    - {name: Saint-Martin / Sint Maarten, lat: 18.0, lon: -63.1, dive: Scuba dive, photos: [saint-martin]}
 - country: Singapore
   places:
     - {name: Singapore, lat: 1.35, lon: 103.8}
 - country: Spain
   places:
-    - {name: Barcelona, lat: 41.39, lon: 2.17}
+    - {name: Barcelona, lat: 41.39, lon: 2.17, photos: [barcelona]}
     - {name: Andalusia, lat: 37.45, lon: -4.55}
     - {name: Seville, lat: 37.39, lon: -5.99}
-    - {name: Granada and the Alhambra, lat: 37.18, lon: -3.59}
-    - {name: Córdoba and the Mosque-Cathedral, lat: 37.88, lon: -4.78}
+    - {name: Granada and the Alhambra, lat: 37.18, lon: -3.59, photos: [granada]}
+    - {name: Córdoba and the Mosque-Cathedral, lat: 37.88, lon: -4.78, photos: [cordoba]}
 - country: St. Barts
   places:
     - {name: St. Barts, lat: 17.9, lon: -62.8}
@@ -104,7 +104,7 @@
     - {name: Tobago, lat: 11.25, lon: -60.67}
 - country: Türkiye
   places:
-    - {name: 'Kaş, Türkiye', lat: 36.2, lon: 29.64, dive: Scuba dive}
+    - {name: 'Kaş, Türkiye', lat: 36.2, lon: 29.64, dive: Scuba dive, photos: [kas]}
 - country: United Kingdom
   places:
     - {name: United Kingdom, lat: 54.5, lon: -3.4, country_level: true}
@@ -121,9 +121,9 @@
     - {name: Alabama, lat: 32.8, lon: -86.8}
     - {name: 'Great Smoky Mountains, Tennessee', lat: 35.67, lon: -83.54}
     - {name: 'Orlando, Florida', lat: 28.54, lon: -81.38}
-    - {name: Hawaiʻi Island (Big Island), lat: 19.60, lon: -155.52, photo: hawaii}
+    - {name: Hawaiʻi Island (Big Island), lat: 19.6, lon: -155.52, photos: [hawaii, hawaii-observatories]}
     - {name: 'Kona, Hawaiʻi', lat: 19.64, lon: -156.0, dive: Scuba dive}
-    - {name: 'Kauaʻi, Hawaiʻi', lat: 22.07, lon: -159.53}
-    - {name: Yellowstone National Park, lat: 44.60, lon: -110.54}
-    - {name: Grand Teton National Park, lat: 43.78, lon: -110.70}
-    - {name: 'Glacier National Park, Montana', lat: 48.66, lon: -113.79}
+    - {name: 'Kauaʻi, Hawaiʻi', lat: 22.07, lon: -159.53, photos: [kauai]}
+    - {name: Yellowstone National Park, lat: 44.6, lon: -110.54, photos: [yellowstone]}
+    - {name: Grand Teton National Park, lat: 43.78, lon: -110.7, photos: [grand-teton]}
+    - {name: 'Glacier National Park, Montana', lat: 48.66, lon: -113.79, photos: [glacier]}

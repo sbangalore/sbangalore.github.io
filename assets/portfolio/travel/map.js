@@ -4,14 +4,16 @@ const places = [...pins.querySelectorAll('[data-name]')].map(({ dataset }) => ({
   name: dataset.name,
   country: dataset.country,
   countryLevel: dataset.countryLevel === 'true',
-  photo: dataset.photo,
+  photos: dataset.photos.split(',').filter(Boolean),
   dive: dataset.dive,
   x: Number(dataset.x),
   y: Number(dataset.y),
 }));
-const photos = new Map([...travel.querySelectorAll('[data-travel-photo]')].map(
-  figure => [figure.dataset.travelPhoto, figure],
-));
+const galleryPhotos = travel.querySelectorAll('[data-travel-photo]');
+const pinPhotos = travel.querySelector('.about-travel__pin-photos').content.querySelectorAll('[data-travel-photo]');
+const photos = new Map(
+  [...galleryPhotos, ...pinPhotos].map(figure => [figure.dataset.travelPhoto, figure]),
+);
 const selection = travel.querySelector('#travel-selection');
 const title = selection.querySelector('h4');
 const context = selection.querySelector('.about-travel__selection-context');
@@ -66,13 +68,15 @@ function showPlace(place, focusDetails = false) {
     dive.textContent = place.dive;
     dive.hidden = false;
   }
-  const source = photos.get(place.photo);
-  if (source) {
+  for (const id of place.photos) {
+    const source = photos.get(id);
+    if (!source) continue;
     const figure = source.cloneNode(true);
     figure.removeAttribute('data-travel-photo');
     figure.querySelector('img').loading = 'eager';
     photo.append(figure);
-  } else {
+  }
+  if (!photo.firstChild) {
     note.textContent = 'No photo for this stop yet.';
     note.hidden = false;
   }
@@ -135,7 +139,7 @@ function fitView(stops) {
 
 function updateMap() {
   const matching = new Set(places.filter(place => (
-    (!diveFilter.checked || place.dive) && (!photoFilter.checked || photos.has(place.photo))
+    (!diveFilter.checked || place.dive) && (!photoFilter.checked || place.photos.some(id => photos.has(id)))
   )));
   visiblePlaces = places.filter(place => matching.has(place) && (!country.value || place.country === country.value));
   view = fitView(country.value ? places.filter(place => place.country === country.value) : []);

@@ -60,6 +60,17 @@ permalink: /about/
     </figure>
   </div>
 
+  <template class="about-travel__pin-photos">
+    {% for item in site.data.travel_photos %}
+      {% assign image = item[1] %}
+      <figure data-travel-photo="{{ item[0] | escape }}">
+        <img src="{{ image.file | prepend: '/assets/portfolio/travel/' | relative_url }}"
+             alt="{{ image.alt | escape }}" width="{{ image.width }}" height="{{ image.height }}" decoding="async">
+        <figcaption>{{ image.caption | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+  </template>
+
   <h3 class="about-travel__map-title">Places I’ve visited</h3>
   <div class="about-travel__toolbar" hidden>
     <label for="travel-country">Country or territory</label>
@@ -87,7 +98,7 @@ permalink: /about/
             <span class="about-travel__dot{% if place.country_level %} about-travel__dot--country{% endif %}"
                   aria-hidden="true" title="{{ place.name | escape }}"
                   data-name="{{ place.name | escape }}" data-country="{{ group.country | escape }}"
-                  data-country-level="{{ place.country_level }}" data-photo="{{ place.photo | escape }}"
+                  data-country-level="{{ place.country_level }}" data-photos="{{ place.photos | join: ',' | escape }}"
                   data-dive="{{ place.dive | escape }}"
                   data-x="{{ x }}" data-y="{{ y }}" style="left: {{ x }}%; top: {{ y }}%"></span>
           {% endfor %}{% endfor %}

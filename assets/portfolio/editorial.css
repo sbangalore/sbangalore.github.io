@@ -744,6 +744,13 @@
   font-weight: 600;
 }
 
+.about-travel__selection-photo:not(:empty) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: var(--space-3);
+  max-width: 840px;
+}
+
 .about-travel__selection-photo img {
   display: block;
   width: auto;
