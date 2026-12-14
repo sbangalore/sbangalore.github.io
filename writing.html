@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Writing
+description: Research and essays by Sean Bangalore on compute markets, GPU pricing, infrastructure, and AI agent reliability.
 permalink: /writing/
 ---
 {% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
@@ -18,8 +19,8 @@ permalink: /writing/
     {% for note in notes %}
     <li>
       <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
-      <a href="{{ site.baseurl }}{{ note.url }}">{{ note.title }}</a>
-      {% if note.summary %}<p>{{ note.summary }}</p>{% endif %}
+      <a href="{{ site.baseurl }}{{ note.url }}">{{ note.title | escape }}</a>
+      {% if note.summary %}<p>{{ note.summary | escape }}</p>{% endif %}
     </li>
     {% endfor %}
     {% for map in site.data.atlas_maps %}

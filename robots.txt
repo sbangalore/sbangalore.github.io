@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+{% if site.publication_preview -%}
+User-agent: *
+Disallow: /
+{% else -%}
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+{% endif -%}

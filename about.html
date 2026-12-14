@@ -1,13 +1,16 @@
 ---
 layout: default
 title: About
+seo_title: About Sean Bangalore | ML Inference and Infrastructure Pricing
+description: Sean Bangalore leads customer-facing ML inference work at Baseten, founded Octomil, and researches compute markets and infrastructure pricing.
 permalink: /about/
 ---
 <header class="page-head about-editorial">
   <div>
-    <h1>About</h1>
-    <p class="lede">I’m Sean Bangalore, an engineer, entrepreneur, and independent researcher based in New York.</p>
-    <p class="lede">I work on ML inference at Baseten. I founded Octomil to make it easier to deploy and operate models on devices, and I maintain the Infrastructure Atlas to study how compute and capital are allocated.</p>
+    <h1 id="sean-bangalore">About</h1>
+    <p class="lede">I’m Sean Bangalore, a product-focused engineering lead based in New York. At Baseten, I work with enterprise customers to shape and ship ML inference products. I also study how compute is priced and sold, with a particular interest in pricing and packaging for infrastructure products.</p>
+    <p class="lede">I founded Octomil to make it easier to deploy and operate models on devices, and I maintain the <a href="{{ '/atlas/' | relative_url }}">Infrastructure Atlas</a> to study how compute and capital are allocated.</p>
+    <p class="meta">My working paper <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7662659"><cite>Success Is Not State</cite></a> is cited on SSRN under the name Sudarshan Bangalore.</p>
     <div class="button-row">
       <a class="button button--primary" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
       <a class="button" href="mailto:bsudarshan@outlook.com">Email</a>
@@ -26,7 +29,95 @@ permalink: /about/
   </ol>
 </section>
 
-<section class="block prose" aria-labelledby="outside-work">
-  <h2 id="outside-work">Outside work</h2>
-  <p>I’m interested in diving and aviation, and I make time for distance running and travel.</p>
+<section class="block about-travel" aria-labelledby="outside-work">
+  <div class="block__head"><h2 id="outside-work">Outside work</h2></div>
+  <p>I fly, scuba dive, and make time for distance running and travel. I earned my private pilot licence (PPL) in Canada and hold a PADI Advanced Open Water Diver certification.</p>
+
+  <div class="about-travel__gallery">
+    <figure>
+      <img src="{{ '/assets/portfolio/travel/cockpit.jpg' | relative_url }}" alt="Sean seated in the cockpit of a small aircraft inside a hangar" width="1536" height="2048" loading="lazy" decoding="async">
+      <figcaption>In the cockpit</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/portfolio/travel/scuba.jpg' | relative_url }}" alt="A scuba diver floating above a sandy seabed" width="1952" height="1118" loading="lazy" decoding="async">
+      <figcaption>Scuba diving</figcaption>
+    </figure>
+    <figure data-travel-photo="paris">
+      <img src="{{ '/assets/portfolio/travel/louvre.jpg' | relative_url }}" alt="Sean in front of the Louvre’s glass pyramid" width="480" height="360" loading="lazy" decoding="async">
+      <figcaption>The Louvre, Paris</figcaption>
+    </figure>
+    <figure data-travel-photo="giza">
+      <img class="about-travel__giza" src="{{ '/assets/portfolio/travel/giza.jpg' | relative_url }}" alt="The Great Sphinx beside a pyramid under a clear blue sky" width="768" height="1024" loading="lazy" decoding="async">
+      <figcaption>Giza, Egypt</figcaption>
+    </figure>
+    <figure data-travel-photo="hawaii">
+      <img class="about-travel__turtles" src="{{ '/assets/portfolio/travel/sea-turtles.jpg' | relative_url }}" alt="Two sea turtles resting on dark sand beside a rocky shore" width="768" height="1024" loading="lazy" decoding="async">
+      <figcaption>Sea turtles on a black-sand beach, Hawaiʻi</figcaption>
+    </figure>
+    <figure data-travel-photo="norway">
+      <img src="{{ '/assets/portfolio/travel/waterfalls.jpg' | relative_url }}" alt="Waterfalls running through a steep, green mountain gorge" width="1536" height="2048" loading="lazy" decoding="async">
+      <figcaption>Waterfalls along Queen Sonja’s hiking trail (Dronningstien), Norway</figcaption>
+    </figure>
+  </div>
+
+  <h3 class="about-travel__map-title">Places I’ve visited</h3>
+  <div class="about-travel__toolbar" hidden>
+    <label for="travel-country">Country or territory</label>
+    <select id="travel-country" aria-controls="travel-map">
+      <option value="">World view</option>
+      {% for group in site.data.travel_places %}
+        <option value="{{ group.country | escape }}">{{ group.country | escape }}</option>
+      {% endfor %}
+    </select>
+    <fieldset>
+      <legend>Filter places</legend>
+      <label><input type="checkbox" id="travel-dives"> Dive sites</label>
+      <label><input type="checkbox" id="travel-photos"> With photos</label>
+    </fieldset>
+    <p class="about-travel__map-status" role="status"></p>
+  </div>
+  <figure class="about-travel__map">
+    <div class="about-travel__map-frame" id="travel-map">
+      <div class="about-travel__map-window">
+        <img src="{{ '/assets/portfolio/travel/world-land.png' | relative_url }}" alt="World basemap" width="1440" height="560" loading="lazy" decoding="async">
+        <div class="about-travel__pins" aria-label="Map pins">
+          {% for group in site.data.travel_places %}{% for place in group.places %}
+            {% assign x = place.lon | plus: 180 | times: 100.0 | divided_by: 360 %}
+            {% assign y = 82 | minus: place.lat | times: 100.0 | divided_by: 140 %}
+            <span class="about-travel__dot{% if place.country_level %} about-travel__dot--country{% endif %}"
+                  aria-hidden="true" title="{{ place.name | escape }}"
+                  data-name="{{ place.name | escape }}" data-country="{{ group.country | escape }}"
+                  data-country-level="{{ place.country_level }}" data-photo="{{ place.photo | escape }}"
+                  data-dive="{{ place.dive | escape }}"
+                  data-x="{{ x }}" data-y="{{ y }}" style="left: {{ x }}%; top: {{ y }}%"></span>
+          {% endfor %}{% endfor %}
+        </div>
+      </div>
+    </div>
+    <figcaption><span class="about-travel__instructions" hidden>Hollow pins mark country-level visits. A ring around a filled pin or cluster marks a dive stop. </span>Basemap by <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</figcaption>
+  </figure>
+  <div class="about-travel__selection" id="travel-selection" hidden>
+    <div aria-live="polite">
+      <h4 class="about-travel__selection-title" tabindex="-1">Select a map pin</h4>
+      <p class="about-travel__selection-context" hidden></p>
+      <p class="about-travel__selection-dive" hidden></p>
+      <p class="about-travel__selection-note" hidden></p>
+    </div>
+    <div class="about-travel__choices" hidden></div>
+    <div class="about-travel__selection-photo"></div>
+  </div>
+  <details class="about-travel__places">
+    <summary>Browse places by country or territory</summary>
+    <div class="about-travel__countries">
+      {% for group in site.data.travel_places %}
+        <section data-travel-country="{{ group.country | escape }}">
+          <h4>{{ group.country | escape }}</h4>
+          <ul>
+            {% for place in group.places %}<li data-travel-place="{{ place.name | escape }}">{{ place.name | escape }}</li>{% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </div>
+  </details>
 </section>
+<script type="module" src="{{ '/assets/portfolio/travel/map.js' | relative_url }}"></script>

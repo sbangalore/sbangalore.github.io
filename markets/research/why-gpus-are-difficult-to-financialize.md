@@ -3,6 +3,7 @@ layout: note
 title: Why GPUs are difficult to financialize
 date: 2026-12-12
 kind: Compute markets
+description: Rental rates might jump before procurement. The cluster might also arrive late or have the wrong network topology. Standardized price exposure addresses the first risk.
 maps: [compute, finance]
 summary: A GPU rental index can hedge a price. It takes a much more specific contract to deliver a usable training cluster.
 permalink: /markets/research/why-gpus-are-difficult-to-financialize/
