@@ -1,0 +1,108 @@
+hawaii-observatories:
+  file: big-island.jpg
+  caption: Observatories above a bank of clouds, Hawaiʻi Island
+  alt: Two white observatory domes above a bank of clouds
+  width: 1024
+  height: 768
+kauai:
+  file: kauai.jpg
+  caption: Clouds over a green valley, Kauaʻi
+  alt: A misty green valley with a winding road
+  width: 1024
+  height: 768
+yellowstone:
+  file: yellowstone.jpg
+  caption: A geyser plume under storm clouds, Yellowstone
+  alt: A tall white geyser plume in a field under dark clouds
+  width: 360
+  height: 480
+grand-teton:
+  file: grand-teton.jpg
+  caption: A lake and mountains framed by pines, Grand Teton
+  alt: A lake beneath distant mountains, framed by pine trees
+  width: 360
+  height: 480
+glacier:
+  file: glacier.jpg
+  caption: Turquoise water beneath cliffs, Glacier National Park
+  alt: A turquoise alpine lake beneath steep cliffs and patches of snow
+  width: 360
+  height: 480
+kawartha-lakes:
+  file: kawartha-lakes.jpg
+  caption: Kayaking in the Kawarthas
+  alt: A blue kayak on a lake beside a wooded shore
+  width: 480
+  height: 360
+algonquin:
+  file: algonquin.jpg
+  caption: Canoeing in Algonquin Provincial Park
+  alt: A group canoeing on a lake bordered by forest
+  width: 360
+  height: 480
+whistler:
+  file: whistler.jpg
+  caption: Skiing in Whistler
+  alt: A skier overlooking a snowy ridgeline
+  width: 768
+  height: 1024
+barcelona:
+  file: barcelona.jpg
+  caption: A stone terrace in Barcelona
+  alt: A stone terrace and arches against a blue sky
+  width: 360
+  height: 480
+granada:
+  file: granada.jpg
+  caption: View through the arches of the Alhambra, Granada
+  alt: Ornate arches framing a courtyard and garden
+  width: 360
+  height: 480
+cordoba:
+  file: cordoba.jpg
+  caption: A stone bridge in Córdoba
+  alt: A stone bridge over a river under a cloudy sky
+  width: 360
+  height: 480
+mexico-city:
+  file: mexico-city.jpg
+  caption: Lucha libre in Mexico City
+  alt: A wrestling ring lit by red lights
+  width: 360
+  height: 480
+kyoto:
+  file: kyoto.jpg
+  caption: A garden pavilion reflected in a pond, Kyoto
+  alt: A pavilion among trees beside a pond
+  width: 360
+  height: 480
+bali:
+  file: bali.jpg
+  caption: A ridge above a mountain lake, Bali
+  alt: A grassy ridge above a lake between mountains
+  width: 360
+  height: 480
+calanques:
+  file: calanques.jpg
+  caption: The limestone coast near Cassis
+  alt: Limestone cliffs and trees above blue water
+  width: 480
+  height: 360
+kas:
+  file: kas.jpg
+  caption: On a dive boat off Kaş
+  alt: A diver in a wetsuit holding a ladder by the water
+  width: 360
+  height: 480
+hurghada:
+  file: hurghada.jpg
+  caption: The Red Sea waterfront, Hurghada
+  alt: Low white buildings along blue water under a clear sky
+  width: 480
+  height: 360
+saint-martin:
+  file: saint-martin.jpg
+  caption: Surf and clouds, Saint-Martin / Sint Maarten
+  alt: Clouds above turquoise water and a pale sandy beach
+  width: 480
+  height: 360
