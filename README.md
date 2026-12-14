@@ -1,4 +1,18 @@
-# Personal Blog and portfolio powered by Jekyll.
+# Sean Bangalore
+
+[Sean Bangalore’s personal website](https://sbangalore.github.io/) covers his
+product-focused engineering work and independent research on infrastructure
+pricing and packaging.
+
+- **Baseten product work.** Sean leads customer-facing inference engineering
+  and brings enterprise deployment needs into the product roadmap. His public
+  examples cover safer model deployments, a customer evaluation for a media
+  processing workload, and turning recurring customer feedback into product
+  guidance. [Engineering at Baseten](https://sbangalore.github.io/engineering/#enterprise-inference)
+- **GPU pricing research.** In *Why GPUs are difficult to financialize*, Sean
+  examines how GPU rental indices can hedge reference prices and why a usable
+  training cluster needs contract terms for capacity, interconnect, timing,
+  and acceptance tests. [Read the research](https://sbangalore.github.io/markets/research/why-gpus-are-difficult-to-financialize/)
 
 ## Build with Consensus research notes
 
