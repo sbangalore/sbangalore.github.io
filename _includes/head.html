@@ -1,15 +1,18 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 {% assign page_title = page.title | default: page.tag %}
-<title>{% if page_title %}{{ page_title }} - {% endif %}{{ site.name }}</title>
+<title>{% if page.seo_title %}{{ page.seo_title | escape }}{% else %}{% if page_title %}{{ page_title | escape }} - {% endif %}{{ site.name | escape }}{% endif %}</title>
 {% include meta.html %}
+{% include profile-schema.html %}
 <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="{{ site.baseurl }}/feed.xml" />
+{% unless site.publication_preview %}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link
   href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400..800;1,400..800&display=swap"
   rel="stylesheet"
 />
+{% endunless %}
 <script>
   (function () {
     var key = "sbangalore-theme";

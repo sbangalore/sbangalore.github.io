@@ -545,6 +545,272 @@
   font: 600 var(--type-caption) / 1.35 var(--font-mono);
 }
 
+.about-travel > p {
+  max-width: var(--measure);
+}
+
+.about-travel__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-block: var(--space-5);
+}
+
+.about-travel figure {
+  margin: 0;
+}
+
+.about-travel__gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+}
+
+.about-travel__gallery .about-travel__giza {
+  object-position: center bottom;
+}
+
+.about-travel__gallery .about-travel__turtles {
+  object-position: center 76%;
+}
+
+.about-travel figcaption {
+  margin-block-start: var(--space-1);
+  color: var(--text-soft);
+  font-size: var(--type-caption);
+}
+
+.about-travel__map-title {
+  margin-block: var(--space-6) var(--space-3);
+}
+
+.about-travel__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-block-end: var(--space-2);
+}
+
+.about-travel__toolbar select {
+  max-width: 100%;
+  padding: var(--space-1);
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.about-travel__toolbar fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.about-travel__toolbar legend {
+  color: var(--text-soft);
+  font-size: var(--type-caption);
+}
+
+.about-travel__toolbar input {
+  accent-color: var(--patina);
+}
+
+.about-travel__map-status {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--text-soft);
+  font-size: var(--type-caption);
+}
+
+.about-travel__map-frame {
+  padding: clamp(8px, 2vw, 20px);
+  border: 1px solid var(--rule);
+  background: var(--surface-inset);
+}
+
+.about-travel__map-window {
+  position: relative;
+  aspect-ratio: 18 / 7;
+  overflow: hidden;
+}
+
+.about-travel__map-window img {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-travel__pins {
+  position: absolute;
+  inset: 0;
+}
+
+.about-travel__dot {
+  position: absolute;
+  width: clamp(4px, 1vw, 8px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--patina);
+  box-shadow: 0 0 0 1px var(--surface-inset);
+}
+
+.about-travel__pin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.about-travel__pin::before {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 10px;
+  height: 10px;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--surface-inset);
+  border-radius: 50%;
+  background: var(--patina);
+  content: "";
+}
+
+.about-travel__pin--group {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--patina);
+  background: var(--surface);
+  font: 600 var(--type-caption) / 1 var(--font-mono);
+}
+
+.about-travel__pin--group::before {
+  content: none;
+}
+
+.about-travel__dot--country,
+.about-travel__pin--country::before {
+  border: 2px solid var(--patina);
+  background: var(--surface-inset);
+}
+
+.about-travel__pin--dive::after {
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--patina);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.about-travel__pin--group.about-travel__pin--dive::after {
+  inset: -5px;
+}
+
+.about-travel__pin:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  z-index: 1;
+  outline: 2px solid var(--patina);
+  outline-offset: 1px;
+}
+
+.about-travel__selection {
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.about-travel__selection h4,
+.about-travel__selection p {
+  margin: 0;
+}
+
+.about-travel__selection-dive {
+  color: var(--patina);
+  font-weight: 600;
+}
+
+.about-travel__selection-photo img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 360px;
+  margin-block-start: var(--space-2);
+}
+
+.about-travel__choices:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-block-start: var(--space-2);
+}
+
+.about-travel__choices button {
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.about-travel__countries button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-strong);
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.about-travel__countries h4 button[aria-pressed="true"] {
+  color: var(--patina);
+}
+
+.about-travel__places {
+  margin-block-start: var(--space-3);
+  padding-block: var(--space-3);
+  border-block: 1px solid var(--rule);
+}
+
+.about-travel__places summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.about-travel__countries {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: var(--space-4);
+  margin-block-start: var(--space-4);
+}
+
+.about-travel__countries h4 {
+  margin: 0;
+}
+
+.about-travel__countries ul {
+  margin: var(--space-1) 0 0;
+  padding-inline-start: var(--space-4);
+}
+
 @media (max-width: 760px) {
   .portfolio-hero,
   .atlas-preview,
@@ -572,6 +838,10 @@
 }
 
 @media (max-width: 570px) {
+  .about-travel__gallery {
+    gap: var(--space-2);
+  }
+
   .venture-grid {
     grid-template-columns: 1fr;
   }

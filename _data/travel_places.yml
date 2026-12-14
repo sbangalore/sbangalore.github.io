@@ -1,0 +1,129 @@
+# Coordinates mark approximate destinations.
+- country: The Bahamas
+  places:
+    - {name: Nassau, lat: 25.05, lon: -77.35}
+    - {name: Eleuthera, lat: 25.18, lon: -76.16}
+- country: Canada
+  places:
+    - {name: Vancouver, lat: 49.28, lon: -123.12}
+    - {name: Toronto, lat: 43.65, lon: -79.38}
+    - {name: Calgary, lat: 51.04, lon: -114.07}
+    - {name: 'Niagara Falls, Ontario', lat: 43.09, lon: -79.08}
+    - {name: Montréal, lat: 45.5, lon: -73.57}
+    - {name: Québec City, lat: 46.81, lon: -71.21}
+    - {name: 'Kawartha Lakes, Ontario', lat: 44.54, lon: -78.78}
+    - {name: 'Algonquin Provincial Park, Ontario', lat: 45.59, lon: -78.36}
+    - {name: 'Whistler, British Columbia', lat: 50.12, lon: -122.95}
+- country: Colombia
+  places:
+    - {name: Bogotá, lat: 4.71, lon: -74.07}
+    - {name: Medellín, lat: 6.25, lon: -75.57}
+    - {name: Cartagena, lat: 10.39, lon: -75.48}
+- country: Egypt
+  places:
+    - {name: 'Giza, Egypt', lat: 30, lon: 31.2, photo: giza}
+    - {name: 'Hurghada, Egypt', lat: 27.25, lon: 33.82, dive: Scuba dive in the Red Sea}
+- country: Fiji
+  places:
+    - {name: Fiji, lat: -17.8, lon: 178, country_level: true}
+- country: France
+  places:
+    - {name: Paris, lat: 48.86, lon: 2.35, photo: paris}
+    - {name: Saint-Tropez, lat: 43.27, lon: 6.64}
+    - {name: Cassis and the Calanques, lat: 43.21, lon: 5.53}
+    - {name: Camargue, lat: 43.54, lon: 4.58}
+- country: Germany
+  places:
+    - {name: Frankfurt am Main, lat: 50.11, lon: 8.68}
+- country: Greece
+  places:
+    - {name: Greece, lat: 39.0, lon: 22.3, country_level: true}
+- country: Hong Kong
+  places:
+    - {name: Hong Kong, lat: 22.3, lon: 114.2}
+- country: India
+  places:
+    - {name: 'Bengaluru (Bangalore), India', lat: 13, lon: 77.6}
+- country: Indonesia
+  places:
+    - {name: 'Bali, Indonesia', lat: -8.4, lon: 115.2}
+- country: Italy
+  places:
+    - {name: Tuscany, lat: 43.32, lon: 11.17}
+    - {name: Rome, lat: 41.9, lon: 12.5}
+    - {name: Florence, lat: 43.77, lon: 11.25}
+- country: Jamaica
+  places:
+    - {name: Jamaica, lat: 18.1, lon: -77.3, country_level: true}
+- country: Japan
+  places:
+    - {name: Tokyo, lat: 35.68, lon: 139.69}
+    - {name: Kyoto, lat: 35.01, lon: 135.77}
+    - {name: Osaka, lat: 34.69, lon: 135.5}
+- country: Mexico
+  places:
+    - {name: Mexico City, lat: 19.43, lon: -99.13}
+    - {name: Cancún, lat: 21.16, lon: -86.85}
+- country: Netherlands
+  places:
+    - {name: Netherlands, lat: 52.2, lon: 5.5, country_level: true}
+- country: Norway
+  places:
+    - {name: 'Dronningstien, Norway', lat: 60.4, lon: 6.7, photo: norway}
+- country: Peru
+  places:
+    - {name: Lima, lat: -12.05, lon: -77.04}
+- country: Philippines
+  places:
+    - {name: Philippines, lat: 12, lon: 122, country_level: true}
+- country: Saint-Martin / Sint Maarten
+  places:
+    - {name: Saint-Martin / Sint Maarten, lat: 18.0, lon: -63.1, dive: Scuba dive}
+- country: Singapore
+  places:
+    - {name: Singapore, lat: 1.35, lon: 103.8}
+- country: Spain
+  places:
+    - {name: Barcelona, lat: 41.39, lon: 2.17}
+    - {name: Andalusia, lat: 37.45, lon: -4.55}
+    - {name: Seville, lat: 37.39, lon: -5.99}
+    - {name: Granada and the Alhambra, lat: 37.18, lon: -3.59}
+    - {name: Córdoba and the Mosque-Cathedral, lat: 37.88, lon: -4.78}
+- country: St. Barts
+  places:
+    - {name: St. Barts, lat: 17.9, lon: -62.8}
+- country: Sweden
+  places:
+    - {name: Sweden, lat: 60, lon: 17, country_level: true}
+- country: Thailand
+  places:
+    - {name: Thailand, lat: 15.8, lon: 101, country_level: true}
+- country: Trinidad and Tobago
+  places:
+    - {name: Trinidad, lat: 10.5, lon: -61.3}
+    - {name: Tobago, lat: 11.25, lon: -60.67}
+- country: Türkiye
+  places:
+    - {name: 'Kaş, Türkiye', lat: 36.2, lon: 29.64, dive: Scuba dive}
+- country: United Kingdom
+  places:
+    - {name: United Kingdom, lat: 54.5, lon: -3.4, country_level: true}
+- country: United States
+  places:
+    - {name: New York City, lat: 40.71, lon: -74.01}
+    - {name: San Francisco, lat: 37.77, lon: -122.42}
+    - {name: Los Angeles, lat: 34.05, lon: -118.24}
+    - {name: 'Miami, Florida', lat: 25.76, lon: -80.19}
+    - {name: Maine, lat: 45.3, lon: -69.2}
+    - {name: Vermont, lat: 44.1, lon: -72.6}
+    - {name: Colorado, lat: 39.0, lon: -105.5}
+    - {name: New Mexico, lat: 34.5, lon: -106.0}
+    - {name: Alabama, lat: 32.8, lon: -86.8}
+    - {name: 'Great Smoky Mountains, Tennessee', lat: 35.67, lon: -83.54}
+    - {name: 'Orlando, Florida', lat: 28.54, lon: -81.38}
+    - {name: Hawaiʻi Island (Big Island), lat: 19.60, lon: -155.52, photo: hawaii}
+    - {name: 'Kona, Hawaiʻi', lat: 19.64, lon: -156.0, dive: Scuba dive}
+    - {name: 'Kauaʻi, Hawaiʻi', lat: 22.07, lon: -159.53}
+    - {name: Yellowstone National Park, lat: 44.60, lon: -110.54}
+    - {name: Grand Teton National Park, lat: 43.78, lon: -110.70}
+    - {name: 'Glacier National Park, Montana', lat: 48.66, lon: -113.79}

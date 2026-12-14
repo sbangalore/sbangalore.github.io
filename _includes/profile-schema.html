@@ -1,0 +1,44 @@
+{% if page.url == '/' or page.url == '/about/' %}
+{% assign about_url = '/about/' | absolute_url %}
+{% assign person_id = about_url | append: '#sean-bangalore' %}
+{% assign home_url = '/' | absolute_url %}
+{% assign site_id = home_url | append: '#website' %}
+<script type="application/ld+json">
+{% if page.url == '/' %}
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": {{ site_id | jsonify }},
+  "name": {{ site.name | jsonify }},
+  "url": {{ home_url | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "about": {"@id": {{ person_id | jsonify }}, "url": {{ about_url | jsonify }}}
+}
+{% else %}
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": {{ about_url | jsonify }},
+  "url": {{ about_url | jsonify }},
+  "isPartOf": {"@id": {{ site_id | jsonify }}},
+  "mainEntity": {
+    "@id": {{ person_id | jsonify }},
+    "@type": "Person",
+    "name": {{ site.name | jsonify }},
+    "alternateName": "Sudarshan Bangalore",
+    "url": {{ about_url | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "image": {{ site.profile_portrait | absolute_url | jsonify }},
+    "jobTitle": "Product-focused engineering lead",
+    "worksFor": {"@type": "Organization", "name": "Baseten"},
+    "knowsAbout": ["Machine learning inference", "Compute markets", "Infrastructure pricing and packaging"],
+    "sameAs": [
+      {{ site.footer-links.github | prepend: 'https://github.com/' | jsonify }},
+      {{ site.footer-links.linkedin | prepend: 'https://www.linkedin.com/in/' | jsonify }},
+      {{ site.footer-links.twitter | prepend: 'https://x.com/' | jsonify }}
+    ]
+  }
+}
+{% endif %}
+</script>
+{% endif %}
