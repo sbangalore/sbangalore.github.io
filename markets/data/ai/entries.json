@@ -3132,7 +3132,16 @@
       "experiments",
       "prompt iteration"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Braintrust - The observability agent",
+        "url": "https://www.braintrust.dev",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "foretellix",
@@ -3166,6 +3175,15 @@
       "scenario generation",
       "adas validation",
       "safety case"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Foretellix - The Physical AI Toolchain",
+        "url": "https://www.foretellix.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3191,14 +3209,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2022,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "observability",
       "gateway",
       "cost"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] Helicone's homepage says Helicone is now part of Experiential Labs, and that more details will follow.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Helicone / AI Gateway & LLM Observability",
+        "url": "https://www.helicone.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "humanloop",
@@ -3223,14 +3251,24 @@
     ],
     "cost_tier": "enterprise",
     "founded": 2020,
-    "status": "active",
+    "status": "acquired",
     "country": "GB",
     "tags": [
       "prompt management",
       "evals",
       "governance"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] Humanloop's homepage says its team is joining Anthropic and that the Humanloop platform is being shut down, with a migration guide for customers.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Humanloop joins Anthropic",
+        "url": "https://humanloop.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "langfuse",
@@ -3255,14 +3293,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2022,
-    "status": "active",
+    "status": "acquired",
     "country": "DE",
     "tags": [
       "tracing",
       "evals",
       "prompt management"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] ClickHouse acquired Langfuse in January 2026. Langfuse still runs under its own name at langfuse.com, and the company says it remains open source and self-hostable.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Langfuse joins ClickHouse",
+        "url": "https://langfuse.com/blog/joining-clickhouse",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "nvidia-isaac",
@@ -3300,6 +3348,15 @@
       "omniverse",
       "robotics simulation",
       "synthetic data"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Isaac - AI Robot Development Platform | NVIDIA Developer",
+        "url": "https://developer.nvidia.com/isaac",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3325,13 +3382,23 @@
     ],
     "cost_tier": "freemium",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "tags": [
       "testing",
       "red team",
       "evals"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] In March 2026, Promptfoo announced on its blog that it had agreed to be acquired by OpenAI and said it would remain open source; promptfoo.dev is still live under the Promptfoo name.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Promptfoo is joining OpenAI",
+        "url": "https://www.promptfoo.dev/blog/promptfoo-joining-openai/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "freeport-mcmoran",
@@ -3362,6 +3429,15 @@
       "copper",
       "mining",
       "grid buildout"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Freeport-McMoRan l FCX",
+        "url": "https://fcx.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3392,6 +3468,15 @@
       "industrial gases",
       "specialty gases",
       "semiconductor inputs"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Linde Is Everywhere | Linde",
+        "url": "https://www.linde.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3422,6 +3507,15 @@
       "silicon wafers",
       "semiconductor materials",
       "chemicals"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Homepage_en - Shin-Etsu Chemical Co., Ltd.",
+        "url": "https://www.shinetsu.co.jp/en/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3472,6 +3566,15 @@
         "venue": "Anthropic",
         "url": "https://www.anthropic.com/news/model-context-protocol",
         "note": "MCP reframed tool/data integrations as a protocol problem rather than bespoke connectors."
+      }
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Home \\ Anthropic",
+        "url": "https://www.anthropic.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
       }
     ]
   },
@@ -3546,6 +3649,15 @@
       "enterprise",
       "embeddings",
       "rerank"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
+        "url": "https://cohere.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3616,6 +3728,15 @@
       "reasoning models",
       "open weights",
       "coding"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Your First API Call | DeepSeek API Docs",
+        "url": "https://api-docs.deepseek.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3643,12 +3764,22 @@
     ],
     "cost_tier": "freemium",
     "founded": 2024,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "biology models",
       "protein generation",
       "esm3"
+    ],
+    "notes": "[2026-12-15] EvolutionaryScale is now part of Biohub (Chan Zuckerberg Biohub), and its ESM models and APIs are served through biohub.ai.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "EvolutionaryScale",
+        "url": "https://www.evolutionaryscale.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {
@@ -3686,6 +3817,15 @@
       "spatial reasoning",
       "agents",
       "video understanding"
+    ],
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "General Intuition | The frontier lab for acting in space and time.",
+        "url": "https://www.generalintuition.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
     ]
   },
   {

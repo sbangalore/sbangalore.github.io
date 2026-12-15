@@ -1,5 +1,5 @@
 {
-  "candidate_count": 13,
+  "candidate_count": 19,
   "candidates": [
     {
       "authority": "research",
@@ -50,10 +50,10 @@
     },
     {
       "authority": "primary",
-      "candidate_id": "atlas-9dab188c561a3a3e",
+      "candidate_id": "atlas-9ba2ba2aec72c582",
       "lane": "compute",
       "matched_terms": [
-        "page changed"
+        "gpu"
       ],
       "promotion_policy": "eligible",
       "proposed_targets": [
@@ -63,13 +63,13 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "published_at": "2026-12-15T10:48:24.998570+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
-      "source_id": "watch-azure-reservation-exchange",
-      "source_name": "Azure reservation exchange and refund",
-      "title": "Changed: Azure reservation exchange and refund",
-      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations"
+      "source_id": "watch-aws-capacity-blocks",
+      "source_name": "AWS EC2 Capacity Blocks for ML",
+      "title": "Changed: AWS EC2 Capacity Blocks for ML",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html"
     },
     {
       "authority": "primary",
@@ -86,7 +86,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "published_at": "2026-12-15T10:48:24.998570+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-gcp-cud",
@@ -111,13 +111,36 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "published_at": "2026-12-15T10:48:24.998570+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-sfcompute-terms",
       "source_name": "SF Compute marketplace terms",
       "title": "Changed: SF Compute marketplace terms",
       "url": "https://sfcompute.com/legal"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-6a7f94d4d30891ba",
+      "lane": "compute",
+      "matched_terms": [
+        "page changed"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_terms",
+      "source_id": "watch-coreweave-terms",
+      "source_name": "CoreWeave terms of service",
+      "title": "Changed: CoreWeave terms of service",
+      "url": "https://docs.coreweave.com/policies/terms-of-service"
     },
     {
       "authority": "primary",
@@ -134,7 +157,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-08T02:58:35.069006+00:00",
+      "published_at": "2026-12-15T10:48:24.998570+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-nebius-agreement",
@@ -143,12 +166,34 @@
       "url": "https://docs.nebius.com/legal/agreement"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-123e24a81fbcb8db",
+      "authority": "primary",
+      "candidate_id": "atlas-319ec6125fc34545",
       "lane": "compute",
       "matched_terms": [
-        "neocloud",
-        "neocloud"
+        "compute"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "sfcompute-news",
+      "source_name": "SF Compute news",
+      "title": "Introducing standing orders on SF Compute",
+      "url": "https://sfcompute.com/news/standing-orders"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-c9823e867b3580f6",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
       ],
       "promotion_policy": "corroborate",
       "proposed_targets": [
@@ -158,13 +203,153 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-07T13:44:00+00:00",
+      "published_at": "2026-12-14T17:16:53+00:00",
       "review_status": "unreviewed",
       "source_class": "trade_press",
       "source_id": "dcd-news",
       "source_name": "DatacenterDynamics news",
-      "title": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
-      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
+      "title": "Space compute for who?",
+      "url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-2d835c3bca6b95b1",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-14T11:53:21+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Mount an S3 Bucket on GPU Pods Instead of Copying It",
+      "url": "https://www.runpod.io/blog/mount-s3-bucket-gpu"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-9a8db59aa4ff6976",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu",
+        "gpu cloud"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-14T11:43:47+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "GPU Cloud vs On-Prem Clusters: A Cost Breakdown",
+      "url": "https://www.runpod.io/blog/gpu-cloud-vs-on-prem-cost-savings"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-44f182c1d8341341",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "sfcompute-news",
+      "source_name": "SF Compute news",
+      "title": "Customers earn more than they spend on SF Compute",
+      "url": "https://sfcompute.com/news/customer-resale-case-study"
+    },
+    {
+      "authority": "research",
+      "candidate_id": "atlas-108e271749f07112",
+      "lane": "ai",
+      "matched_terms": [
+        "inference",
+        "agent",
+        "retrieval"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "research_index",
+      "source_id": "openalex-ai",
+      "source_name": "OpenAlex: AI systems research",
+      "title": "Self-Adaptive Multi-Tenant Inference Mesh with Identity-Aware Retrieval and Agentic Observability",
+      "url": "https://doi.org/10.71238/snnst.v3i02.269"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-4490d0a3ecc7951a",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-10T11:40:16+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "github-dstack",
+      "source_name": "dstack releases",
+      "title": "0.22.11",
+      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.11"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-104ff25e5275b019",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "sfcompute-news",
+      "source_name": "SF Compute news",
+      "title": "How do you make a compute future?",
+      "url": "https://sfcompute.com/news/how-do-you-make-a-compute-future"
     },
     {
       "authority": "primary",
@@ -258,60 +443,14 @@
       "source_name": "Runpod blog",
       "title": "Runpod Hybrid Cloud: All your AI compute on one control plane",
       "url": "https://www.runpod.io/blog/runpod-hybrid-cloud"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-0b09389457b2013d",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-25T05:22:18+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "How to Choose a Cloud GPU for Deep Learning (Ultimate Guide)",
-      "url": "https://www.runpod.io/blog/choose-cloud-gpu-deep-learning"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-bd065fbc10da4ca8",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-11-24T14:20:02+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "Serverless GPU benchmarks: cold starts and cost per token",
-      "url": "https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu"
     }
   ],
-  "generated_at": "2026-12-08T02:58:35.069006+00:00",
+  "generated_at": "2026-12-15T10:48:24.998570+00:00",
   "publication_rule": "Collectors create evidence candidates only. Public atlas claims require review and a separate commit.",
   "schema_version": 1,
   "source_runs": [
     {
-      "candidate_count": 2,
+      "candidate_count": 3,
       "source_id": "openalex-ai",
       "status": "ok"
     },
@@ -351,7 +490,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 3,
       "source_id": "sfcompute-news",
       "status": "ok"
     },
@@ -381,7 +520,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 2,
       "source_id": "github-dstack",
       "status": "ok"
     },
@@ -391,12 +530,12 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-aws-capacity-blocks",
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 0,
       "source_id": "watch-azure-reservation-exchange",
       "status": "ok"
     },
@@ -411,7 +550,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-coreweave-terms",
       "status": "ok"
     },
