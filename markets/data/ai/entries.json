@@ -3072,7 +3072,7 @@
   {
     "id": "arize-phoenix",
     "name": "Arize Phoenix",
-    "url": "https://phoenix.arize.com",
+    "url": "https://arize.com/phoenix/",
     "blurb": "Open-source observability and eval platform for LLM traces, retrieval analysis, experiments, and monitoring.",
     "segment": "eval_observability",
     "layers": [
@@ -3092,14 +3092,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "observability",
       "tracing",
       "evals"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] Dynatrace has completed its acquisition of Arize, which makes Phoenix; Phoenix is still offered as an open-source project.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Dynatrace completes acquisition of Arize to advance full-lifecycle AI observability",
+        "url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "braintrust",

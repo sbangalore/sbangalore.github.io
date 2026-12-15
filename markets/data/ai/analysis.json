@@ -657,6 +657,19 @@
         "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
         "provenance": "Read",
         "entity": "crusoe"
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "acquisition",
+        "target": "mimic robotics",
+        "counterparty": "Black Forest Labs",
+        "amount": "",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "provenance": "Read",
+        "entity": null
       }
     ]
   },
