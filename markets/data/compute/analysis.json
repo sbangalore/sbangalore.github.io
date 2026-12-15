@@ -1697,6 +1697,14 @@
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
         "provenance": "Read",
         "entity": "aws-capacity-blocks"
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "launch",
+        "summary": "SF Compute launched standing buy and sell orders. Users can place limit-style orders for GPU capacity on its orderbook, and an order fills when capacity at the user's price is listed.",
+        "url": "https://sfcompute.com/news/standing-orders",
+        "provenance": "Read",
+        "entity": "sf-compute"
       }
     ],
     "watchlist": [

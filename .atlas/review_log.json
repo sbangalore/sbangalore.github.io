@@ -1917,5 +1917,644 @@
       "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
       "source_quote": "The Commodity Futures Trading Commission today approved a final rule amending CFTC Regulation 40.11 and adding Appendix F to part 40."
     }
+  },
+  "atlas-108e271749f07112": {
+    "reviewed_at": "2026-12-15",
+    "tier": "skip",
+    "reasons": [
+      "unknown entry id"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "",
+      "source_quote": ""
+    }
+  },
+  "recheck:ai:arize-phoenix": {
+    "reviewed_at": "2026-12-15",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "arize-phoenix",
+      "fields": {
+        "status": "acquired",
+        "url": "https://arize.com/phoenix/",
+        "note": "Dynatrace has completed its acquisition of Arize, which makes Phoenix; Phoenix is still offered as an open-source project."
+      },
+      "source": {
+        "title": "Dynatrace completes acquisition of Arize to advance full-lifecycle AI observability",
+        "url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+      "source_quote": "Arize AX and the Dynatrace platform remain available as standalone offerings, and Phoenix remains available as an open-source project."
+    }
+  },
+  "recheck:ai:braintrust": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "braintrust",
+      "fields": {},
+      "source": {
+        "title": "Braintrust - The observability agent",
+        "url": "https://www.braintrust.dev",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.braintrust.dev",
+      "source_quote": "Braintrust is the observability agent that finds issues and opportunities in traces and logs and turns them into evals."
+    }
+  },
+  "recheck:ai:foretellix": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "foretellix",
+      "fields": {},
+      "source": {
+        "title": "Foretellix - The Physical AI Toolchain",
+        "url": "https://www.foretellix.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.foretellix.com",
+      "source_quote": "Foretellix’s Foretify data automation platform maximizes and enriches the data for scalable, efficient, and safe development of AI-powered autonomous vehicle (AV) stacks."
+    }
+  },
+  "recheck:ai:helicone": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "helicone",
+      "fields": {
+        "status": "acquired",
+        "note": "Helicone's homepage says Helicone is now part of Experiential Labs, and that more details will follow."
+      },
+      "source": {
+        "title": "Helicone / AI Gateway & LLM Observability",
+        "url": "https://www.helicone.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.helicone.ai",
+      "source_quote": "Helicone is now part of Experiential Labs. Details to come soon."
+    }
+  },
+  "recheck:ai:humanloop": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "humanloop",
+      "fields": {
+        "status": "acquired",
+        "note": "Humanloop's homepage says its team is joining Anthropic and that the Humanloop platform is being shut down, with a migration guide for customers."
+      },
+      "source": {
+        "title": "Humanloop joins Anthropic",
+        "url": "https://humanloop.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://humanloop.com",
+      "source_quote": "As we sunset the Humanloop platform, we will continue to work closely with our customers to make their transition as smooth as possible."
+    }
+  },
+  "recheck:ai:langfuse": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "langfuse",
+      "fields": {
+        "status": "acquired",
+        "note": "ClickHouse acquired Langfuse in January 2026. Langfuse still runs under its own name at langfuse.com, and the company says it remains open source and self-hostable."
+      },
+      "source": {
+        "title": "Langfuse joins ClickHouse",
+        "url": "https://langfuse.com/blog/joining-clickhouse",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://langfuse.com/blog/joining-clickhouse",
+      "source_quote": "ClickHouse has acquired Langfuse."
+    }
+  },
+  "recheck:ai:nvidia-isaac": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "nvidia-isaac",
+      "fields": {},
+      "source": {
+        "title": "Isaac - AI Robot Development Platform | NVIDIA Developer",
+        "url": "https://developer.nvidia.com/isaac",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://developer.nvidia.com/isaac",
+      "source_quote": "NVIDIA Isaac Sim, built on NVIDIA Omniverse™, gives you a faster way to develop autonomous machines in a physically based virtual environment."
+    }
+  },
+  "recheck:ai:promptfoo": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "promptfoo",
+      "fields": {
+        "status": "acquired",
+        "note": "In March 2026, Promptfoo announced on its blog that it had agreed to be acquired by OpenAI and said it would remain open source; promptfoo.dev is still live under the Promptfoo name."
+      },
+      "source": {
+        "title": "Promptfoo is joining OpenAI",
+        "url": "https://www.promptfoo.dev/blog/promptfoo-joining-openai/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.promptfoo.dev/blog/promptfoo-joining-openai/",
+      "source_quote": "Today we are announcing that Promptfoo has agreed to be acquired by OpenAI."
+    }
+  },
+  "recheck:ai:freeport-mcmoran": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "freeport-mcmoran",
+      "fields": {},
+      "source": {
+        "title": "Freeport-McMoRan l FCX",
+        "url": "https://fcx.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://fcx.com",
+      "source_quote": "FCX operates large, long-lived, geographically diverse assets with significant proven and probable reserves of copper, gold and molybdenum."
+    }
+  },
+  "recheck:ai:linde": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "linde",
+      "fields": {},
+      "source": {
+        "title": "Linde Is Everywhere | Linde",
+        "url": "https://www.linde.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.linde.com",
+      "source_quote": "Leading global industrial gases and engineering company making customers more successful and helping to sustain, decarbonize and protect our planet."
+    }
+  },
+  "recheck:ai:shin-etsu": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "shin-etsu",
+      "fields": {},
+      "source": {
+        "title": "Homepage_en - Shin-Etsu Chemical Co., Ltd.",
+        "url": "https://www.shinetsu.co.jp/en/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.shinetsu.co.jp/en/",
+      "source_quote": "2026.12.02 IR Notice Concerning Results of Acquisition of Own Shares Through Off-Auction Own Share Repurchase Trading System (ToSTNeT-3)"
+    }
+  },
+  "recheck:ai:anthropic": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "anthropic",
+      "fields": {},
+      "source": {
+        "title": "Home \\ Anthropic",
+        "url": "https://www.anthropic.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.anthropic.com",
+      "source_quote": "Anthropic is a public benefit corporation dedicated to securing its benefits and mitigating its risks."
+    }
+  },
+  "recheck:ai:black-forest-labs": {
+    "reviewed_at": "2026-12-15",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "add_deal",
+      "map": "ai",
+      "deal": {
+        "date": "2026-12-10",
+        "kind": "acquisition",
+        "target": "mimic robotics",
+        "counterparty": "Black Forest Labs",
+        "amount": "",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "provenance": "Read",
+        "entity": null
+      }
+    },
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "source_quote": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company"
+    }
+  },
+  "recheck:ai:cohere": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "cohere",
+      "fields": {},
+      "source": {
+        "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
+        "url": "https://cohere.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://cohere.com",
+      "source_quote": "North by Cohere is a complete agentic enterprise AI platform that you control and deploy on your terms."
+    }
+  },
+  "recheck:ai:covariant": {
+    "reviewed_at": "2026-12-15",
+    "tier": "review",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "covariant",
+      "note": "I opened covariant.ai on 2026-12-14. The page now shows only a logo, a looping video and a 2026 copyright line. There is no product information, no contact page and no sign the company is selling anything. Background: in August 2024 Amazon hired Covariant's three founders and took a non-exclusive license to its models (GeekWire and TechCrunch reported this). That was a 'reverse acquihire', not an acquisition, so 'acquired' would be wrong even though some aggregators like PitchBook list it that way. Several secondary sites say Covariant is winding down. One says it kept operating under CEO Ted Stinson after the Amazon deal. Another says the site was cut down to a placeholder around 2026-07-14. A UK company called COVARIANT AI LTD. was dissolved on 7 July 2026, but it is registered in Aylesbury and is probably not the same company as the US Covariant. I found no primary source (company statement, filing or press release) saying Covariant has shut down. A human should decide whether to keep it active, mark it defunct based on the placeholder site, or add a note about the 2024 Amazon license and the founders' departure. If no shutdown is confirmed, my recommendation is to keep it active with a note that the website is now a placeholder."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://covariant.ai",
+      "source_quote": "©2026 Covariant. All rights reserved."
+    }
+  },
+  "recheck:ai:deepseek": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "deepseek",
+      "fields": {},
+      "source": {
+        "title": "Your First API Call | DeepSeek API Docs",
+        "url": "https://api-docs.deepseek.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://api-docs.deepseek.com",
+      "source_quote": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK"
+    }
+  },
+  "recheck:ai:evolutionaryscale": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "evolutionaryscale",
+      "fields": {
+        "status": "acquired",
+        "note": "EvolutionaryScale is now part of Biohub (Chan Zuckerberg Biohub), and its ESM models and APIs are served through biohub.ai."
+      },
+      "source": {
+        "title": "EvolutionaryScale",
+        "url": "https://www.evolutionaryscale.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.evolutionaryscale.ai",
+      "source_quote": "EvolutionaryScale is now part of Biohub. Current ESM models, APIs, and related services are available at biohub.ai"
+    }
+  },
+  "recheck:ai:general-intuition": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "general-intuition",
+      "fields": {},
+      "source": {
+        "title": "General Intuition | The frontier lab for acting in space and time.",
+        "url": "https://www.generalintuition.com",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.generalintuition.com",
+      "source_quote": "We have onboarded a small number of partners across games, simulation, and robotics to our commercial API."
+    }
+  },
+  "recheck:ai:google-deepmind": {
+    "reviewed_at": "2026-12-15",
+    "tier": "skip",
+    "reasons": [
+      "entity name not found in fetched source"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://deepmind.google",
+      "source_quote": "Artificial intelligence could be one of humanity’s most useful inventions. We research and build safe artificial intelligence systems."
+    }
+  },
+  "recheck:ai:isomorphic-labs": {
+    "reviewed_at": "2026-12-15",
+    "tier": "skip",
+    "reasons": [
+      "deal already tracked"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+      "source_quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding. The round was co-led by Greenoaks and Sequoia Capital"
+    }
+  },
+  "atlas-9ba2ba2aec72c582": {
+    "reviewed_at": "2026-12-15",
+    "tier": "skip",
+    "reasons": [
+      "event already tracked"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "add_event",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "source_quote": "P7-VeraRubin UltraServers and P7-Rubin instances are now available through [Amazon EC2 Capacity Blocks for ML](https://aws.amazon.com/ec2/capacityblocks/)."
+    }
+  },
+  "atlas-6a7f94d4d30891ba": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "coreweave",
+      "fields": {},
+      "source": {
+        "title": "Terms of Service",
+        "url": "https://docs.coreweave.com/policies/terms-of-service",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://docs.coreweave.com/policies/terms-of-service",
+      "source_quote": "This page contains CoreWeave's key Terms of Service and is a binding contract between CoreWeave and the Customer"
+    }
+  },
+  "atlas-319ec6125fc34545": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "add_event",
+      "map": "compute",
+      "event": {
+        "date": "2026-12-15",
+        "kind": "launch",
+        "summary": "SF Compute launched standing buy and sell orders. Users can place limit-style orders for GPU capacity on its orderbook, and an order fills when capacity at the user's price is listed.",
+        "url": "https://sfcompute.com/news/standing-orders",
+        "provenance": "Read",
+        "entity": "sf-compute"
+      }
+    },
+    "cited": {
+      "decision": "add_event",
+      "source_url": "https://sfcompute.com/news/standing-orders",
+      "source_quote": "Standing orders are live on SF Compute today. You tell us what GPUs you want, when you need them, and the most you will pay."
+    }
+  },
+  "atlas-c9823e867b3580f6": {
+    "reviewed_at": "2026-12-15",
+    "tier": "skip",
+    "reasons": [
+      "unknown entry id"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+      "source_quote": "“Honestly, the space-native demand for workloads that must be in orbit is not as strong as the marketing suggests,”"
+    }
+  },
+  "atlas-2d835c3bca6b95b1": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "runpod",
+      "fields": {},
+      "source": {
+        "title": "Mount an S3 Bucket on GPU Pods Instead of Copying It",
+        "url": "https://www.runpod.io/blog/mount-s3-bucket-gpu",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.runpod.io/blog/mount-s3-bucket-gpu",
+      "source_quote": "Build, train, and scale AI workloads on Runpod with cloud GPUs, Serverless, and Clusters."
+    }
+  },
+  "atlas-9a8db59aa4ff6976": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "runpod",
+      "fields": {},
+      "source": {
+        "title": "GPU Cloud vs On-Prem Clusters: A Cost Breakdown",
+        "url": "https://www.runpod.io/blog/gpu-cloud-vs-on-prem-cost-savings",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.runpod.io/blog/gpu-cloud-vs-on-prem-cost-savings",
+      "source_quote": "Build, train, and scale AI workloads on Runpod with cloud GPUs, Serverless, and Clusters."
+    }
+  },
+  "atlas-44f182c1d8341341": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "sf-compute",
+      "fields": {},
+      "source": {
+        "title": "Customers earn more than they spend on SF Compute | SF Compute",
+        "url": "https://sfcompute.com/news/customer-resale-case-study",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://sfcompute.com/news/customer-resale-case-study",
+      "source_quote": "When you list the hours you do not need, another team buys them for its own jobs, and you are paid for each hour delivered."
+    }
+  },
+  "atlas-4490d0a3ecc7951a": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "dstack",
+      "fields": {},
+      "source": {
+        "title": "Release 0.22.11 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.11",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://github.com/dstackai/dstack/releases/tag/0.22.11",
+      "source_quote": "Orphan cleanup now also supports the `vastai` backend, in addition to `aws`, `azure`, `gcp`, `kubernetes`, `massedcompute`, `nebius`, and `runpod`."
+    }
+  },
+  "atlas-104ff25e5275b019": {
+    "reviewed_at": "2026-12-15",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "sf-compute",
+      "fields": {},
+      "source": {
+        "title": "How do you make a compute future? | SF Compute",
+        "url": "https://sfcompute.com/news/how-do-you-make-a-compute-future",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://sfcompute.com/news/how-do-you-make-a-compute-future",
+      "source_quote": "If you’re trying to make a compute future, either via cash settlement or physical settlement, we are not your competitor. We’d be excited to run auctions with you."
+    }
   }
 }

@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "key": "recheck:ai:arize-phoenix",
+    "queued_at": "2026-12-15",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "arize-phoenix",
+      "fields": {
+        "status": "acquired",
+        "url": "https://arize.com/phoenix/",
+        "note": "Dynatrace has completed its acquisition of Arize, which makes Phoenix; Phoenix is still offered as an open-source project."
+      },
+      "source": {
+        "title": "Dynatrace completes acquisition of Arize to advance full-lifecycle AI observability",
+        "url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+      "source_quote": "Arize AX and the Dynatrace platform remain available as standalone offerings, and Phoenix remains available as an open-source project."
+    }
+  },
+  {
+    "key": "recheck:ai:black-forest-labs",
+    "queued_at": "2026-12-15",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "add_deal",
+      "map": "ai",
+      "deal": {
+        "date": "2026-12-10",
+        "kind": "acquisition",
+        "target": "mimic robotics",
+        "counterparty": "Black Forest Labs",
+        "amount": "",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "provenance": "Read",
+        "entity": null
+      }
+    },
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "source_quote": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company"
+    }
+  },
+  {
+    "key": "recheck:ai:covariant",
+    "queued_at": "2026-12-15",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "covariant",
+      "note": "I opened covariant.ai on 2026-12-14. The page now shows only a logo, a looping video and a 2026 copyright line. There is no product information, no contact page and no sign the company is selling anything. Background: in August 2024 Amazon hired Covariant's three founders and took a non-exclusive license to its models (GeekWire and TechCrunch reported this). That was a 'reverse acquihire', not an acquisition, so 'acquired' would be wrong even though some aggregators like PitchBook list it that way. Several secondary sites say Covariant is winding down. One says it kept operating under CEO Ted Stinson after the Amazon deal. Another says the site was cut down to a placeholder around 2026-07-14. A UK company called COVARIANT AI LTD. was dissolved on 7 July 2026, but it is registered in Aylesbury and is probably not the same company as the US Covariant. I found no primary source (company statement, filing or press release) saying Covariant has shut down. A human should decide whether to keep it active, mark it defunct based on the placeholder site, or add a note about the 2024 Amazon license and the founders' departure. If no shutdown is confirmed, my recommendation is to keep it active with a note that the website is now a placeholder."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://covariant.ai",
+      "source_quote": "©2026 Covariant. All rights reserved."
+    }
+  }
+]

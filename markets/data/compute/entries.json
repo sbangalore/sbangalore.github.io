@@ -381,7 +381,8 @@
     ],
     "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms say the customer licence is non-transferable; resale only through an authorized partner program.",
     "country": "US",
-    "founded": 2017
+    "founded": 2017,
+    "verified_at": "2026-12-15"
   },
   {
     "id": "lambda",
@@ -712,11 +713,23 @@
         "url": "https://www.runpod.io/blog/future-of-ai-training-gpu",
         "provenance": "read",
         "observed_date": "2026-12-08"
+      },
+      {
+        "title": "Mount an S3 Bucket on GPU Pods Instead of Copying It",
+        "url": "https://www.runpod.io/blog/mount-s3-bucket-gpu",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      },
+      {
+        "title": "GPU Cloud vs On-Prem Clusters: A Cost Breakdown",
+        "url": "https://www.runpod.io/blog/gpu-cloud-vs-on-prem-cost-savings",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
       }
     ],
     "pb_note": "Sells its own capacity. Not classified as a broker or prime broker. Terms prohibit reselling purchased credits without consent.",
     "country": "US",
-    "verified_at": "2026-12-08"
+    "verified_at": "2026-12-15"
   },
   {
     "id": "together-ai",
@@ -908,12 +921,24 @@
         "url": "https://sfcompute.com/news/scaling-with-gpu-resale",
         "provenance": "read",
         "observed_date": "2026-11-09"
+      },
+      {
+        "title": "Customers earn more than they spend on SF Compute | SF Compute",
+        "url": "https://sfcompute.com/news/customer-resale-case-study",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      },
+      {
+        "title": "How do you make a compute future? | SF Compute",
+        "url": "https://sfcompute.com/news/how-do-you-make-a-compute-future",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
       }
     ],
     "pb_note": "Terms let a customer resell an unused portion of an accepted contract with SF Compute's authorization: the clearest provider-approved secondary transfer in GPUs. Principal vs agent status is ambiguous in the terms.",
     "country": "US",
     "founded": 2023,
-    "verified_at": "2026-12-01"
+    "verified_at": "2026-12-15"
   },
   {
     "id": "vast-ai",
@@ -1912,9 +1937,15 @@
         "url": "https://github.com/dstackai/dstack/releases/tag/0.22.10",
         "provenance": "read",
         "observed_date": "2026-12-08"
+      },
+      {
+        "title": "Release 0.22.11 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.11",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
       }
     ],
-    "verified_at": "2026-12-08"
+    "verified_at": "2026-12-15"
   },
   {
     "id": "nvidia-run-ai",
