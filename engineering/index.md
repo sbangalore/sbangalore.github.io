@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Engineering
+seo_title: Sean Bangalore | Enterprise Inference Products at Baseten
 description: Sean Bangalore’s engineering work at Baseten, Apple, Amazon, and Octomil spans enterprise inference, ML serving, and on-device deployments.
 permalink: /engineering/
 ---
@@ -16,6 +17,8 @@ I work with customer teams to define what their workloads need in production and
 - **Safer model deployments.** I turned deployment concerns into a roadmap initiative and led the rollout of controls for prioritizing deployments.
 - **Enterprise evaluations.** I led a customer trial for a media processing workload, improved GPU throughput, and checked output quality against the customer’s acceptance tests.
 - **Product feedback and customer guidance.** I reviewed recurring feature requests with product teams and helped account teams explain model selection and where customer data is processed.
+
+In my independent research, I look at [what GPU rental prices tell buyers about available capacity]({{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}).
 
 ## Caching model outputs at scale
 

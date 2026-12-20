@@ -42,3 +42,26 @@
 {% endif %}
 </script>
 {% endif %}
+{% if page.layout == 'note' or page.url == '/engineering/' %}
+{% assign author_name = page.author | default: site.name %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "{% if page.layout == 'note' %}Article{% else %}WebPage{% endif %}",
+  "url": {{ canonical | jsonify }},
+  "headline": {{ page.seo_title | default: page.title | jsonify | replace: '<', '\u003c' }},
+  "description": {{ description | jsonify | replace: '<', '\u003c' }},
+  {% if page.layout == 'note' and published_at %}
+  "datePublished": {{ published_at | date_to_xmlschema | jsonify }},
+  {% endif %}
+  "author": {
+    "@type": "Person",
+    {% if author_name == site.name %}
+    "@id": {{ '/about/#sean-bangalore' | absolute_url | jsonify }},
+    "url": {{ '/about/' | absolute_url | jsonify }},
+    {% endif %}
+    "name": {{ author_name | jsonify | replace: '<', '\u003c' }}
+  }
+}
+</script>
+{% endif %}

@@ -5,6 +5,8 @@ layout: default
   <header class="page-head">
     <p class="kicker">Research note · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.kind %} · {{ page.kind }}{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
+    {% assign byline = page.author | default: site.name %}
+    <p>By {% if byline == site.name %}<a href="{{ '/about/' | relative_url }}">{{ byline | escape }}</a>{% else %}{{ byline | escape }}{% endif %}</p>
     {% if page.summary %}<p class="lede">{{ page.summary | escape }}</p>{% endif %}
   </header>
   {% capture back_links %}
