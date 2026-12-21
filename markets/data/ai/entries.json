@@ -3920,7 +3920,16 @@
       "open weights",
       "research"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "AI at Meta: Meta AI Products, Models and Research",
+        "url": "https://ai.meta.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    ]
   },
   {
     "id": "mistral",
@@ -3953,7 +3962,16 @@
       "europe",
       "frontier models"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+        "url": "https://mistral.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    ]
   },
   {
     "id": "moonshot-kimi",
@@ -3990,6 +4008,15 @@
       "kimi",
       "long context",
       "agents"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Moonshot AI",
+        "url": "https://www.moonshot.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4033,6 +4060,15 @@
       "frontier models",
       "agents",
       "multimodal"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "OpenAI | Research & Deployment",
+        "url": "https://openai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4068,6 +4104,15 @@
       "precision medicine",
       "drug discovery",
       "multimodal patient data"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Owkin | Tackling the most pressing questions in medicine",
+        "url": "https://www.owkin.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4142,6 +4187,15 @@
       "qwen",
       "open weights",
       "multimodal"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Qwen",
+        "url": "https://qwen.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4176,6 +4230,15 @@
       "ai drug discovery",
       "biology models",
       "automated experiments"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Pioneering AI Drug Discovery | Recursion",
+        "url": "https://www.recursion.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4209,6 +4272,15 @@
       "open intelligence",
       "open models",
       "reinforcement learning"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Reflection",
+        "url": "https://reflection.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4245,6 +4317,15 @@
       "interaction models",
       "human-ai collaboration",
       "multimodal"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Thinking Machines Lab",
+        "url": "https://thinkingmachines.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4281,6 +4362,15 @@
       "end-to-end driving",
       "embodied ai",
       "autonomous driving models"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Wayve: Reimagining Autonomous Driving with Embodied AI Technology",
+        "url": "https://wayve.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4396,6 +4486,16 @@
       "apple silicon",
       "on-device ml",
       "local inference"
+    ],
+    "notes": "[2026-12-21] Apple's AI & Machine Learning developer page now presents Core AI as the way to run generative AI models such as LLMs on device, and limits Core ML to traditional machine learning models.",
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "AI & Machine Learning - Apple Developer",
+        "url": "https://developer.apple.com/machine-learning/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4434,6 +4534,15 @@
       "mediapipe",
       "android aicore",
       "on-device ai"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Google AI Edge | Google for Developers",
+        "url": "https://developers.google.com/edge",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4541,6 +4650,15 @@
       "webgpu",
       "mobile llm",
       "local inference"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "MLC LLM | Home",
+        "url": "https://llm.mlc.ai/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -4573,7 +4691,16 @@
       "runtime",
       "open weights"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Ollama · Ready for work",
+        "url": "https://ollama.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    ]
   },
   {
     "id": "pytorch-executorch",
@@ -4611,6 +4738,15 @@
       "pytorch edge",
       "mobile inference",
       "embedded ai"
+    ],
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "Executorch - PyTorch",
+        "url": "https://pytorch.org/projects/executorch/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {

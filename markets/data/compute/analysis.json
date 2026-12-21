@@ -1705,6 +1705,14 @@
         "url": "https://sfcompute.com/news/standing-orders",
         "provenance": "Read",
         "entity": "sf-compute"
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "contract",
+        "summary": "Crusoe and Epochal announced a multi-year partnership. Under it, Epochal committed to four years of NVIDIA HGX B300 (Blackwell) systems with InfiniBand networking on Crusoe Cloud.",
+        "url": "https://www.crusoe.ai/resources/newsroom/crusoe-epochal-ai-partnership",
+        "provenance": "Read",
+        "entity": "crusoe"
       }
     ],
     "watchlist": [

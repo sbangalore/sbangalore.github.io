@@ -2556,5 +2556,514 @@
       "source_url": "https://sfcompute.com/news/how-do-you-make-a-compute-future",
       "source_quote": "If you’re trying to make a compute future, either via cash settlement or physical settlement, we are not your competitor. We’d be excited to run auctions with you."
     }
+  },
+  "recheck:ai:meta-ai": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "meta-ai",
+      "fields": {},
+      "source": {
+        "title": "AI at Meta: Meta AI Products, Models and Research",
+        "url": "https://ai.meta.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://ai.meta.com",
+      "source_quote": "Explore AI at Meta. Meet Muse, our new AI agent that takes tasks off your plate. Use Meta AI for questions and images, plus tools for developers."
+    }
+  },
+  "recheck:ai:mistral": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "mistral",
+      "fields": {},
+      "source": {
+        "title": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+        "url": "https://mistral.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://mistral.ai",
+      "source_quote": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud."
+    }
+  },
+  "recheck:ai:moonshot-kimi": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "moonshot-kimi",
+      "fields": {},
+      "source": {
+        "title": "Moonshot AI",
+        "url": "https://www.moonshot.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.moonshot.ai",
+      "source_quote": "Copyright © 2023-2026 Moonshot AI. All Rights Reserved."
+    }
+  },
+  "recheck:ai:openai": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "openai",
+      "fields": {},
+      "source": {
+        "title": "OpenAI | Research & Deployment",
+        "url": "https://openai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://openai.com",
+      "source_quote": "Introducing GPT-Live-1.2 with full-duplex video ReleaseDec 18, 2026"
+    }
+  },
+  "recheck:ai:owkin": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "owkin",
+      "fields": {},
+      "source": {
+        "title": "Owkin | Tackling the most pressing questions in medicine",
+        "url": "https://www.owkin.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.owkin.com",
+      "source_quote": "Access **K Pro**, our state-of-the-art AI scientist built end-to-end for biology."
+    }
+  },
+  "recheck:ai:physical-intelligence": {
+    "reviewed_at": "2026-12-21",
+    "tier": "skip",
+    "reasons": [
+      "source could not be fetched"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.pi.website",
+      "source_quote": "Physical Intelligence is bringing general-purpose AI into the physical world. We are a group of engineers, scientists, roboticists, and company builders developing learning algorithms"
+    }
+  },
+  "recheck:ai:qwen": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "qwen",
+      "fields": {},
+      "source": {
+        "title": "Qwen",
+        "url": "https://qwen.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://qwen.ai",
+      "source_quote": "Qwen offers comprehensive functionality spanning chatbot, image and video understanding, image generation, document processing, web search integration, tool utilization, and artifacts."
+    }
+  },
+  "recheck:ai:recursion": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "recursion",
+      "fields": {},
+      "source": {
+        "title": "Pioneering AI Drug Discovery | Recursion",
+        "url": "https://www.recursion.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.recursion.com",
+      "source_quote": "Recursion is building a new way to discover and develop medicines at the intersection of science and technology."
+    }
+  },
+  "recheck:ai:reflection-ai": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "reflection-ai",
+      "fields": {},
+      "source": {
+        "title": "Reflection",
+        "url": "https://reflection.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://reflection.ai",
+      "source_quote": "Introducing Beam: Reflection’s 501B open-weight model"
+    }
+  },
+  "recheck:ai:thinking-machines-lab": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "thinking-machines-lab",
+      "fields": {},
+      "source": {
+        "title": "Thinking Machines Lab",
+        "url": "https://thinkingmachines.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://thinkingmachines.ai",
+      "source_quote": "Thinking Machines Lab is an artificial intelligence research and product company."
+    }
+  },
+  "recheck:ai:wayve": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "wayve",
+      "fields": {},
+      "source": {
+        "title": "Wayve: Reimagining Autonomous Driving with Embodied AI Technology",
+        "url": "https://wayve.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://wayve.ai",
+      "source_quote": "Wayve is building a general-purpose driving intelligence that learns from data and scales across vehicles, geographies, and applications."
+    }
+  },
+  "recheck:ai:world-labs": {
+    "reviewed_at": "2026-12-21",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "add_deal",
+      "map": "ai",
+      "deal": {
+        "date": "2026-11-16",
+        "kind": "acquisition",
+        "target": "World Labs",
+        "counterparty": "AMD",
+        "amount": "",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+        "provenance": "Read",
+        "entity": "world-labs"
+      }
+    },
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+      "source_quote": "AMD (NASDAQ: AMD) today announced the completion of its acquisition of World Labs, expanding its capabilities across the AI stack with a world-class model team."
+    }
+  },
+  "recheck:ai:xai": {
+    "reviewed_at": "2026-12-21",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "xai",
+      "fields": {
+        "status": "acquired",
+        "name": "SpaceX Super Intelligence",
+        "url": "https://spacexsi.com",
+        "note": "SpaceX acquired xAI on Feb 2, 2026; the lab now runs as SpaceX Super Intelligence at spacexsi.com, and x.ai points there, where it still builds Grok models and the Grok API."
+      },
+      "source": {
+        "title": "xAI joins SpaceX | SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/xai-joins-spacex",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://spacexsi.com/news/xai-joins-spacex",
+      "source_quote": "SpaceX announced today that it has acquired xAI."
+    }
+  },
+  "recheck:ai:apple-core-ml-mlx": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "apple-core-ml-mlx",
+      "fields": {
+        "note": "Apple's AI & Machine Learning developer page now presents Core AI as the way to run generative AI models such as LLMs on device, and limits Core ML to traditional machine learning models."
+      },
+      "source": {
+        "title": "AI & Machine Learning - Apple Developer",
+        "url": "https://developer.apple.com/machine-learning/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://developer.apple.com/machine-learning/",
+      "source_quote": "If you're interested in bringing LLMs and other generative AI models into your app, check out Core AI."
+    }
+  },
+  "recheck:ai:google-ai-edge-litert": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "google-ai-edge-litert",
+      "fields": {},
+      "source": {
+        "title": "Google AI Edge | Google for Developers",
+        "url": "https://developers.google.com/edge",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://developers.google.com/edge",
+      "source_quote": "Our leading end-to-end stack for building and deploying on-device ML and AI across platforms"
+    }
+  },
+  "recheck:ai:hugging-face": {
+    "reviewed_at": "2026-12-21",
+    "tier": "review",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "hugging-face",
+      "note": "Hugging Face is still operating under its own name at https://huggingface.co. I fetched the homepage, the blog and the company page on 2026-12-21. They show the hub, Inference Providers, Inference Endpoints and Enterprise plans all live, and a December 2026 blog post. None of these pages says the company was acquired, renamed or shut down. One search result, the third-party comps site multiples.vc/private-comps/hugging-face, claims NVIDIA agreed to buy Hugging Face for about $12.9–13B on 3 September 2026. I could not confirm this from a primary source. My search limit ran out before I could look for NVIDIA or Hugging Face press releases. A fetch of the NVIDIA newsroom index returned no readable content, and the Hugging Face pages I opened mention no acquisition. A human should check NVIDIA's newsroom and investor filings and Hugging Face's own announcements. If a deal is confirmed and has closed, set status to acquired with a note naming NVIDIA, the date and the price. Do not add it as a deal: 3 September 2026 is more than 60 days before today. If no primary source confirms it, keep the entry as active."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://huggingface.co",
+      "source_quote": "The platform where the machine learning community collaborates on models, datasets, and applications."
+    }
+  },
+  "recheck:ai:llama-cpp": {
+    "reviewed_at": "2026-12-21",
+    "tier": "review",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "llama-cpp",
+      "note": "llama.cpp is still active under the same name and URL. The GitHub repo github.com/ggml-org/llama.cpp is public and maintained, with about 11.9k commits and 132k stars, and it now links to llama.app. In February 2026, about 10 months ago, ggml.ai, the company behind llama.cpp, joined Hugging Face. Hugging Face says the project stays 100% open-source and community-driven, and that Georgi Gerganov's team keeps full technical autonomy. A human should decide between two options: (a) keep the status 'active' and add the proposed note, since the open-source project was not acquired and is still independently governed, or (b) mark it 'acquired' by Hugging Face, since the company that maintains it was absorbed. Option (a) seems more accurate. This is too old to log as a new deal under the 60-day rule. The project is not renamed or shut down, and its URL has not moved."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://huggingface.co/blog/ggml-joins-hf",
+      "source_quote": "We are super happy to announce that GGML, creators of Llama.cpp, are joining HF in order to keep future AI open."
+    }
+  },
+  "recheck:ai:mlc-llm": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "mlc-llm",
+      "fields": {},
+      "source": {
+        "title": "MLC LLM | Home",
+        "url": "https://llm.mlc.ai/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://llm.mlc.ai/",
+      "source_quote": "MLC LLM is a machine learning compiler and high-performance deployment engine for large language models."
+    }
+  },
+  "recheck:ai:ollama": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "ollama",
+      "fields": {},
+      "source": {
+        "title": "Ollama · Ready for work",
+        "url": "https://ollama.com",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://ollama.com",
+      "source_quote": "The most private way to build with open models.  \nRun locally or in the cloud."
+    }
+  },
+  "recheck:ai:pytorch-executorch": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "pytorch-executorch",
+      "fields": {},
+      "source": {
+        "title": "Executorch - PyTorch",
+        "url": "https://pytorch.org/projects/executorch/",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://pytorch.org/projects/executorch/",
+      "source_quote": "ExecuTorch is an end-to-end solution for enabling on-device inference capabilities across mobile and edge devices including wearables, embedded devices and microcontrollers."
+    }
+  },
+  "atlas-b9e52e1fbae03c92": {
+    "reviewed_at": "2026-12-21",
+    "tier": "skip",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+      "source_quote": "According to an Nscale insider who spoke to the FT, the collapse occurred when the campus was unoccupied and was caused by extreme weather."
+    }
+  },
+  "atlas-c40578d0049230f2": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "add_event",
+      "map": "compute",
+      "event": {
+        "date": "2026-12-17",
+        "kind": "contract",
+        "summary": "Crusoe and Epochal announced a multi-year partnership. Under it, Epochal committed to four years of NVIDIA HGX B300 (Blackwell) systems with InfiniBand networking on Crusoe Cloud.",
+        "url": "https://www.crusoe.ai/resources/newsroom/crusoe-epochal-ai-partnership",
+        "provenance": "Read",
+        "entity": "crusoe"
+      }
+    },
+    "cited": {
+      "decision": "add_event",
+      "source_url": "https://www.crusoe.ai/resources/newsroom/crusoe-epochal-ai-partnership",
+      "source_quote": "Under the agreement, Epochal has expanded its day-one infrastructure footprint with a four-year commitment for"
+    }
+  },
+  "atlas-ece450dc8a419189": {
+    "reviewed_at": "2026-12-21",
+    "tier": "skip",
+    "reasons": [
+      "unknown entry id"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
+      "source_quote": "Vilnius University (VU), the Ministry of the Economy and Innovation (EIMIN) and the Innovation Agency (IA) have signed the funding agreement for the LitAI ‘AI factory.’"
+    }
+  },
+  "atlas-dd70f7f9eef7bc2c": {
+    "reviewed_at": "2026-12-21",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "dstack",
+      "fields": {},
+      "source": {
+        "title": "Release 0.22.12 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.12",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://github.com/dstackai/dstack/releases/tag/0.22.12",
+      "source_quote": "The `aws` backend now supports Hyderabad (`ap-south-2`) and Jakarta (`ap-southeast-3`)."
+    }
   }
 }
