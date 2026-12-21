@@ -1943,9 +1943,15 @@
         "url": "https://github.com/dstackai/dstack/releases/tag/0.22.11",
         "provenance": "read",
         "observed_date": "2026-12-15"
+      },
+      {
+        "title": "Release 0.22.12 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.12",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
       }
     ],
-    "verified_at": "2026-12-15"
+    "verified_at": "2026-12-21"
   },
   {
     "id": "nvidia-run-ai",

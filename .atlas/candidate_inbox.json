@@ -1,5 +1,5 @@
 {
-  "candidate_count": 19,
+  "candidate_count": 17,
   "candidates": [
     {
       "authority": "research",
@@ -50,10 +50,10 @@
     },
     {
       "authority": "primary",
-      "candidate_id": "atlas-9ba2ba2aec72c582",
+      "candidate_id": "atlas-9dab188c561a3a3e",
       "lane": "compute",
       "matched_terms": [
-        "gpu"
+        "page changed"
       ],
       "promotion_policy": "eligible",
       "proposed_targets": [
@@ -63,13 +63,13 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "published_at": "2026-12-21T21:39:58.240783+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
-      "source_id": "watch-aws-capacity-blocks",
-      "source_name": "AWS EC2 Capacity Blocks for ML",
-      "title": "Changed: AWS EC2 Capacity Blocks for ML",
-      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html"
+      "source_id": "watch-azure-reservation-exchange",
+      "source_name": "Azure reservation exchange and refund",
+      "title": "Changed: Azure reservation exchange and refund",
+      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations"
     },
     {
       "authority": "primary",
@@ -86,7 +86,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "published_at": "2026-12-21T21:39:58.240783+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-gcp-cud",
@@ -111,7 +111,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "published_at": "2026-12-21T21:39:58.240783+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-sfcompute-terms",
@@ -134,7 +134,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "published_at": "2026-12-21T21:39:58.240783+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-coreweave-terms",
@@ -157,13 +157,105 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-15T10:48:24.998570+00:00",
+      "published_at": "2026-12-21T21:39:58.240783+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-nebius-agreement",
       "source_name": "Nebius services agreement",
       "title": "Changed: Nebius services agreement",
       "url": "https://docs.nebius.com/legal/agreement"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-b9e52e1fbae03c92",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-21T11:38:00+00:00",
+      "review_status": "unreviewed",
+      "source_class": "trade_press",
+      "source_id": "dcd-news",
+      "source_name": "DatacenterDynamics news",
+      "title": "Nscale's paused Monarch Compute Campus suffered partial structural collapse",
+      "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-c40578d0049230f2",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-21T10:46:29+00:00",
+      "review_status": "unreviewed",
+      "source_class": "trade_press",
+      "source_id": "dcd-news",
+      "source_name": "DatacenterDynamics news",
+      "title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/"
+    },
+    {
+      "authority": "secondary",
+      "candidate_id": "atlas-ece450dc8a419189",
+      "lane": "compute",
+      "matched_terms": [
+        "compute"
+      ],
+      "promotion_policy": "corroborate",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-21T09:36:21+00:00",
+      "review_status": "unreviewed",
+      "source_class": "trade_press",
+      "source_id": "dcd-news",
+      "source_name": "DatacenterDynamics news",
+      "title": "Lithuania to build \u20ac130 million AI supercomputer",
+      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-dd70f7f9eef7bc2c",
+      "lane": "compute",
+      "matched_terms": [
+        "gpu"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "analysis.launch_tracker",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-16T11:14:37+00:00",
+      "review_status": "unreviewed",
+      "source_class": "official_product",
+      "source_id": "github-dstack",
+      "source_name": "dstack releases",
+      "title": "0.22.12",
+      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.12"
     },
     {
       "authority": "primary",
@@ -187,29 +279,6 @@
       "source_name": "SF Compute news",
       "title": "Introducing standing orders on SF Compute",
       "url": "https://sfcompute.com/news/standing-orders"
-    },
-    {
-      "authority": "secondary",
-      "candidate_id": "atlas-c9823e867b3580f6",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "corroborate",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-14T17:16:53+00:00",
-      "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "Space compute for who?",
-      "url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/"
     },
     {
       "authority": "primary",
@@ -282,30 +351,6 @@
       "url": "https://sfcompute.com/news/customer-resale-case-study"
     },
     {
-      "authority": "research",
-      "candidate_id": "atlas-108e271749f07112",
-      "lane": "ai",
-      "matched_terms": [
-        "inference",
-        "agent",
-        "retrieval"
-      ],
-      "promotion_policy": "corroborate",
-      "proposed_targets": [
-        "entries",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "review_status": "unreviewed",
-      "source_class": "research_index",
-      "source_id": "openalex-ai",
-      "source_name": "OpenAlex: AI systems research",
-      "title": "Self-Adaptive Multi-Tenant Inference Mesh with Identity-Aware Retrieval and Agentic Observability",
-      "url": "https://doi.org/10.71238/snnst.v3i02.269"
-    },
-    {
       "authority": "primary",
       "candidate_id": "atlas-4490d0a3ecc7951a",
       "lane": "compute",
@@ -350,107 +395,14 @@
       "source_name": "SF Compute news",
       "title": "How do you make a compute future?",
       "url": "https://sfcompute.com/news/how-do-you-make-a-compute-future"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-53e046a818edab46",
-      "lane": "finance",
-      "matched_terms": [
-        "event contract"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-04T15:07:03+00:00",
-      "review_status": "unreviewed",
-      "source_class": "regulator",
-      "source_id": "cftc-press-releases",
-      "source_name": "Commodity Futures Trading Commission",
-      "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
-      "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-c73ba93f29edc4a4",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu",
-        "compute",
-        "blackwell"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-03T22:07:58+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "github-dstack",
-      "source_name": "dstack releases",
-      "title": "0.22.10",
-      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.10"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-7c457ff577bec10a",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-02T00:18:01+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "The Future of AI Training: Are GPUs Enough?",
-      "url": "https://www.runpod.io/blog/future-of-ai-training-gpu"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-354ddf5f31beb014",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-01T16:38:46+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "Runpod Hybrid Cloud: All your AI compute on one control plane",
-      "url": "https://www.runpod.io/blog/runpod-hybrid-cloud"
     }
   ],
-  "generated_at": "2026-12-15T10:48:24.998570+00:00",
+  "generated_at": "2026-12-21T21:39:58.240783+00:00",
   "publication_rule": "Collectors create evidence candidates only. Public atlas claims require review and a separate commit.",
   "schema_version": 1,
   "source_runs": [
     {
-      "candidate_count": 3,
+      "candidate_count": 2,
       "source_id": "openalex-ai",
       "status": "ok"
     },
@@ -465,7 +417,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 0,
       "source_id": "cftc-press-releases",
       "status": "ok"
     },
@@ -495,7 +447,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 4,
+      "candidate_count": 2,
       "source_id": "runpod-blog",
       "status": "ok"
     },
@@ -505,7 +457,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 3,
       "source_id": "dcd-news",
       "status": "ok"
     },
@@ -530,12 +482,12 @@
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 0,
       "source_id": "watch-aws-capacity-blocks",
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "watch-azure-reservation-exchange",
       "status": "ok"
     },

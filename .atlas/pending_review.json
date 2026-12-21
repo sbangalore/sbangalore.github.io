@@ -73,5 +73,99 @@
       "source_url": "https://covariant.ai",
       "source_quote": "©2026 Covariant. All rights reserved."
     }
+  },
+  {
+    "key": "recheck:ai:world-labs",
+    "queued_at": "2026-12-21",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "add_deal",
+      "map": "ai",
+      "deal": {
+        "date": "2026-11-16",
+        "kind": "acquisition",
+        "target": "World Labs",
+        "counterparty": "AMD",
+        "amount": "",
+        "valuation": "",
+        "status": "closed",
+        "startup": true,
+        "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+        "provenance": "Read",
+        "entity": "world-labs"
+      }
+    },
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+      "source_quote": "AMD (NASDAQ: AMD) today announced the completion of its acquisition of World Labs, expanding its capabilities across the AI stack with a world-class model team."
+    }
+  },
+  {
+    "key": "recheck:ai:xai",
+    "queued_at": "2026-12-21",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "xai",
+      "fields": {
+        "status": "acquired",
+        "name": "SpaceX Super Intelligence",
+        "url": "https://spacexsi.com",
+        "note": "SpaceX acquired xAI on Feb 2, 2026; the lab now runs as SpaceX Super Intelligence at spacexsi.com, and x.ai points there, where it still builds Grok models and the Grok API."
+      },
+      "source": {
+        "title": "xAI joins SpaceX | SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/xai-joins-spacex",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://spacexsi.com/news/xai-joins-spacex",
+      "source_quote": "SpaceX announced today that it has acquired xAI."
+    }
+  },
+  {
+    "key": "recheck:ai:hugging-face",
+    "queued_at": "2026-12-21",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "hugging-face",
+      "note": "Hugging Face is still operating under its own name at https://huggingface.co. I fetched the homepage, the blog and the company page on 2026-12-21. They show the hub, Inference Providers, Inference Endpoints and Enterprise plans all live, and a December 2026 blog post. None of these pages says the company was acquired, renamed or shut down. One search result, the third-party comps site multiples.vc/private-comps/hugging-face, claims NVIDIA agreed to buy Hugging Face for about $12.9–13B on 3 September 2026. I could not confirm this from a primary source. My search limit ran out before I could look for NVIDIA or Hugging Face press releases. A fetch of the NVIDIA newsroom index returned no readable content, and the Hugging Face pages I opened mention no acquisition. A human should check NVIDIA's newsroom and investor filings and Hugging Face's own announcements. If a deal is confirmed and has closed, set status to acquired with a note naming NVIDIA, the date and the price. Do not add it as a deal: 3 September 2026 is more than 60 days before today. If no primary source confirms it, keep the entry as active."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://huggingface.co",
+      "source_quote": "The platform where the machine learning community collaborates on models, datasets, and applications."
+    }
+  },
+  {
+    "key": "recheck:ai:llama-cpp",
+    "queued_at": "2026-12-21",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "llama-cpp",
+      "note": "llama.cpp is still active under the same name and URL. The GitHub repo github.com/ggml-org/llama.cpp is public and maintained, with about 11.9k commits and 132k stars, and it now links to llama.app. In February 2026, about 10 months ago, ggml.ai, the company behind llama.cpp, joined Hugging Face. Hugging Face says the project stays 100% open-source and community-driven, and that Georgi Gerganov's team keeps full technical autonomy. A human should decide between two options: (a) keep the status 'active' and add the proposed note, since the open-source project was not acquired and is still independently governed, or (b) mark it 'acquired' by Hugging Face, since the company that maintains it was absorbed. Option (a) seems more accurate. This is too old to log as a new deal under the 60-day rule. The project is not renamed or shut down, and its URL has not moved."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://huggingface.co/blog/ggml-joins-hf",
+      "source_quote": "We are super happy to announce that GGML, creators of Llama.cpp, are joining HF in order to keep future AI open."
+    }
   }
 ]
