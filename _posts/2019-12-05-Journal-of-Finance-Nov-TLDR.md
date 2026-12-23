@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "November reading from the Journal of Finance"
+description: "Notes on over-the-counter market frictions and changes in yield spreads."
 published: true
 tags:
   - journal-of-finance

@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "Three skills for research assistants and quants"
+description: "How to develop attention to detail, communication skills and technical strength in quantitative research."
 published: true
 tags:
   - finance

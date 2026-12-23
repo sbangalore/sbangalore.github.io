@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "Unix and Vim cheat sheet"
+description: "A reference for everyday Unix commands and editing files with Vim."
 published: true
 tags:
   - technology

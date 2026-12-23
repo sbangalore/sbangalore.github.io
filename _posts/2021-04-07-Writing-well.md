@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "On Writing Well"
+description: "My review of William Zinsser’s book, with notes on simplicity, style and when to apply the principles."
 published: true
 ---
 I first read _On Writing Well_ as part of a university course on business writing. I enjoyed it so much that I continue to read it on an annual basis. It's a breath of fresh air and inspires me to write with simplicity and style.

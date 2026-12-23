@@ -1,0 +1,9 @@
+{% if jekyll.environment == 'production' %}
+<details id="analytics-preferences" class="shell" style="padding:1rem 0;text-align:center">
+  <summary style="cursor:pointer;text-decoration:underline;padding:.75rem">Analytics settings</summary>
+  <p>Allow Google Analytics and Cloudflare to measure visits to these pages.</p>
+  <p role="status"></p>
+  <button type="button" style="padding:.75rem" data-choice="denied">Keep analytics off</button>
+  <button type="button" style="padding:.75rem" data-choice="granted">Allow analytics</button>
+</details>
+{% endif %}

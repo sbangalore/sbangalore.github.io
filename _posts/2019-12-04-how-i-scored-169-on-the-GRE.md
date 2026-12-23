@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "How I scored 169 on the GRE"
+description: "The study tools, preparation plan and test-day habits I used for the GRE."
 published: true
 tags:
   - generalized-tests

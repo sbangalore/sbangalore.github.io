@@ -28,7 +28,7 @@
 {% assign social_title = page.seo_title | default: page.title | default: site.name %}
 <meta property="og:title" content="{{ social_title | escape }}" />
 <meta name="twitter:title" content="{{ social_title | escape }}" />
-{% if page.url == '/' or page.url == '/about/' %}
+{% if page.url != '/404.html' %}
 {% assign portrait = site.profile_portrait | absolute_url %}
 <meta property="og:image" content="{{ portrait | escape }}" />
 <meta property="og:image:alt" content="{{ site.name | escape }}" />

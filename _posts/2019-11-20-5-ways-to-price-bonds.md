@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "Five ways to price bonds"
+description: "A brief overview of five approaches to valuing bonds, starting with the Merton model."
 published: true
 tags:
   - finance

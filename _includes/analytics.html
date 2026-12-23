@@ -1,18 +1,50 @@
-{% if jekyll.environment == 'production' and site.google_analytics %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', '{{ site.google_analytics }}', { allow_google_signals: false });
-
-  document.addEventListener('click', (event) => {
-    const link = event.target.closest?.('a[href^="mailto:"]');
-    if (link) gtag('event', 'contact_click', { contact_method: 'email' });
-  });
-</script>
-{% endif %}
-
 {% if jekyll.environment == 'production' %}
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"790a76b8b4944dbc88241dd6bf4d01cf"}'></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const panel = document.getElementById('analytics-preferences');
+  const status = panel.querySelector('[role=status]');
+  const blocked = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  const key = 'portfolio.analytics';
+  let allowed = false;
+  try { allowed = !blocked && localStorage.getItem(key) === 'granted'; } catch {}
+  status.textContent = blocked ? 'Disabled by your browser privacy settings.' : allowed ? 'Analytics on.' : 'Analytics off.';
+  panel.querySelector('[data-choice=granted]').disabled = blocked;
+  for (const button of panel.querySelectorAll('button')) {
+    button.addEventListener('click', () => {
+      const grant = !blocked && button.dataset.choice === 'granted';
+      try { localStorage.setItem(key, grant ? 'granted' : 'denied'); }
+      catch { status.textContent = 'Could not save your preference.'; return; }
+      if (!grant) location.reload();
+      else status.textContent = 'Analytics will start on the next page.';
+    });
+  }
+  window.addEventListener('storage', event => {
+    if (allowed && (!event.key || event.key === key) && event.newValue !== 'granted') location.reload();
+  });
+  if (!allowed) return;
+  {% if site.google_analytics %}
+  const id = {{ site.google_analytics | jsonify }};
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', id, { page_location: location.origin + location.pathname, page_referrer: '', allow_google_signals: false, allow_ad_personalization_signals: false });
+  document.addEventListener('click', event => {
+    if (event.target.closest?.('a[href^="mailto:"]')) gtag('event', 'contact_click', { contact_method: 'email' });
+  });
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.referrerPolicy = 'no-referrer';
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+  document.head.appendChild(tag);
+  {% endif %}
+  if (!location.search && !location.hash && !document.referrer) {
+    const cf = document.createElement('script');
+    cf.type = 'module';
+    cf.referrerPolicy = 'no-referrer';
+    cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    cf.dataset.cfBeacon = '{"token":"790a76b8b4944dbc88241dd6bf4d01cf"}';
+    document.head.appendChild(cf);
+  }
+}, { once: true });
+</script>
 {% endif %}

@@ -35,9 +35,9 @@ published: true
 
   <div class="prose">
     {% include toc.html html=content %}
-    {{ content }}
+    {{ content | replace: '<h5', '<h6' | replace: '</h5>', '</h6>' | replace: '<h4', '<h5' | replace: '</h4>', '</h5>' | replace: '<h3', '<h4' | replace: '</h3>', '</h4>' | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
   </div>
 
   <p style="margin-top: var(--space-6)"><a class="more-link" href="{{ site.baseurl }}/writing/#archive">← Writing archive</a></p>
-  {% include disqus.html %}
+  {% if page.comments == true %}{% include disqus.html %}{% endif %}
 </article>
