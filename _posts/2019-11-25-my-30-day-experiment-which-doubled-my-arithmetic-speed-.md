@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "How I doubled my arithmetic speed in 30 days"
+description: "A month of mental math practice, with daily results and tips for improving speed and accuracy."
 published: true
 tags:
   - quantitative-methods

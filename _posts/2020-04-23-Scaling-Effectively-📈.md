@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "Scaling effectively"
+description: "A worked example of scaling a social network as its user base grows."
 published: true
 ---
 How to deal with lots of users 💥 (lucky you!)

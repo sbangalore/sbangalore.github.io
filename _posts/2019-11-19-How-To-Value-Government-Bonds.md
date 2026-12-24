@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "How to value government bonds"
+description: "An introduction to the factors that drive government bond valuation."
 published: true
 tags:
   - fixed-income

@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "How to evaluate your results"
+description: "A practical introduction to predictions, outcomes and ROC curves."
 published: true
 tags:
   - quantitative-methods

@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "Git cheat sheet"
+description: "A quick guide to Git commands for collaborating on a shared codebase."
 published: true
 tags:
   - technology

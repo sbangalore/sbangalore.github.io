@@ -1,4 +1,8 @@
 ---
+layout: post
+comments: false
+title: "The résumé I used for Goldman Sachs and Amazon"
+description: "The résumé format I used when applying for roles at Goldman Sachs and Amazon."
 published: true
 ---
 Here's the resume format I used to get offers at Goldman, Amazon, and more

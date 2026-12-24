@@ -711,3 +711,7 @@ a.card:hover {
     animation-duration: 0.01ms !important;
   }
 }
+
+.prose { overflow-wrap: anywhere; }
+.prose img { max-width: 100%; height: auto; }
+.prose pre { overflow-x: auto; }
