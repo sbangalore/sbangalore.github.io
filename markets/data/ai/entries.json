@@ -3072,7 +3072,7 @@
   {
     "id": "arize-phoenix",
     "name": "Arize Phoenix",
-    "url": "https://phoenix.arize.com",
+    "url": "https://arize.com/phoenix/",
     "blurb": "Open-source observability and eval platform for LLM traces, retrieval analysis, experiments, and monitoring.",
     "segment": "eval_observability",
     "layers": [
@@ -3092,14 +3092,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "observability",
       "tracing",
       "evals"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] Dynatrace has completed its acquisition of Arize, which makes Phoenix; Phoenix is still offered as an open-source project.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Dynatrace completes acquisition of Arize to advance full-lifecycle AI observability",
+        "url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "braintrust",
@@ -4413,8 +4423,8 @@
   },
   {
     "id": "xai",
-    "name": "xAI",
-    "url": "https://x.ai",
+    "name": "SpaceX Super Intelligence",
+    "url": "https://spacexsi.com",
     "blurb": "Frontier model lab behind Grok, with API access across reasoning, code, voice, image, and video capabilities.",
     "segment": "model_labs",
     "layers": [
@@ -4442,12 +4452,22 @@
     ],
     "cost_tier": "paid",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "grok",
       "frontier models",
       "multimodal"
+    ],
+    "notes": "[2026-12-21] Formerly xAI. SpaceX acquired xAI on Feb 2, 2026; the lab now runs as SpaceX Super Intelligence at spacexsi.com, and x.ai points there, where it still builds Grok models and the Grok API.",
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "xAI joins SpaceX | SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/xai-joins-spacex",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
