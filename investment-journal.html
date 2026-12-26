@@ -1,0 +1,151 @@
+---
+layout: default
+title: Investment journal
+description: Sean Bangalore revisits past calls on the yen, France, Maple Leaf Foods and US tech. Compare stocks and income funds against SPY and QQQ.
+permalink: /writing/investment-journal/
+---
+<style>
+.ij{max-width:900px;margin:0 auto 64px;font-variant-numeric:tabular-nums}
+.ij a{color:var(--accent-strong);text-underline-offset:.2em}
+.ij .eyebrow,.ij .links,.ij summary,.ij .notes,.ij .iview{font-size:.9rem}
+.ij .eyebrow,.ij .stamp{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.03em;color:var(--patina);font-weight:600}
+.ij .eyebrow{display:block;margin-bottom:16px}.ij .eyebrow a{color:inherit}
+.ij .jump{display:flex;flex-wrap:wrap;gap:9px 22px;margin-top:24px;font-size:.95rem}
+.ij .jump a{font-weight:600}
+.ij section{padding:32px 0;border-top:1px solid var(--rule);scroll-margin-top:20px}
+.ij p{max-width:70ch;margin:12px 0 16px}.ij .lede{max-width:57ch}
+.ij h2{line-height:1.16;margin:10px 0 16px;letter-spacing:-.025em;font-size:clamp(1.55rem,4vw,2.05rem);text-wrap:balance}
+.ij h3{line-height:1.25;margin:22px 0 8px;font-size:1.16rem}
+.ij .links,.ij .notes{color:var(--text-soft);line-height:1.6}.ij .links{margin-top:18px}
+.ij .panel{background:var(--surface);border:1px solid var(--rule);border-radius:14px;margin:24px 0;padding:clamp(12px,3vw,26px)}
+.ij .iview{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;font-weight:600}
+.ij .years[hidden]{display:none}.ij .years{display:flex;gap:3px;padding:3px;background:var(--bg-quiet);border-radius:9px}
+.ij button{font:inherit;border:0;border-radius:7px;background:transparent;color:inherit;cursor:pointer;padding:9px 12px}
+.ij button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.ij #readout{margin:18px 0 14px;font-size:1.08rem;font-weight:600;max-width:100%;line-height:1.45}
+.ij table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.28;table-layout:fixed}
+.ij th,.ij td{padding:10px 3px;text-align:right;border-bottom:1px solid var(--rule)}
+.ij th:first-child{text-align:left;width:30%}.ij th:nth-child(3){width:15%}.ij th:last-child{width:15%}
+.ij th small{display:block;font-size:.78rem;color:var(--text-soft);font-weight:400;margin-top:3px}
+.ij thead th{font-size:.76rem;color:var(--text-soft);font-weight:500}
+.ij .value{font-weight:600}.ij .gap{color:var(--text-soft)}
+.ij .plot{position:relative;background:linear-gradient(to right,transparent calc(32% - .5px),var(--rule-strong) calc(32% - .5px),var(--rule-strong) calc(32% + .5px),transparent calc(32% + .5px))}
+.ij .plot span{position:absolute;top:calc(50% - 5px);height:10px;border-radius:2px;background:var(--patina)}
+.ij .bench span{background:var(--accent)}.ij .basket span{background:var(--text)}.ij .plot span.neg{background:var(--danger)}
+.ij .income span:not(.neg){opacity:.78}
+.ij .bench th,.ij .bench .value{color:var(--accent-strong)}
+.ij summary{color:var(--accent-strong);font-weight:600;cursor:pointer;padding:10px 0}
+.ij details p{font-size:.96rem;color:var(--text-soft)}
+.ij .panel .notes{margin-bottom:0}
+.ij .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-block:1px solid var(--rule);padding:18px 0;margin:20px 0}
+.ij .kv dt{font-size:.82rem;color:var(--text-soft)}.ij .kv dd{margin:3px 0;color:var(--patina);font-size:clamp(1.12rem,4vw,1.7rem);font-weight:600}
+@media(max-width:600px){.ij .panel{margin-inline:-6px}.ij table{font-size:.80rem}.ij th small{font-size:.71rem}.ij th:first-child{width:33%}.ij th:nth-child(3){width:22%}.ij th:last-child{width:18%}.ij .years{width:100%}.ij button{flex:1;padding:10px 3px}.ij .kv{gap:7px}.ij .kv dt{font-size:.75rem}.ij .iview{font-size:.84rem}}
+@media print{.ij .jump,.ij .years{display:none}.ij tr,.ij .kv{break-inside:avoid}}
+</style>
+<div class="ij">
+<header class="page-head">
+<span class="eyebrow"><a href="/writing/">WRITING</a> &nbsp;/&nbsp; 2014–2026</span>
+<h1>Investment journal</h1>
+<p class="lede">I went back through my old research to see what I got right, what I got wrong and how often I got the right answer for the wrong reason.</p>
+<nav class="jump" aria-label="Journal entries"><a href="#stocks">Stocks &amp; funds</a><a href="#maple">Maple Leaf Foods</a><a href="#france">France &amp; the ruble</a><a href="#japan">The yen</a><a href="#method">Method</a></nav>
+</header>
+<section id="stocks">
+<div class="stamp">DEC 23, 2021 &nbsp; / &nbsp; US EQUITIES</div>
+<h2>I was bullish on large tech companies. Walmart beat all 4.</h2>
+<p>In <a href="/Investments-2021/">Investments 2021</a> I put Amazon, Facebook, Google, Microsoft and Walmart in the same valuation table. I thought the large tech companies were undervalued. I didn’t specify weights or what I meant by “the next few years.”</p>
+<p>So I tried putting the same amount into each of the 4 tech stocks and leaving it alone. By the end of 2022 I’d have lost 45.1%. It took until the end of 2024 for that group to finish a calendar year ahead of both indices in cumulative returns.</p>
+<div class="panel">
+<div class="iview"><span>Cumulative return from Dec 31, 2021</span><div class="years" role="group" aria-label="End of calendar year" hidden><button type="button" aria-pressed="false">2022</button><button type="button" aria-pressed="false">2023</button><button type="button" aria-pressed="false">2024</button><button type="button" aria-pressed="true">2025</button></div></div>
+<p id="readout" aria-live="polite">Through 2025 the 4 stocks gained 75.8%, compared with 51.8% for SPY and 58.3% for QQQ.</p>
+<table aria-label="Hypothetical total returns including reinvested distributions"><thead><tr><th scope="col">Investment</th><th scope="col" style="text-align:center">Gain / loss</th><th scope="col" id="period">To 2025</th><th scope="col">vs. SPY<br>pts</th></tr></thead><tbody>
+<tr class="basket" data-values="-45.1325,1.9106647499999991,41.75632047924999,75.80361485907311"><th scope="row">4 tech stocks<small>Equal starting weights</small></th><td class="plot"><span style="left:32%;width:34.456188572305955%"></span></td><td class="value">+75.8%</td><td class="gap">NaN</td></tr>
+<tr class="stock" data-values="-49.62,-8.872656000000001,31.578772001599997,38.43402602288337"><th scope="row">AMZN<small>Amazon</small></th><td class="plot"><span style="left:32%;width:17.470011828583353%"></span></td><td class="value">+38.4%</td><td class="gap">NaN</td></tr>
+<tr class="stock" data-values="-64.22,5.239714000000006,74.75054509699999,97.62539145019728"><th scope="row">META<small>Meta · formerly FB</small></th><td class="plot"><span style="left:32%;width:44.37517793190786%"></span></td><td class="value">+97.6%</td><td class="gap">NaN</td></tr>
+<tr class="stock" data-values="-38.67,-2.589561000000018,32.108037371799966,118.53311542043147"><th scope="row">GOOG<small>Alphabet · Class C</small></th><td class="plot"><span style="left:32%;width:53.87868882746885%"></span></td><td class="value">+118.5%</td><td class="gap">NaN</td></tr>
+<tr class="stock" data-values="-28.02,13.865162000000009,28.587927446600013,48.62192654278028"><th scope="row">MSFT<small>Microsoft</small></th><td class="plot"><span style="left:32%;width:22.100875701263764%"></span></td><td class="value">+48.6%</td><td class="gap">NaN</td></tr>
+<tr class="stock" data-values="-0.46000000000000485,12.360751999999998,95.49647240479999,143.37355849673548"><th scope="row">WMT<small>Walmart</small></th><td class="plot"><span style="left:32%;width:65.16979931669795%"></span></td><td class="value">+143.4%</td><td class="gap">NaN</td></tr>
+<tr class="bench" data-values="-18.179999999999996,3.2404760000000143,28.937030476400018,51.784672276818114"><th scope="row">SPY<small>S&P 500</small></th><td class="plot"><span style="left:32%;width:23.538487398553688%"></span></td><td class="value">+51.8%</td><td class="gap">NaN</td></tr>
+<tr class="bench" data-values="-32.58,4.40661200000001,31.113823349600022,58.34616445931196"><th scope="row">QQQ<small>Nasdaq-100</small></th><td class="plot"><span style="left:32%;width:26.5209838451418%"></span></td><td class="value">+58.3%</td><td class="gap">NaN</td></tr>
+<tr class="income" data-values="-19.069999999999997,-0.642239,18.583487753500005,29.588035417024816"><th scope="row">QYLD<small>Nasdaq-100 covered call</small></th><td class="plot"><span style="left:32%;width:13.449107007738553%"></span></td><td class="value">+29.6%</td><td class="gap">NaN</td></tr>
+<tr class="income" data-values="-13.039999999999996,-12.805208,-3.9723755704000108,1.4531852098723874"><th scope="row">RYLD<small>Russell 2000 covered call</small></th><td class="plot"><span style="left:32%;width:0.6605387317601761%"></span></td><td class="value">+1.5%</td><td class="gap">NaN</td></tr>
+<tr class="income" data-values="-12.050000000000004,-2.287550000000005,16.756606504999993,26.12048634670099"><th scope="row">XYLD<small>S&P 500 covered call</small></th><td class="plot"><span style="left:32%;width:11.872948339409541%"></span></td><td class="value">+26.1%</td><td class="gap">NaN</td></tr>
+<tr class="income" data-values="-28.35000000000001,-6.167160000000004,18.21061183199999,34.961055528594386"><th scope="row">NUSI<small>Now QQQH</small></th><td class="plot"><span style="left:32%;width:15.89138887663381%"></span></td><td class="value">+35.0%</td><td class="gap">NaN</td></tr>
+<tr class="income" data-values="-3.490000000000004,5.996932999999993,19.320747478099975,28.97379594907825"><th scope="row">JEPI<small>Equity premium income</small></th><td class="plot"><span style="left:32%;width:13.169907249581023%"></span></td><td class="value">+29.0%</td><td class="gap">NaN</td></tr>
+</tbody></table>
+<p class="notes">USD total returns with distributions reinvested. Black or white shows the equal-weight example, blue marks the benchmarks and red shows losses. The final column is the difference in percentage points. The 5 funds at the bottom were income ideas.</p>
+</div>
+<h3>What I missed about Walmart</h3>
+<p>Walmart traded at 10.5× EV/EBITDA in my table. Amazon was at 29.8×. I spent more time thinking about whether the tech companies were cheap than what Walmart would have to do to justify 10.5×. I’d want to answer both questions before doing that comparison again.</p>
+<p>By the end of 2025, Alphabet and Meta had beaten SPY. Amazon and Microsoft hadn’t. I’d have done better owning the 4 together than buying SPY, but being bullish on the industry didn’t tell me which companies to buy.</p>
+<h3>What happened to the income funds?</h3>
+<p>I was looking at distributions. When I went back to the table, I’d put the same figure down for QYLD’s price return and total return even though it paid distributions. That was an error. Reinvesting every payment, none of the 5 beat SPY over the next 4 calendar years. JEPI did lose considerably less in 2022. I’d compare the income I needed and the downside I could tolerate separately.</p>
+<details><summary>Data, tickers and assumptions</summary>
+<p>The original post went up on December 23. I use the last close of 2021 to start the first full calendar year, and show every complete year through 2025. For each security I compound published annual returns rounded to 2 decimals, then average the 4 cumulative tech returns. No rebalancing, fees for trading, taxes or new contributions. Small differences from daily calculations are possible. SPY tracks the S&amp;P 500 and QQQ tracks the Nasdaq-100. The comparisons do not adjust for risk.</p>
+<p>Facebook became Meta (META). <a href="https://neosfunds.com/QQQH/">NEOS reports the predecessor history</a> for NUSI under QQQH. Total Real Returns provides the annual figures for <a href="https://totalrealreturns.com/n/AMZN,META,GOOG,MSFT,WMT,SPY">stocks and SPY</a>, <a href="https://totalrealreturns.com/n/QQQ">QQQ</a>, <a href="https://totalrealreturns.com/n/QYLD">QYLD</a>, <a href="https://totalrealreturns.com/n/RYLD">RYLD</a>, <a href="https://totalrealreturns.com/n/XYLD">XYLD</a>, <a href="https://totalrealreturns.com/n/QQQH">QQQH</a> and <a href="https://totalrealreturns.com/n/JEPI">JEPI</a>.</p>
+<p>The savings and portfolio return targets in the original were personal goals. The table cannot tell you if I met them. I count no security as a forecast solely because it appeared in a screenshot.</p></details>
+</section>
+<section id="maple">
+<div class="stamp">2018 &nbsp; / &nbsp; MAPLE LEAF FOODS · TSX MFI</div>
+<h2>I thought a 12% margin was conservative.</h2>
+<p>In <i>29% Upside in Maple Leaf Foods</i>, I valued the shares at C$40.16, with a range of C$26.90 to C$45.40. Management was targeting a 14–16% EBITDA margin. I used 12% over 5 years, up from about 9%.</p>
+<dl class="kv"><div><dt>Target price</dt><dd>C$40.16</dd></div><div><dt>2019 high</dt><dd>C$35.82</dd></div><div><dt>2020 low</dt><dd>C$17.04</dd></div></dl>
+<p>The target missed over the 2019–20 period I’d highlighted for operating improvements. Even the highest price in 2019 fell 10.8% short of my target. The stock traded below my low case in 2019 and again in 2020. The annual highs in 2021 and 2022 were C$31.77 and C$32.60.</p>
+<h3>Which assumption was wrong?</h3>
+<p>Maple Leaf completed the <a href="https://www.mapleleaffoods.com/news/maple-leaf-foods-closes-acquisition-of-cericola-farms/">purchase of 2 poultry plants</a>. In 2020, the meat business actually earned a 12.4% adjusted EBITDA margin. But plant protein lost C$111.4M in adjusted EBITDA and the company as a whole earned 9.2%. By 2023 plant protein sales were down 13.2% year over year and the consolidated margin was 8.8%.</p>
+<p>In other words, the 5-year result came in 3.2 percentage points below my model. I’d given the new businesses credit for growth without doing enough work on how much it would cost to get there. I’d model those businesses separately now.</p>
+<p class="links">My original note didn’t specify a sell-by date. These are trading ranges and fiscal-year margins. The valuation range was a set of scenarios. The low case offered no price floor.</p>
+<details><summary>Company filings and price history</summary><p>TSX high and low prices in the company’s annual information forms for <a href="https://www.mapleleaffoods.com/wp-content/uploads/2019/04/Maple-Leaf-Foods-2019-Annual-Information-Form.pdf#page=23">2018</a>, <a href="https://www.mapleleaffoods.com/wp-content/uploads/sites/6/2020/05/Maple-Leaf-Foods-2020-Annual-Information-Form.pdf#page=19">2019</a>, <a href="https://www.mapleleaffoods.com/wp-content/uploads/sites/6/2025/03/Maple-Leaf-Foods-2021-Annual-Information-Form.pdf#page=26">2020</a>, <a href="https://www.mapleleaffoods.com/wp-content/uploads/sites/6/2022/02/Maple-Leaf-Foods-2022-Annual-Information-Form.pdf#page=28">2021</a> and <a href="https://www.mapleleaffoods.com/wp-content/uploads/sites/6/2023/03/Maple-Leaf-Foods-2023-Annual-Information-Form-c.pdf#page=27">2022</a>. For 2018 I used September through December only. The highest quote in that window was C$33.61. The comparison uses contemporaneous nominal prices and excludes dividends. I used consolidated adjusted EBITDA margin from the <a href="https://www.mapleleaffoods.com/news/maple-leaf-reports-fourth-quarter-and-full-year-2020-results/">2020 results</a> and <a href="https://www.mapleleaffoods.com/news/maple-leaf-foods-reports-fourth-quarter-2023-financial-results/">2023 results</a> as the closest reported measure.</p></details>
+</section>
+<section id="france">
+<div class="stamp">APR 23, 2017 &nbsp; / &nbsp; FRENCH ELECTION</div>
+<h2>I picked Fillon to win. He finished 3rd.</h2>
+<p>I used Python and Twitter activity to try to predict the <a href="https://seekingalpha.com/article/4064379-how-to-make-money-from-the-sixth-republic-french-candidate-analysis-2017">French presidential election</a>. I expected Macron and Fillon in the runoff. I even worked through how Le Pen’s voters might split between them.</p>
+<dl class="kv"><div><dt>Macron</dt><dd>24.01%</dd></div><div><dt>Le Pen</dt><dd>21.30%</dd></div><div><dt>Fillon</dt><dd>20.01%</dd></div></dl>
+<p>Le Pen finished 465,496 votes ahead of Fillon. Macron won the runoff with 66.10%. I’d noticed that Fillon supporters were more active. In hindsight I should have checked whether I was seeing more supporters or just more tweets from the same people.</p>
+<h3>What about the ruble?</h3>
+<p>I expected a stronger ruble on the prospect of a Fillon win. USD/RUB fell from 56.462 on Friday, April 21, to 55.815 on Monday, April 24. The ruble gained about 1.2% in dollar terms over that weekend. By May 8 it was worth 3.1% less than on April 21.</p>
+<p>The article appeared on Sunday. I use Friday’s rate to measure the weekend move. I couldn’t have traded at that rate after publication. The first move went my way even though the candidate I based the trade on was out of the race.</p>
+<p class="links">Sources · <a href="https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2017/FE.php">French Ministry of the Interior</a> · <a href="https://www.exchange-rates.org/exchange-rate-history/usd-rub-2017">USD/RUB daily rates</a>. I inverted the quote to calculate the change in the dollar value of a ruble.</p>
+</section>
+<section id="japan">
+<div class="stamp">NOV 19, 2014 &nbsp; / &nbsp; JAPANESE YEN</div>
+<h2>USD/JPY cleared 120. I got the timing of the policy wrong.</h2>
+<p>In <i>Twilight in the Land of the Rising Sun</i>, I expected the yen to strengthen initially, then weaken. My reference rate was 117.36 yen to the dollar. I thought USD/JPY would cross 120 in the short to medium term.</p>
+<dl class="kv"><div><dt>Article reference</dt><dd>117.36</dd></div><div><dt>Target</dt><dd>120.00</dd></div><div><dt>Dec 5 fixing</dt><dd>121.38</dd></div></dl>
+<p>The Fed’s noon series went from 117.70 on November 19 to 118.14 the next day. The initial strengthening didn’t show up in those observations. The first reading above 120 after the article came 16 days later.</p>
+<p>I expected more quantitative easing. The Bank of Japan had already expanded its program on October 31. It maintained the same pace in December. Abe had announced the tax delay on November 18, a day before my piece. His coalition did retain a two-thirds majority in December.</p>
+<p>I also made an arithmetic error. The difference between 117.36 and 120 was 2.64 yen. The move to 120 was 2.25%. At 50× exposure that would be about 112.5% of starting equity before costs, assuming the position survived. I wrote 132%. A 2% move the other way would exhaust the same equity in that simplified calculation.</p>
+<p class="links">Sources · <a href="https://seekingalpha.com/author/sudarshan-bangalore">Author archive</a> · <a href="https://fred.stlouisfed.org/data/DEXJPUS">Federal Reserve daily rates</a> · <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2014/k141031a.pdf">October decision</a> · <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2014/k141219a.pdf">December decision</a> · <a href="https://www.japantimes.co.jp/news/2014/11/18/national/politics-diplomacy/abe-to-dissolve-lower-house-on-friday-for-dec-14-election/">Tax announcement</a> · <a href="https://data.ipu.org/election-summary/HTML/2161_14.htm">Election result</a></p>
+</section>
+<section id="method">
+<div class="stamp">REVIEWED DEC 25, 2026</div>
+<h2>How I’m keeping score</h2>
+<p>I checked the forecasts in my old investment articles against public data. Where I left out a deadline or a benchmark I’ve identified the comparison I chose later. All returns here are hypothetical or historical market observations. They don’t describe my personal portfolio, a client account or an investment service.</p>
+<p>The <a href="/writing/#archive">2019–21 archive</a> also includes notes on bond pricing, research methods and papers I read. I excluded those from the scorecard because they don’t make dated investment calls. My 2026 work on <a href="/markets/research/why-gpus-are-difficult-to-financialize/">GPU contracts</a> and <a href="/markets/research/2026-10-19-market-structures.html">market design</a> proposes experiments. Those questions are still open.</p>
+<p>For future entries I want the forecast, a date to revisit it, the comparison I’d use and the evidence that would make me change my mind.</p>
+<a href="/writing/">← All writing</a>
+</section></div>
+<script>
+(function(){
+  const root=document.querySelector('.ij'),years=root.querySelector('.years'),buttons=Array.from(years.querySelectorAll('button')),rows=Array.from(root.querySelectorAll('tr[data-values]'));
+  const series=rows.map(row=>row.dataset.values.split(',').map(Number));
+  function signed(n){return (n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(1)}
+  function update(i){
+    buttons.forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
+    const values=series.map(a=>a[i]),year=2022+i;
+    rows.forEach((row,j)=>{
+      const n=values[j],bar=row.querySelector('.plot span');
+      bar.style.left=(32+Math.min(n,0)/2.2)+'%';
+      bar.style.width=Math.abs(n)/2.2+'%';
+      bar.classList.toggle('neg',n<0);
+      row.querySelector('.value').textContent=signed(n)+'%';
+      row.querySelector('.gap').textContent=signed(n-values[6]);
+    });
+    root.querySelector('#period').textContent='To '+year;
+    root.querySelector('#readout').textContent='Through '+year+' the 4 stocks returned '+signed(values[0])+'%, compared with '+signed(values[6])+'% for SPY and '+signed(values[7])+'% for QQQ.';
+  }
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>update(i)));
+  update(3);
+  years.hidden=false;
+})();
+</script>

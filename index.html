@@ -71,6 +71,11 @@ seo_title: Sean Bangalore | Baseten Engineering and GPU Pricing Research
     <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
   </div>
   <ul class="link-list">
+    <li>
+      <span class="meta">2014–2026</span>
+      <a href="{{ '/writing/investment-journal/' | relative_url }}">Investment journal</a>
+      <p>How my calls on the yen, the French election, Maple Leaf Foods and US tech played out.</p>
+    </li>
     {% for note in notes limit: 2 %}
     <li>
       <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
