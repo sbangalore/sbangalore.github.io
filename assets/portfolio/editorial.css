@@ -1,18 +1,177 @@
-.portfolio-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(24px, 5vw, 68px);
-  padding-block: clamp(40px, 6vw, 84px) var(--space-7);
+.research-home-intro {
+  padding-block: clamp(var(--space-6), 5.5vw, var(--space-8)) var(--space-6);
 }
 
-.portfolio-hero h1 {
+.research-home-intro h1 {
   font-size: clamp(2.5rem, 6vw, 4.333rem);
-  letter-spacing: -0.057em;
+  letter-spacing: -0.055em;
 }
 
-.portfolio-hero .lede {
-  font-size: clamp(1.0625rem, 1.8vw, 1.25rem);
+.research-home-intro .lede {
+  max-width: 62ch;
+  font-size: clamp(var(--type-body), 2vw, var(--type-lede));
+}
+
+.research-home-intro .button {
+  gap: var(--space-2);
+}
+
+.research-home-intro .lede a {
+  color: var(--text);
+  text-underline-offset: 0.16em;
+}
+
+.research-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(var(--space-5), 5vw, var(--space-8));
+  padding: clamp(var(--space-4), 3.2vw, var(--space-6));
+  border: 1px solid var(--rule-strong);
+  border-block-start: 3px solid var(--patina);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+}
+
+.research-lead h3 {
+  max-width: 20ch;
+  margin: 0;
+  font-size: clamp(var(--type-title), 3.75vw, 2.7rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.research-lead h3 a {
+  text-decoration: none;
+}
+
+.research-lead h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.research-lead__story > p:not(.kicker) {
+  max-width: 46ch;
+  margin-block: var(--space-3) var(--space-4);
+  color: var(--text-soft);
+}
+
+.research-figure {
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--surface-inset);
+}
+
+.research-figure figcaption > * {
+  display: block;
+}
+
+.research-figure figcaption span,
+.research-figure__note {
+  color: var(--text-soft);
+  font-size: var(--type-small);
+}
+
+.research-bars,
+.research-figure__axis {
+  color: var(--text);
+  font: 500 var(--type-caption) / 1.4 var(--font-mono);
+}
+
+.research-bars {
+  margin-block: var(--space-4) var(--space-2);
+}
+
+.research-bars > div {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block-end: var(--space-4);
+}
+
+.research-bars > div + div {
+  margin-block-start: var(--space-3);
+}
+
+.research-bars dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.research-bars__track {
+  position: absolute;
+  inset: auto 0 0;
+  display: block;
+  height: var(--space-2);
+  background: var(--rule);
+}
+
+.research-bars__track > span {
+  display: block;
+  height: 100%;
+  background: var(--text-soft);
+}
+
+.research-bars > div:last-child .research-bars__track > span {
+  background: var(--text);
+}
+
+.research-figure__axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.research-figure__note {
+  margin: var(--space-3) 0 0;
+  font-size: var(--type-caption);
+}
+
+.research-index {
+  margin-block-start: var(--space-4);
+}
+
+.research-index .kicker {
+  display: block;
+}
+
+.research-journal-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-5);
+}
+
+.research-journal-link h2,
+.research-journal-link p {
+  margin: 0;
+}
+
+.research-journal-link h2 {
+  font-size: var(--type-heading);
+  line-height: 1.2;
+}
+
+.research-journal-link p {
+  max-width: 65ch;
+  margin-block-start: var(--space-2);
+  color: var(--text-soft);
+}
+
+.portfolio-feature .market-trace {
+  margin-block-start: var(--space-5);
+}
+
+.home-bio__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
 }
 
 .button--primary {
@@ -147,6 +306,12 @@
 .portfolio-record .stat-row > div + div {
   border-inline-start: 1px solid var(--rule);
   padding-inline-start: var(--space-4);
+}
+
+.portfolio-record h3 {
+  margin: 0 0 var(--space-3);
+  color: var(--text-soft);
+  font-size: var(--type-small);
 }
 
 .portfolio-record dt {
@@ -819,14 +984,10 @@
 }
 
 @media (max-width: 760px) {
-  .portfolio-hero,
+  .research-lead,
   .atlas-preview,
   .about-editorial {
     grid-template-columns: 1fr;
-  }
-
-  .portfolio-hero {
-    padding-block: var(--space-6);
   }
 
   .atlas-preview__story {

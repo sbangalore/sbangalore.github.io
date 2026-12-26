@@ -1,5 +1,7 @@
 {% assign section = "" %}
-{% if page.url contains "/markets/" or page.url contains "/atlas/" %}{% assign section = "atlas" %}
+{% if page.url == "/writing/investment-journal/" %}{% assign section = "journal" %}
+{% elsif page.url contains "/markets/research/" %}{% assign section = "writing" %}
+{% elsif page.url contains "/markets/" or page.url contains "/atlas/" %}{% assign section = "atlas" %}
 {% elsif page.url contains "/writing/" or page.url contains "/series/" or page.layout == "post" %}{% assign section = "writing" %}
 {% elsif page.url contains "/companies/" %}{% assign section = "companies" %}
 {% elsif page.url contains "/engineering/" %}{% assign section = "engineering" %}
@@ -8,9 +10,10 @@
   <div class="site-header__inner">
     <a class="site-brand" href="{{ site.baseurl }}/">{{ site.name }}</a>
     <nav class="site-nav" aria-label="Site">
-      <a href="{{ site.baseurl }}/engineering/"{% if section == "engineering" or section == "companies" %} aria-current="true"{% endif %}>Work</a>
-      <a href="{{ site.baseurl }}/atlas/"{% if section == "atlas" %} aria-current="true"{% endif %}>Atlas</a>
-      <a href="{{ site.baseurl }}/writing/"{% if section == "writing" %} aria-current="true"{% endif %}>Writing</a>
+      <a href="{{ site.baseurl }}/writing/"{% if section == "writing" %} aria-current="true"{% endif %}>Research</a>
+      <a href="{{ site.baseurl }}/writing/investment-journal/"{% if section == "journal" %} aria-current="true"{% endif %}>Investment Journal</a>
+      <a href="{{ site.baseurl }}/atlas/"{% if section == "atlas" %} aria-current="true"{% endif %}>Infrastructure Atlas</a>
+      <a href="{{ site.baseurl }}/engineering/"{% if section == "engineering" or section == "companies" %} aria-current="true"{% endif %}>Engineering</a>
       <a href="{{ site.baseurl }}/about/"{% if section == "about" %} aria-current="true"{% endif %}>About</a>
     </nav>
     <button class="theme-toggle" type="button" data-theme-toggle>

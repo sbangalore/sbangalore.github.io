@@ -4,7 +4,7 @@
 <title>{% if page.seo_title %}{{ page.seo_title | escape }}{% else %}{% if page_title %}{{ page_title | escape }} - {% endif %}{{ site.name | escape }}{% endif %}</title>
 {% include meta.html %}
 {% include profile-schema.html %}
-<link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="{{ site.baseurl }}/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="{{ site.name | escape }} — Research" href="{{ '/research.xml' | relative_url }}" />
 {% unless site.publication_preview %}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
