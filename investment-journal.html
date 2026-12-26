@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Investment journal
+date: 2026-12-25
+summary: Revisiting my calls on the yen, the French election, Maple Leaf Foods and US tech against the original forecasts.
 description: Sean Bangalore revisits past calls on the yen, France, Maple Leaf Foods and US tech. Compare stocks and income funds against SPY and QQQ.
 permalink: /writing/investment-journal/
 ---
@@ -44,7 +46,7 @@ permalink: /writing/investment-journal/
 </style>
 <div class="ij">
 <header class="page-head">
-<span class="eyebrow"><a href="/writing/">WRITING</a> &nbsp;/&nbsp; 2014–2026</span>
+<span class="eyebrow"><a href="{{ '/writing/' | relative_url }}">RESEARCH</a> &nbsp;/&nbsp; 2014–2026</span>
 <h1>Investment journal</h1>
 <p class="lede">I went back through my old research to see what I got right, what I got wrong and how often I got the right answer for the wrong reason.</p>
 <nav class="jump" aria-label="Journal entries"><a href="#stocks">Stocks &amp; funds</a><a href="#maple">Maple Leaf Foods</a><a href="#france">France &amp; the ruble</a><a href="#japan">The yen</a><a href="#method">Method</a></nav>
@@ -58,19 +60,19 @@ permalink: /writing/investment-journal/
 <div class="iview"><span>Cumulative return from Dec 31, 2021</span><div class="years" role="group" aria-label="End of calendar year" hidden><button type="button" aria-pressed="false">2022</button><button type="button" aria-pressed="false">2023</button><button type="button" aria-pressed="false">2024</button><button type="button" aria-pressed="true">2025</button></div></div>
 <p id="readout" aria-live="polite">Through 2025 the 4 stocks gained 75.8%, compared with 51.8% for SPY and 58.3% for QQQ.</p>
 <table aria-label="Hypothetical total returns including reinvested distributions"><thead><tr><th scope="col">Investment</th><th scope="col" style="text-align:center">Gain / loss</th><th scope="col" id="period">To 2025</th><th scope="col">vs. SPY<br>pts</th></tr></thead><tbody>
-<tr class="basket" data-values="-45.1325,1.9106647499999991,41.75632047924999,75.80361485907311"><th scope="row">4 tech stocks<small>Equal starting weights</small></th><td class="plot"><span style="left:32%;width:34.456188572305955%"></span></td><td class="value">+75.8%</td><td class="gap">NaN</td></tr>
-<tr class="stock" data-values="-49.62,-8.872656000000001,31.578772001599997,38.43402602288337"><th scope="row">AMZN<small>Amazon</small></th><td class="plot"><span style="left:32%;width:17.470011828583353%"></span></td><td class="value">+38.4%</td><td class="gap">NaN</td></tr>
-<tr class="stock" data-values="-64.22,5.239714000000006,74.75054509699999,97.62539145019728"><th scope="row">META<small>Meta · formerly FB</small></th><td class="plot"><span style="left:32%;width:44.37517793190786%"></span></td><td class="value">+97.6%</td><td class="gap">NaN</td></tr>
-<tr class="stock" data-values="-38.67,-2.589561000000018,32.108037371799966,118.53311542043147"><th scope="row">GOOG<small>Alphabet · Class C</small></th><td class="plot"><span style="left:32%;width:53.87868882746885%"></span></td><td class="value">+118.5%</td><td class="gap">NaN</td></tr>
-<tr class="stock" data-values="-28.02,13.865162000000009,28.587927446600013,48.62192654278028"><th scope="row">MSFT<small>Microsoft</small></th><td class="plot"><span style="left:32%;width:22.100875701263764%"></span></td><td class="value">+48.6%</td><td class="gap">NaN</td></tr>
-<tr class="stock" data-values="-0.46000000000000485,12.360751999999998,95.49647240479999,143.37355849673548"><th scope="row">WMT<small>Walmart</small></th><td class="plot"><span style="left:32%;width:65.16979931669795%"></span></td><td class="value">+143.4%</td><td class="gap">NaN</td></tr>
-<tr class="bench" data-values="-18.179999999999996,3.2404760000000143,28.937030476400018,51.784672276818114"><th scope="row">SPY<small>S&P 500</small></th><td class="plot"><span style="left:32%;width:23.538487398553688%"></span></td><td class="value">+51.8%</td><td class="gap">NaN</td></tr>
-<tr class="bench" data-values="-32.58,4.40661200000001,31.113823349600022,58.34616445931196"><th scope="row">QQQ<small>Nasdaq-100</small></th><td class="plot"><span style="left:32%;width:26.5209838451418%"></span></td><td class="value">+58.3%</td><td class="gap">NaN</td></tr>
-<tr class="income" data-values="-19.069999999999997,-0.642239,18.583487753500005,29.588035417024816"><th scope="row">QYLD<small>Nasdaq-100 covered call</small></th><td class="plot"><span style="left:32%;width:13.449107007738553%"></span></td><td class="value">+29.6%</td><td class="gap">NaN</td></tr>
-<tr class="income" data-values="-13.039999999999996,-12.805208,-3.9723755704000108,1.4531852098723874"><th scope="row">RYLD<small>Russell 2000 covered call</small></th><td class="plot"><span style="left:32%;width:0.6605387317601761%"></span></td><td class="value">+1.5%</td><td class="gap">NaN</td></tr>
-<tr class="income" data-values="-12.050000000000004,-2.287550000000005,16.756606504999993,26.12048634670099"><th scope="row">XYLD<small>S&P 500 covered call</small></th><td class="plot"><span style="left:32%;width:11.872948339409541%"></span></td><td class="value">+26.1%</td><td class="gap">NaN</td></tr>
-<tr class="income" data-values="-28.35000000000001,-6.167160000000004,18.21061183199999,34.961055528594386"><th scope="row">NUSI<small>Now QQQH</small></th><td class="plot"><span style="left:32%;width:15.89138887663381%"></span></td><td class="value">+35.0%</td><td class="gap">NaN</td></tr>
-<tr class="income" data-values="-3.490000000000004,5.996932999999993,19.320747478099975,28.97379594907825"><th scope="row">JEPI<small>Equity premium income</small></th><td class="plot"><span style="left:32%;width:13.169907249581023%"></span></td><td class="value">+29.0%</td><td class="gap">NaN</td></tr>
+<tr class="basket" data-values="-45.1325,1.9106647499999991,41.75632047924999,75.80361485907311"><th scope="row">4 tech stocks<small>Equal starting weights</small></th><td class="plot"><span style="left:32%;width:34.456188572305955%"></span></td><td class="value">+75.8%</td><td class="gap">+24.0</td></tr>
+<tr class="stock" data-values="-49.62,-8.872656000000001,31.578772001599997,38.43402602288337"><th scope="row">AMZN<small>Amazon</small></th><td class="plot"><span style="left:32%;width:17.470011828583353%"></span></td><td class="value">+38.4%</td><td class="gap">−13.4</td></tr>
+<tr class="stock" data-values="-64.22,5.239714000000006,74.75054509699999,97.62539145019728"><th scope="row">META<small>Meta · formerly FB</small></th><td class="plot"><span style="left:32%;width:44.37517793190786%"></span></td><td class="value">+97.6%</td><td class="gap">+45.8</td></tr>
+<tr class="stock" data-values="-38.67,-2.589561000000018,32.108037371799966,118.53311542043147"><th scope="row">GOOG<small>Alphabet · Class C</small></th><td class="plot"><span style="left:32%;width:53.87868882746885%"></span></td><td class="value">+118.5%</td><td class="gap">+66.7</td></tr>
+<tr class="stock" data-values="-28.02,13.865162000000009,28.587927446600013,48.62192654278028"><th scope="row">MSFT<small>Microsoft</small></th><td class="plot"><span style="left:32%;width:22.100875701263764%"></span></td><td class="value">+48.6%</td><td class="gap">−3.2</td></tr>
+<tr class="stock" data-values="-0.46000000000000485,12.360751999999998,95.49647240479999,143.37355849673548"><th scope="row">WMT<small>Walmart</small></th><td class="plot"><span style="left:32%;width:65.16979931669795%"></span></td><td class="value">+143.4%</td><td class="gap">+91.6</td></tr>
+<tr class="bench" data-values="-18.179999999999996,3.2404760000000143,28.937030476400018,51.784672276818114"><th scope="row">SPY<small>S&P 500</small></th><td class="plot"><span style="left:32%;width:23.538487398553688%"></span></td><td class="value">+51.8%</td><td class="gap">0.0</td></tr>
+<tr class="bench" data-values="-32.58,4.40661200000001,31.113823349600022,58.34616445931196"><th scope="row">QQQ<small>Nasdaq-100</small></th><td class="plot"><span style="left:32%;width:26.5209838451418%"></span></td><td class="value">+58.3%</td><td class="gap">+6.6</td></tr>
+<tr class="income" data-values="-19.069999999999997,-0.642239,18.583487753500005,29.588035417024816"><th scope="row">QYLD<small>Nasdaq-100 covered call</small></th><td class="plot"><span style="left:32%;width:13.449107007738553%"></span></td><td class="value">+29.6%</td><td class="gap">−22.2</td></tr>
+<tr class="income" data-values="-13.039999999999996,-12.805208,-3.9723755704000108,1.4531852098723874"><th scope="row">RYLD<small>Russell 2000 covered call</small></th><td class="plot"><span style="left:32%;width:0.6605387317601761%"></span></td><td class="value">+1.5%</td><td class="gap">−50.3</td></tr>
+<tr class="income" data-values="-12.050000000000004,-2.287550000000005,16.756606504999993,26.12048634670099"><th scope="row">XYLD<small>S&P 500 covered call</small></th><td class="plot"><span style="left:32%;width:11.872948339409541%"></span></td><td class="value">+26.1%</td><td class="gap">−25.7</td></tr>
+<tr class="income" data-values="-28.35000000000001,-6.167160000000004,18.21061183199999,34.961055528594386"><th scope="row">NUSI<small>Now QQQH</small></th><td class="plot"><span style="left:32%;width:15.89138887663381%"></span></td><td class="value">+35.0%</td><td class="gap">−16.8</td></tr>
+<tr class="income" data-values="-3.490000000000004,5.996932999999993,19.320747478099975,28.97379594907825"><th scope="row">JEPI<small>Equity premium income</small></th><td class="plot"><span style="left:32%;width:13.169907249581023%"></span></td><td class="value">+29.0%</td><td class="gap">−22.8</td></tr>
 </tbody></table>
 <p class="notes">USD total returns with distributions reinvested. Black or white shows the equal-weight example, blue marks the benchmarks and red shows losses. The final column is the difference in percentage points. The 5 funds at the bottom were income ideas.</p>
 </div>
@@ -122,8 +124,15 @@ permalink: /writing/investment-journal/
 <h2>How I’m keeping score</h2>
 <p>I checked the forecasts in my old investment articles against public data. Where I left out a deadline or a benchmark I’ve identified the comparison I chose later. All returns here are hypothetical or historical market observations. They don’t describe my personal portfolio, a client account or an investment service.</p>
 <p>The <a href="/writing/#archive">2019–21 archive</a> also includes notes on bond pricing, research methods and papers I read. I excluded those from the scorecard because they don’t make dated investment calls. My 2026 work on <a href="/markets/research/why-gpus-are-difficult-to-financialize/">GPU contracts</a> and <a href="/markets/research/2026-10-19-market-structures.html">market design</a> proposes experiments. Those questions are still open.</p>
-<p>For future entries I want the forecast, a date to revisit it, the comparison I’d use and the evidence that would make me change my mind.</p>
-<a href="/writing/">← All writing</a>
+<p>I’ll keep future theses at permanent links and append dated reviews. A new entry will record the following.</p>
+<ol>
+  <li>Original publication date and valuation, with a link to the published thesis.</li>
+  <li>Key assumptions, expected return, time horizon and benchmark.</li>
+  <li>What would invalidate the thesis and when I plan to revisit it.</li>
+  <li>Dated developments, including changes in the business and the original assumptions.</li>
+  <li>Actual business results alongside the original forecasts, and what I would do differently.</li>
+</ol>
+<a href="{{ '/writing/' | relative_url }}">← All research</a>
 </section></div>
 <script>
 (function(){

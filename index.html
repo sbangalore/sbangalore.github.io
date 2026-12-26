@@ -1,28 +1,76 @@
 ---
 layout: default
-seo_title: Sean Bangalore | Baseten Engineering and GPU Pricing Research
+seo_title: Sean Bangalore | Investing, AI Infrastructure & Capital Allocation
+description: Sean Bangalore writes about investing, AI infrastructure and how businesses allocate capital. He works on AI inference at Baseten.
 ---
-{% assign notes = site.pages | where: "layout", "note" | sort: "date" | reverse %}
-<header class="page-head portfolio-hero">
-  <div class="portfolio-hero__intro">
-    <h1>Sean Bangalore</h1>
-    <p class="lede">I’m a product-focused engineering lead based in New York. At Baseten, I work with enterprise customers to <a href="{{ '/engineering/#enterprise-inference' | relative_url }}">shape and ship ML inference products</a>.</p>
-    <p class="lede">I study pricing and packaging for infrastructure products, including what <a href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">GPU rental prices can tell buyers about compute capacity</a>.</p>
-    <div class="button-row">
-      <a class="button button--primary" href="{{ '/atlas/' | relative_url }}">Explore the Atlas <span aria-hidden="true">↗</span></a>
-      <a class="button" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
-      <a class="button" href="https://github.com/sbangalore">GitHub</a>
-    </div>
+<header class="page-head research-home-intro">
+  <h1>Sean Bangalore</h1>
+  <p class="lede">I work on AI infrastructure at <a href="{{ '/engineering/#enterprise-inference' | relative_url }}">Baseten</a>. Previously, I worked at Apple, Amazon and the Bank of Canada.</p>
+  <p class="lede">I write about investing and how businesses allocate capital, from what makes a GPU cluster worth buying to how much growth to pay for in a stock.</p>
+  <div class="button-row">
+    <a class="button button--primary" href="#research">Read my research <span aria-hidden="true">↓</span></a>
+    <a class="button" href="{{ '/subscribe/' | relative_url }}">Subscribe <span aria-hidden="true">→</span></a>
   </div>
-  {% include atlas-relationships.html %}
 </header>
 
-<section class="block portfolio-record" aria-label="Selected results from Apple">
-  <dl class="stat-row">
-    <div><dt>7M+</dt><dd>daily queries on the query understanding system I designed</dd></div>
-    <div><dt>$10M+</dt><dd>in estimated annual savings from serving optimization</dd></div>
-    <div><dt>40%</dt><dd>fewer GPU inference requests with multi-region caching</dd></div>
-  </dl>
+<section class="block" aria-labelledby="research">
+  <div class="block__head">
+    <h2 id="research">Featured research</h2>
+    <a class="more-link" href="{{ '/writing/' | relative_url }}">All research →</a>
+  </div>
+
+  <article class="research-lead">
+    <div class="research-lead__story">
+      <p class="kicker">Investment journal · Forecast review</p>
+      <h3><a href="{{ '/writing/investment-journal/#maple' | relative_url }}">What I got wrong about Maple Leaf Foods</a></h3>
+      <p>I modeled a 12% margin in year five. The company reported 8.8%. I had given its plant-protein business credit for growth without modeling the cost of getting there.</p>
+      <a class="more-link" href="{{ '/writing/investment-journal/#maple' | relative_url }}">Review the original thesis →</a>
+    </div>
+    <figure class="research-figure">
+      <figcaption>
+        <strong>Maple Leaf Foods</strong>
+        <span>Year-five EBITDA margin</span>
+      </figcaption>
+      <dl class="research-bars">
+        <div>
+          <dt>Modeled</dt>
+          <dd>12.0%<span class="research-bars__track" aria-hidden="true"><span style="width:80%"></span></span></dd>
+        </div>
+        <div>
+          <dt>FY2023 actual</dt>
+          <dd>8.8%<span class="research-bars__track" aria-hidden="true"><span style="width:58.6667%"></span></span></dd>
+        </div>
+      </dl>
+      <p class="research-figure__axis" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span><span>15%</span></p>
+      <p class="research-figure__note">Actual uses reported consolidated adjusted EBITDA margin.</p>
+    </figure>
+  </article>
+
+  <div class="work-index research-index">
+    <a class="work-index__item" href="{{ '/markets/research/why-gpus-are-difficult-to-financialize/' | relative_url }}">
+      <span class="kicker">Compute markets</span>
+      <h3>Why GPUs are difficult to financialize</h3>
+      <p>What a rental index can hedge, and what it takes to deliver a usable training cluster.</p>
+    </a>
+    <a class="work-index__item" href="{{ '/writing/investment-journal/#stocks' | relative_url }}">
+      <span class="kicker">Investment journal</span>
+      <h3>I was bullish on big tech. Walmart beat all four.</h3>
+      <p>Compare hypothetical returns for my 2021 stock picks against SPY and QQQ.</p>
+    </a>
+    <a class="work-index__item" href="{{ '/markets/research/2026-10-19-market-structures.html' | relative_url }}">
+      <span class="kicker">Market structure</span>
+      <h3>When it pays to bid for rights together</h3>
+      <p>How to run a small test when transactions depend on several rights or assets coming together.</p>
+    </a>
+  </div>
+</section>
+
+<section class="block research-journal-link" aria-labelledby="journal">
+  <div>
+    <h2 id="journal">Investment journal</h2>
+    <p>I’ve been publishing investment research since 2014. The journal pairs the original calls with what happened and what I’d change in the next model.</p>
+  </div>
+  <a class="button" href="{{ '/writing/investment-journal/' | relative_url }}">Read the journal →</a>
 </section>
 
 <section class="block portfolio-feature" aria-labelledby="atlas">
@@ -31,12 +79,21 @@ seo_title: Sean Bangalore | Baseten Engineering and GPU Pricing Research
     <a class="more-link" href="{{ '/atlas/' | relative_url }}">Methodology and findings →</a>
   </div>
   {% include atlas-preview.html %}
+  {% include atlas-relationships.html %}
 </section>
 
 <section class="block" aria-labelledby="engineering">
   <div class="block__head">
     <h2 id="engineering">Selected engineering work</h2>
     <a class="more-link" href="{{ '/engineering/' | relative_url }}">All engineering work →</a>
+  </div>
+  <div class="portfolio-record" role="group" aria-labelledby="apple-results">
+    <h3 id="apple-results">Selected results at Apple</h3>
+    <dl class="stat-row">
+      <div><dt>7M+</dt><dd>daily queries on the query understanding system I designed</dd></div>
+      <div><dt>$10M+</dt><dd>in estimated annual savings from serving optimization</dd></div>
+      <div><dt>40%</dt><dd>fewer GPU inference requests with multi-region caching</dd></div>
+    </dl>
   </div>
   <div class="work-index">
     <a class="work-index__item" href="{{ '/engineering/ml-output-caching/' | relative_url }}">
@@ -65,33 +122,16 @@ seo_title: Sean Bangalore | Baseten Engineering and GPU Pricing Research
   {% include portfolio-projects.html %}
 </section>
 
-<section class="block" aria-labelledby="research">
-  <div class="block__head">
-    <h2 id="research">Recent writing</h2>
-    <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
-  </div>
-  <ul class="link-list">
-    <li>
-      <span class="meta">2014–2026</span>
-      <a href="{{ '/writing/investment-journal/' | relative_url }}">Investment journal</a>
-      <p>How my calls on the yen, the French election, Maple Leaf Foods and US tech played out.</p>
-    </li>
-    {% for note in notes limit: 2 %}
-    <li>
-      <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
-      <a href="{{ note.url | relative_url }}">{{ note.title }}</a>
-      {% if note.summary %}<p>{{ note.summary }}</p>{% endif %}
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-
 <section class="block home-bio" aria-labelledby="home-about">
   {% include portrait.html class="home-bio__portrait" %}
   <div>
     <h2 id="home-about">About me</h2>
     <p>I’m based in New York. Outside work, I’m interested in diving, aviation, distance running, and travel.</p>
-    <a class="more-link" href="{{ '/about/' | relative_url }}">More about me →</a>
+    <div class="home-bio__links">
+      <a class="more-link" href="{{ '/about/' | relative_url }}">More about me →</a>
+      <a class="more-link" href="{{ '/Sean_Bangalore_Resume.pdf' | relative_url }}">Resume</a>
+      <a class="more-link" href="https://github.com/sbangalore">GitHub</a>
+    </div>
   </div>
 </section>
 <script type="module" src="{{ '/assets/portfolio/atlas-preview.js' | relative_url }}"></script>

@@ -1,18 +1,24 @@
 # Sean Bangalore
 
-[Sean Bangalore’s personal website](https://sbangalore.github.io/) covers his
-product-focused engineering work and independent research on infrastructure
-pricing and packaging.
+[Sean Bangalore’s personal website](https://sbangalore.github.io/) publishes independent
+research on investing, AI infrastructure, and capital allocation alongside his
+engineering work.
 
-- **Baseten product work.** Sean leads customer-facing inference engineering
-  and brings enterprise deployment needs into the product roadmap. His public
-  examples cover safer model deployments, a customer evaluation for a media
-  processing workload, and turning recurring customer feedback into product
-  guidance. [Engineering at Baseten](https://sbangalore.github.io/engineering/#enterprise-inference)
-- **GPU pricing research.** In *Why GPUs are difficult to financialize*, Sean
-  examines how GPU rental indices can hedge reference prices and why a usable
-  training cluster needs contract terms for capacity, interconnect, timing,
-  and acceptance tests. [Read the research](https://sbangalore.github.io/markets/research/why-gpus-are-difficult-to-financialize/)
+- [Research archive](https://sbangalore.github.io/writing/)
+- [Investment journal](https://sbangalore.github.io/writing/investment-journal/)
+- [Infrastructure Atlas](https://sbangalore.github.io/atlas/)
+
+## Research subscriptions
+
+`/research.xml` lists dated research notes and the investment journal. Update
+the journal’s front matter date when a substantive entry or review is added.
+The original publication dates stay in the journal.
+
+Set `newsletter_form_action` in `_config.yml` to the approved newsletter
+provider’s public signup endpoint. The form posts an `email` field and the
+provider handles confirmation, errors and unsubscribing. The form appears only
+when the endpoint is configured. Verify with a test address before launch.
+The Atom feed and social links work independently of the email provider.
 
 ## Build with Consensus research notes
 

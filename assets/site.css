@@ -151,7 +151,7 @@ a {
   color: var(--text);
 }
 
-@media (max-width: 480px) {
+@media (max-width: 860px) {
   .site-header__inner {
     padding-top: var(--space-2);
   }
@@ -164,6 +164,7 @@ a {
 
   .site-nav a {
     min-height: 44px;
+    font-size: 0.8125rem;
   }
 }
 
@@ -710,4 +711,39 @@ a.card:hover {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+.newsletter-form label {
+  display: block;
+  margin-block-end: var(--space-2);
+  font-weight: 600;
+}
+
+.newsletter-form > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.newsletter-form input {
+  width: min(100%, 20rem);
+  min-height: 44px;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  padding-inline: var(--space-3);
+  color: var(--text);
+  background: var(--surface);
+  font: inherit;
+}
+
+.newsletter-form button {
+  color: var(--on-accent);
+  border-color: var(--accent-strong);
+  background: var(--accent-strong);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  background: var(--accent);
 }

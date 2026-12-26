@@ -1,0 +1,26 @@
+---
+layout: null
+permalink: /research.xml
+---
+{%- assign notes = site.pages | where: "layout", "note" -%}
+{%- assign journal = site.pages | where: "url", "/writing/investment-journal/" -%}
+{%- assign entries = notes | concat: journal | sort: "date" | reverse -%}
+{%- assign latest = entries | first -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{{ site.name | escape }} — Research</title>
+  <id>{{ '/research.xml' | absolute_url | xml_escape }}</id>
+  <link rel="self" href="{{ '/research.xml' | absolute_url | xml_escape }}"/>
+  <link rel="alternate" href="{{ '/writing/' | absolute_url | xml_escape }}"/>
+  <updated>{{ latest.date | date_to_xmlschema }}</updated>
+  <author><name>{{ site.name | escape }}</name></author>
+  {% for entry in entries limit: 20 %}
+  <entry>
+    <title>{{ entry.title | xml_escape }}</title>
+    <id>{{ entry.url | absolute_url | xml_escape }}</id>
+    <link rel="alternate" href="{{ entry.url | absolute_url | xml_escape }}"/>
+    <updated>{{ entry.date | date_to_xmlschema }}</updated>
+    <summary>{{ entry.summary | default: entry.description | xml_escape }}</summary>
+  </entry>
+  {% endfor %}
+</feed>

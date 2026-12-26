@@ -1,0 +1,38 @@
+---
+layout: default
+title: Subscribe
+description: Follow Sean Bangalore’s research on investing, technology and capital allocation.
+permalink: /subscribe/
+---
+<header class="page-head">
+  <h1>Follow my research</h1>
+  <p class="lede">New essays on investing and infrastructure, plus updates to the investment journal.</p>
+</header>
+
+{% assign signup_endpoint = site.newsletter_form_action | default: '' | strip %}
+{% if signup_endpoint != '' %}
+<section class="block prose" aria-labelledby="email-updates">
+  <h2 id="email-updates">Email updates</h2>
+  <form class="newsletter-form" action="{{ signup_endpoint | escape }}" method="post">
+    <label for="newsletter-email">Email address</label>
+    <div>
+      <input id="newsletter-email" name="email" type="email" autocomplete="email" required>
+      <button type="submit" class="button">Subscribe</button>
+    </div>
+  </form>
+</section>
+{% endif %}
+
+<section class="block prose" aria-labelledby="feed">
+  <h2 id="feed">Research feed</h2>
+  <p>Add the Atom feed to your feed reader to see new research and journal updates.</p>
+  <p><a href="{{ '/research.xml' | relative_url }}">Open the Atom feed</a></p>
+</section>
+
+<section class="block prose" aria-labelledby="elsewhere">
+  <h2 id="elsewhere">Follow elsewhere</h2>
+  <ul>
+    <li><a href="https://seekingalpha.com/author/sudarshan-bangalore">Seeking Alpha</a> for my earlier investment research.</li>
+    <li><a href="https://x.com/{{ site.footer-links.twitter }}">X</a> for conversations about the work.</li>
+  </ul>
+</section>
