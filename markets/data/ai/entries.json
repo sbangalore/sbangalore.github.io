@@ -3072,7 +3072,7 @@
   {
     "id": "arize-phoenix",
     "name": "Arize Phoenix",
-    "url": "https://phoenix.arize.com",
+    "url": "https://arize.com/phoenix/",
     "blurb": "Open-source observability and eval platform for LLM traces, retrieval analysis, experiments, and monitoring.",
     "segment": "eval_observability",
     "layers": [
@@ -3092,14 +3092,24 @@
     ],
     "cost_tier": "freemium",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "observability",
       "tracing",
       "evals"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-15] Dynatrace has completed its acquisition of Arize, which makes Phoenix; Phoenix is still offered as an open-source project.",
+    "verified_at": "2026-12-15",
+    "sources": [
+      {
+        "title": "Dynatrace completes acquisition of Arize to advance full-lifecycle AI observability",
+        "url": "https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/",
+        "provenance": "read",
+        "observed_date": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "braintrust",
@@ -4413,8 +4423,8 @@
   },
   {
     "id": "xai",
-    "name": "xAI",
-    "url": "https://x.ai",
+    "name": "SpaceX Super Intelligence",
+    "url": "https://spacexsi.com",
     "blurb": "Frontier model lab behind Grok, with API access across reasoning, code, voice, image, and video capabilities.",
     "segment": "model_labs",
     "layers": [
@@ -4442,12 +4452,22 @@
     ],
     "cost_tier": "paid",
     "founded": 2023,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "grok",
       "frontier models",
       "multimodal"
+    ],
+    "notes": "[2026-12-21] Formerly xAI. SpaceX acquired xAI on Feb 2, 2026; the lab now runs as SpaceX Super Intelligence at spacexsi.com, and x.ai points there, where it still builds Grok models and the Grok API.",
+    "verified_at": "2026-12-21",
+    "sources": [
+      {
+        "title": "xAI joins SpaceX | SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/xai-joins-spacex",
+        "provenance": "read",
+        "observed_date": "2026-12-21"
+      }
     ]
   },
   {
@@ -5375,14 +5395,24 @@
     ],
     "cost_tier": "enterprise",
     "founded": 2021,
-    "status": "active",
+    "status": "acquired",
     "country": "CH",
     "tags": [
       "prompt injection",
       "guardrails",
       "security"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-28] On 16 September 2025, Check Point Software Technologies agreed to acquire Lakera, with closing expected in Q4 2025; lakera.ai still operates and now shows a Check Point copyright.",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Check Point Acquires Lakera to Deliver End-to-End AI Security for Enterprises",
+        "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "microsoft-agent-365",
@@ -5516,7 +5546,7 @@
   {
     "id": "protect-ai",
     "name": "Protect AI",
-    "url": "https://protectai.com",
+    "url": "https://www.paloaltonetworks.com/ai-security/prisma-airs",
     "blurb": "AI/ML security platform covering model scanning, supply-chain risk, ML bill of materials, and AI vulnerability management.",
     "segment": "security_governance",
     "layers": [
@@ -5534,14 +5564,24 @@
     ],
     "cost_tier": "enterprise",
     "founded": 2022,
-    "status": "active",
+    "status": "acquired",
     "country": "US",
     "tags": [
       "ai security",
       "supply chain",
       "model scanning"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-28] Palo Alto Networks completed its acquisition of Protect AI on July 22, 2025; protectai.com now redirects to Palo Alto Networks' Prisma AIRS AI security platform.",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Palo Alto Networks Completes Acquisition of Protect AI - Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "workos-fga",
