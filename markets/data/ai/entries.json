@@ -4778,7 +4778,16 @@
       "automation",
       "agents"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Browserbase",
+        "url": "https://www.browserbase.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "composio",
@@ -4809,7 +4818,16 @@
       "connectors",
       "auth"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Composio: AI Agent Infrastructure with Secure Managed Auth",
+        "url": "https://composio.dev",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "crewai",
@@ -4840,7 +4858,16 @@
       "workflow",
       "agents"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "CrewAI",
+        "url": "https://www.crewai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "dspy",
@@ -4880,7 +4907,16 @@
         "note": "DSPy made prompt/program optimization feel like a compiler problem."
       }
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "DSPy: Program, don't prompt, your LLMs",
+        "url": "https://dspy.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "langchain",
@@ -4946,7 +4982,16 @@
       "connectors",
       "agents"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "LlamaIndex – Turn documents into AI-ready context",
+        "url": "https://www.llamaindex.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "microsoft-autogen",
@@ -4969,14 +5014,24 @@
     ],
     "cost_tier": "free",
     "founded": 2023,
-    "status": "active",
+    "status": "defunct",
     "country": "US",
     "tags": [
       "multi-agent",
       "research",
       "framework"
     ],
-    "verticals": []
+    "verticals": [],
+    "notes": "[2026-12-28] Microsoft has archived AutoGen and no longer maintains it, and it directs new users to its successor, Microsoft Agent Framework.",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "AutoGen — AutoGen",
+        "url": "https://microsoft.github.io/autogen/stable/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "model-context-protocol",
@@ -5017,7 +5072,16 @@
         "note": "The protocol attacks the N x M connector problem for models and tools."
       }
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "What is the Model Context Protocol (MCP)?",
+        "url": "https://modelcontextprotocol.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "openai-agents-sdk",
@@ -5048,7 +5112,16 @@
       "handoffs",
       "tracing"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows",
+        "url": "https://github.com/openai/openai-agents-python",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "chroma",
@@ -5108,7 +5181,16 @@
       "graph database",
       "rag"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Neo4j Graph Intelligence Platform",
+        "url": "https://neo4j.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "pinecone",
@@ -5140,7 +5222,16 @@
       "semantic search",
       "rag"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "The trusted AI knowledge company | Pinecone",
+        "url": "https://www.pinecone.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "weaviate",
@@ -5171,7 +5262,16 @@
       "hybrid search",
       "rag"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "The AI database developers love | Weaviate",
+        "url": "https://weaviate.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "zilliz-milvus",
@@ -5202,7 +5302,16 @@
       "milvus",
       "search"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Milvus | The Open-Source, Distributed Vector Database",
+        "url": "https://milvus.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "giskard",
@@ -5233,7 +5342,16 @@
       "risk",
       "governance"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "AI Red Teaming & LLM Security Platform | Giskard",
+        "url": "https://www.giskard.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "lakera",
@@ -5302,7 +5420,16 @@
       "defender",
       "agent governance"
     ],
-    "notes": "Build 2026-era Microsoft agent governance surface spanning identity, audit, DLP, and security controls."
+    "notes": "Build 2026-era Microsoft agent governance surface spanning identity, audit, DLP, and security controls.",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Microsoft Agent 365: The Control Plane for Agents",
+        "url": "https://www.microsoft.com/en-us/microsoft-agent-365",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "noma-security",
@@ -5329,7 +5456,16 @@
       "governance",
       "shadow ai"
     ],
-    "verticals": []
+    "verticals": [],
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Agent Security and Governance | Noma",
+        "url": "https://noma.security",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "okta-ai-agents",
@@ -5366,7 +5502,16 @@
       "permissions",
       "lifecycle governance"
     ],
-    "notes": "Generally available April 30, 2026; turns agents into first-class identities inside the Okta governance surface."
+    "notes": "Generally available April 30, 2026; turns agents into first-class identities inside the Okta governance surface.",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "Okta for AI Agents | Secure and Govern Your AI Workforce | Okta",
+        "url": "https://www.okta.com/products/govern-ai-agent-identity/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "protect-ai",

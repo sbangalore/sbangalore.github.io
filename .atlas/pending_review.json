@@ -167,5 +167,78 @@
       "source_url": "https://huggingface.co/blog/ggml-joins-hf",
       "source_quote": "We are super happy to announce that GGML, creators of Llama.cpp, are joining HF in order to keep future AI open."
     }
+  },
+  {
+    "key": "recheck:ai:chroma",
+    "queued_at": "2026-12-28",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "chroma",
+      "note": "A human needs to decide whether to change Chroma from active to acquired. Chroma's own blog (October 23, 2026) says it signed a definitive agreement to join Replit. I found no Chroma or Replit page saying the deal has closed. The homepage at trychroma.com is still up and has a banner reading 'Chroma is joining Replit'. Chroma's wind-down page (trychroma.com/cloud-wind-down) says the hosted Chroma Cloud service was set to stop accepting writes on December 7, 2026 and stop serving reads on December 22, 2026. That means the 'hosted retrieval layer' part of the current description is probably no longer accurate, and only open-source ChromaDB continues under Apache 2.0, with Replit contributing. The announcement is 66 days old, which is outside the 60-day window for add_deal. Recommended: once closing is confirmed, mark Chroma as acquired by Replit and add the note above. Also decide whether the description should drop the hosted service."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://www.trychroma.com/blog/chroma-joins-replit",
+      "source_quote": "Today I’m excited to announce that Chroma has signed a definitive agreement to join Replit."
+    }
+  },
+  {
+    "key": "recheck:ai:lakera",
+    "queued_at": "2026-12-28",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "lakera",
+      "fields": {
+        "status": "acquired",
+        "note": "On 16 September 2025, Check Point Software Technologies agreed to acquire Lakera, with closing expected in Q4 2025; lakera.ai still operates and now shows a Check Point copyright."
+      },
+      "source": {
+        "title": "Check Point Acquires Lakera to Deliver End-to-End AI Security for Enterprises",
+        "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+      "source_quote": "today announced it has entered into an agreement to acquire Lakera, one of the world’s leading AI-native security platforms for Agentic AI applications"
+    }
+  },
+  {
+    "key": "recheck:ai:protect-ai",
+    "queued_at": "2026-12-28",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "protect-ai",
+      "fields": {
+        "status": "acquired",
+        "url": "https://www.paloaltonetworks.com/ai-security/prisma-airs",
+        "note": "Palo Alto Networks completed its acquisition of Protect AI on July 22, 2025; protectai.com now redirects to Palo Alto Networks' Prisma AIRS AI security platform."
+      },
+      "source": {
+        "title": "Palo Alto Networks Completes Acquisition of Protect AI - Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+      "source_quote": "Palo Alto Networks® (NASDAQ: PANW), the global cybersecurity leader, today announced it has completed its acquisition of Protect AI"
+    }
   }
 ]
