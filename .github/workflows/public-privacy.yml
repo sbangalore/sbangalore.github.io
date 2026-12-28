@@ -1,0 +1,15 @@
+name: Public site privacy
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published sources
+        run: |
+          mkdir "$RUNNER_TEMP/content"
+          git archive HEAD -- . ':!.github' | tar -x -C "$RUNNER_TEMP/content"
+          node .github/business-identity.mjs "$RUNNER_TEMP/content"
