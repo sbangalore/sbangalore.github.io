@@ -3065,5 +3065,525 @@
       "source_url": "https://github.com/dstackai/dstack/releases/tag/0.22.12",
       "source_quote": "The `aws` backend now supports Hyderabad (`ap-south-2`) and Jakarta (`ap-southeast-3`)."
     }
+  },
+  "recheck:ai:browserbase": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "browserbase",
+      "fields": {},
+      "source": {
+        "title": "Browserbase",
+        "url": "https://www.browserbase.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.browserbase.com",
+      "source_quote": "Browserbase runs 35m+ browser sessions a month across 10,000 customers, including Ramp, Microsoft, and Lovable."
+    }
+  },
+  "recheck:ai:composio": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "composio",
+      "fields": {},
+      "source": {
+        "title": "Composio: AI Agent Infrastructure with Secure Managed Auth",
+        "url": "https://composio.dev",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://composio.dev",
+      "source_quote": "Composio Platform supports per-user connected accounts for agents, backend jobs, and application-owned tools."
+    }
+  },
+  "recheck:ai:crewai": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "crewai",
+      "fields": {},
+      "source": {
+        "title": "CrewAI",
+        "url": "https://www.crewai.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.crewai.com",
+      "source_quote": "Your engineers build in code on CrewAI's open-source framework, from Claude Code, Cursor or the command line."
+    }
+  },
+  "recheck:ai:dspy": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "dspy",
+      "fields": {},
+      "source": {
+        "title": "DSPy: Program, don't prompt, your LLMs",
+        "url": "https://dspy.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://dspy.ai",
+      "source_quote": "DSPy is a Python framework for building AI systems. Express your tasks as structured signatures, not prompts, to produce maintainable, modular, and optimizable programs."
+    }
+  },
+  "recheck:ai:langchain": {
+    "reviewed_at": "2026-12-28",
+    "tier": "skip",
+    "reasons": [
+      "deal already tracked"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "add_deal",
+      "source_url": "https://www.businesswire.com/news/home/20261113716429/en/LangChain-Raises-$300M-to-Enable-Every-Company-to-Own-Their-Intelligence",
+      "source_quote": "LangChain today announced it has raised $300 million in new funding at a $3 billion valuation, bringing total funding to date to $460 million."
+    }
+  },
+  "recheck:ai:llamaindex": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "llamaindex",
+      "fields": {},
+      "source": {
+        "title": "LlamaIndex – Turn documents into AI-ready context",
+        "url": "https://www.llamaindex.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.llamaindex.ai",
+      "source_quote": "LlamaIndex is an applied AI lab pioneering the frontier in price-performance for document parsing and extraction."
+    }
+  },
+  "recheck:ai:microsoft-autogen": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "microsoft-autogen",
+      "fields": {
+        "status": "defunct",
+        "note": "Microsoft has archived AutoGen and no longer maintains it, and it directs new users to its successor, Microsoft Agent Framework."
+      },
+      "source": {
+        "title": "AutoGen — AutoGen",
+        "url": "https://microsoft.github.io/autogen/stable/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://microsoft.github.io/autogen/stable/",
+      "source_quote": "This project has been archived and is no longer actively maintained by Microsoft. Microsoft is not providing bug fixes, security fixes, new features, or support for this project."
+    }
+  },
+  "recheck:ai:model-context-protocol": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "model-context-protocol",
+      "fields": {},
+      "source": {
+        "title": "What is the Model Context Protocol (MCP)?",
+        "url": "https://modelcontextprotocol.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://modelcontextprotocol.io",
+      "source_quote": "MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems."
+    }
+  },
+  "recheck:ai:openai-agents-sdk": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "openai-agents-sdk",
+      "fields": {},
+      "source": {
+        "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows",
+        "url": "https://github.com/openai/openai-agents-python",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://github.com/openai/openai-agents-python",
+      "source_quote": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agnostic"
+    }
+  },
+  "recheck:ai:chroma": {
+    "reviewed_at": "2026-12-28",
+    "tier": "review",
+    "reasons": [
+      "reviewer flagged a judgment call"
+    ],
+    "op": {
+      "type": "note",
+      "map": "ai",
+      "entry_id": "chroma",
+      "note": "A human needs to decide whether to change Chroma from active to acquired. Chroma's own blog (October 23, 2026) says it signed a definitive agreement to join Replit. I found no Chroma or Replit page saying the deal has closed. The homepage at trychroma.com is still up and has a banner reading 'Chroma is joining Replit'. Chroma's wind-down page (trychroma.com/cloud-wind-down) says the hosted Chroma Cloud service was set to stop accepting writes on December 7, 2026 and stop serving reads on December 22, 2026. That means the 'hosted retrieval layer' part of the current description is probably no longer accurate, and only open-source ChromaDB continues under Apache 2.0, with Replit contributing. The announcement is 66 days old, which is outside the 60-day window for add_deal. Recommended: once closing is confirmed, mark Chroma as acquired by Replit and add the note above. Also decide whether the description should drop the hosted service."
+    },
+    "cited": {
+      "decision": "needs_judgment",
+      "source_url": "https://www.trychroma.com/blog/chroma-joins-replit",
+      "source_quote": "Today I’m excited to announce that Chroma has signed a definitive agreement to join Replit."
+    }
+  },
+  "recheck:ai:neo4j": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "neo4j",
+      "fields": {},
+      "source": {
+        "title": "Neo4j Graph Intelligence Platform",
+        "url": "https://neo4j.com",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://neo4j.com",
+      "source_quote": "Neo4j is the knowledge layer that delivers accurate, explainable, and trusted AI. You can build a knowledge layer with the Neo4j Graph Intelligence Platform."
+    }
+  },
+  "recheck:ai:pinecone": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "pinecone",
+      "fields": {},
+      "source": {
+        "title": "The trusted AI knowledge company | Pinecone",
+        "url": "https://www.pinecone.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.pinecone.io",
+      "source_quote": "Pinecone is a fully managed vector database built for AI. Writes are instantly searchable, indexing is automatic, and queries stay fast at any scale."
+    }
+  },
+  "recheck:ai:weaviate": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "weaviate",
+      "fields": {},
+      "source": {
+        "title": "The AI database developers love | Weaviate",
+        "url": "https://weaviate.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://weaviate.io",
+      "source_quote": "Store your data and its vectors in one place. Search, RAG, and agents, without a separate database."
+    }
+  },
+  "recheck:ai:zilliz-milvus": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "zilliz-milvus",
+      "fields": {},
+      "source": {
+        "title": "Milvus | The Open-Source, Distributed Vector Database",
+        "url": "https://milvus.io",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://milvus.io",
+      "source_quote": "Zilliz Cloud is fully managed Milvus, built by the creators of Milvus. Sign up with a work email for $100 in trial credits, valid for 30 days."
+    }
+  },
+  "recheck:ai:giskard": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "giskard",
+      "fields": {},
+      "source": {
+        "title": "AI Red Teaming & LLM Security Platform | Giskard",
+        "url": "https://www.giskard.ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.giskard.ai",
+      "source_quote": "Giskard is an enterprise AI red teaming platform that continuously tests AI agents for security vulnerabilities and business failures."
+    }
+  },
+  "recheck:ai:lakera": {
+    "reviewed_at": "2026-12-28",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "lakera",
+      "fields": {
+        "status": "acquired",
+        "note": "On 16 September 2025, Check Point Software Technologies agreed to acquire Lakera, with closing expected in Q4 2025; lakera.ai still operates and now shows a Check Point copyright."
+      },
+      "source": {
+        "title": "Check Point Acquires Lakera to Deliver End-to-End AI Security for Enterprises",
+        "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+      "source_quote": "today announced it has entered into an agreement to acquire Lakera, one of the world’s leading AI-native security platforms for Agentic AI applications"
+    }
+  },
+  "recheck:ai:microsoft-agent-365": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "microsoft-agent-365",
+      "fields": {},
+      "source": {
+        "title": "Microsoft Agent 365: The Control Plane for Agents",
+        "url": "https://www.microsoft.com/en-us/microsoft-agent-365",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-agent-365",
+      "source_quote": "Agent 365 is the control plane to observe, secure, and govern AI agents"
+    }
+  },
+  "recheck:ai:noma-security": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "noma-security",
+      "fields": {},
+      "source": {
+        "title": "Agent Security and Governance | Noma",
+        "url": "https://noma.security",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://noma.security",
+      "source_quote": "The Agent Security & Governance Platform that helps enterprise security teams enable agent adoption without losing control."
+    }
+  },
+  "recheck:ai:okta-ai-agents": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "ai",
+      "entry_id": "okta-ai-agents",
+      "fields": {},
+      "source": {
+        "title": "Okta for AI Agents | Secure and Govern Your AI Workforce | Okta",
+        "url": "https://www.okta.com/products/govern-ai-agent-identity/",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.okta.com/products/govern-ai-agent-identity/",
+      "source_quote": "Yes. Okta for AI Agents delivers end-to-end lifecycle management for both custom-built and third-party SaaS agents"
+    }
+  },
+  "recheck:ai:protect-ai": {
+    "reviewed_at": "2026-12-28",
+    "tier": "review",
+    "reasons": [
+      "source is not the company's own site or a primary registry"
+    ],
+    "op": {
+      "type": "update_entry",
+      "map": "ai",
+      "entry_id": "protect-ai",
+      "fields": {
+        "status": "acquired",
+        "url": "https://www.paloaltonetworks.com/ai-security/prisma-airs",
+        "note": "Palo Alto Networks completed its acquisition of Protect AI on July 22, 2025; protectai.com now redirects to Palo Alto Networks' Prisma AIRS AI security platform."
+      },
+      "source": {
+        "title": "Palo Alto Networks Completes Acquisition of Protect AI - Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "update_entry",
+      "source_url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+      "source_quote": "Palo Alto Networks® (NASDAQ: PANW), the global cybersecurity leader, today announced it has completed its acquisition of Protect AI"
+    }
+  },
+  "atlas-ffaa016647c1c525": {
+    "reviewed_at": "2026-12-28",
+    "tier": "skip",
+    "reasons": [
+      "source is not an https URL"
+    ],
+    "op": null,
+    "cited": {
+      "decision": "no_change",
+      "source_url": "",
+      "source_quote": ""
+    }
+  },
+  "atlas-685bbd3f2ab5e82d": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "dstack",
+      "fields": {},
+      "source": {
+        "title": "Release 0.22.13 · dstackai/dstack",
+        "url": "https://github.com/dstackai/dstack/releases/tag/0.22.13",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://github.com/dstackai/dstack/releases/tag/0.22.13",
+      "source_quote": "Global admins can now change the owner of a project in the project settings. The new owner must be an admin of the project."
+    }
+  },
+  "atlas-e35ec2eb533fe8ef": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "compute",
+      "entry_id": "runpod",
+      "fields": {},
+      "source": {
+        "title": "Long-Running Inference Jobs on Serverless GPU Endpoints",
+        "url": "https://www.runpod.io/blog/long-running-serverless-inference",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.runpod.io/blog/long-running-serverless-inference",
+      "source_quote": "Run API-based AI workloads with serverless GPU endpoints."
+    }
+  },
+  "atlas-d4ea50d2363c8d79": {
+    "reviewed_at": "2026-12-28",
+    "tier": "auto",
+    "reasons": [],
+    "op": {
+      "type": "verify_entry",
+      "map": "finance",
+      "entry_id": "kalshi",
+      "fields": {},
+      "source": {
+        "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange | CFTC",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    },
+    "cited": {
+      "decision": "no_change",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+      "source_quote": "The Commodity Futures Trading Commission filed a lawsuit Monday against California to block the state from prohibiting the offering of event contracts by Kalshi, a CFTC-regulated designated contract market."
+    }
   }
 }

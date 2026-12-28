@@ -1581,7 +1581,16 @@
         "note": "Explicitly asked regulators for a safe harbor for event contracts. Kalshi (founded 2018) is this letter's policy ask, executed — a 10-year paper-to-license gap."
       }
     ],
-    "country": "US"
+    "country": "US",
+    "verified_at": "2026-12-28",
+    "sources": [
+      {
+        "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange | CFTC",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+        "provenance": "read",
+        "observed_date": "2026-12-28"
+      }
+    ]
   },
   {
     "id": "polymarket",

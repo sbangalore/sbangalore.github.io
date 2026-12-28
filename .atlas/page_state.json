@@ -1,38 +1,38 @@
 {
   "watch-aws-capacity-blocks": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
     "sha256": "f1ccda7e270bdb7d30e4fed05ce39cde5892e75d67c2102234bdf1d08cc19f97"
   },
   "watch-aws-ri-marketplace": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
     "sha256": "8e1a7b49a7b31dd89507ef51c19ee7a2903e727fb214d97441f366e572a7e4c2"
   },
   "watch-azure-reservation-exchange": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
     "sha256": "d8bd450445f20ef9709047ac669b2f12eb36a492c5eb2ddcd7a6719e26d39789"
   },
   "watch-coreweave-terms": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
-    "sha256": "10614940c825bbf7c4cf1fd18d2e1868759c7109cc1634ea768e139e71e57ee7"
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
+    "sha256": "73e22ea6e019dd35d0b2c7aadc4b173142e0d4371cbe9b205a5786f394bc47d3"
   },
   "watch-gcp-cud": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
-    "sha256": "5f2ec701ef4db1fba85dc6add2d1735474311069e8c15f1471d360986cd3f286"
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
+    "sha256": "2373fb5fb67eae7e6191d491d9a6960b21ed230dc924baca8bc29a38101ff9d8"
   },
   "watch-lambda-terms": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
     "sha256": "48ea23be0ace8ffc1f866f13ccd40e8c4d0fd8d42efcd681cf91d8e04ccb207b"
   },
   "watch-nebius-agreement": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
-    "sha256": "6b8e4492019fa5a646832bf228a8c1e5fc7342b4e51ebb89d63ec31dcf2991e1"
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
+    "sha256": "9056690c098aeaaf4e0704d44527233ba5ced6343f21ed0380dcda2331ce1a6d"
   },
   "watch-ornn-index-docs": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
     "sha256": "d901fa894256ef906396fd112671eb708e900c1d014eaccc3298d40bc920c6b3"
   },
   "watch-sfcompute-terms": {
-    "observed_at": "2026-12-21T21:39:58.240783+00:00",
-    "sha256": "69fc9eccc27931e37151670af32c03f47ae80f5a708e1022ce05a599b24c479d"
+    "observed_at": "2026-12-28T23:22:15.748705+00:00",
+    "sha256": "2b14c73357a711fbf81f04a648236bef213cd921c2cee6177d274792be4db910"
   }
 }

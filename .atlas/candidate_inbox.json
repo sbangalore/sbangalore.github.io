@@ -1,5 +1,5 @@
 {
-  "candidate_count": 17,
+  "candidate_count": 12,
   "candidates": [
     {
       "authority": "research",
@@ -50,29 +50,6 @@
     },
     {
       "authority": "primary",
-      "candidate_id": "atlas-9dab188c561a3a3e",
-      "lane": "compute",
-      "matched_terms": [
-        "page changed"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-21T21:39:58.240783+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_terms",
-      "source_id": "watch-azure-reservation-exchange",
-      "source_name": "Azure reservation exchange and refund",
-      "title": "Changed: Azure reservation exchange and refund",
-      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations"
-    },
-    {
-      "authority": "primary",
       "candidate_id": "atlas-36911b50221154ce",
       "lane": "compute",
       "matched_terms": [
@@ -86,7 +63,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T21:39:58.240783+00:00",
+      "published_at": "2026-12-28T23:22:15.748705+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-gcp-cud",
@@ -111,7 +88,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T21:39:58.240783+00:00",
+      "published_at": "2026-12-28T23:22:15.748705+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-sfcompute-terms",
@@ -134,7 +111,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T21:39:58.240783+00:00",
+      "published_at": "2026-12-28T23:22:15.748705+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-coreweave-terms",
@@ -157,7 +134,7 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T21:39:58.240783+00:00",
+      "published_at": "2026-12-28T23:22:15.748705+00:00",
       "review_status": "unreviewed",
       "source_class": "official_terms",
       "source_id": "watch-nebius-agreement",
@@ -166,13 +143,13 @@
       "url": "https://docs.nebius.com/legal/agreement"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-b9e52e1fbae03c92",
+      "authority": "primary",
+      "candidate_id": "atlas-ffaa016647c1c525",
       "lane": "compute",
       "matched_terms": [
-        "compute"
+        "gpu"
       ],
-      "promotion_policy": "corroborate",
+      "promotion_policy": "eligible",
       "proposed_targets": [
         "entries",
         "analysis.launch_tracker",
@@ -180,22 +157,23 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T11:38:00+00:00",
+      "published_at": "2026-12-28T12:13:03+00:00",
       "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "Nscale's paused Monarch Compute Campus suffered partial structural collapse",
-      "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/"
+      "source_class": "official_product",
+      "source_id": "github-dstack",
+      "source_name": "dstack releases",
+      "title": "0.22.14",
+      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.14"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-c40578d0049230f2",
+      "authority": "primary",
+      "candidate_id": "atlas-685bbd3f2ab5e82d",
       "lane": "compute",
       "matched_terms": [
-        "compute"
+        "gpu",
+        "h100"
       ],
-      "promotion_policy": "corroborate",
+      "promotion_policy": "eligible",
       "proposed_targets": [
         "entries",
         "analysis.launch_tracker",
@@ -203,22 +181,22 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T10:46:29+00:00",
+      "published_at": "2026-12-24T13:40:45+00:00",
       "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/"
+      "source_class": "official_product",
+      "source_id": "github-dstack",
+      "source_name": "dstack releases",
+      "title": "0.22.13",
+      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.13"
     },
     {
-      "authority": "secondary",
-      "candidate_id": "atlas-ece450dc8a419189",
+      "authority": "primary",
+      "candidate_id": "atlas-e35ec2eb533fe8ef",
       "lane": "compute",
       "matched_terms": [
-        "compute"
+        "gpu"
       ],
-      "promotion_policy": "corroborate",
+      "promotion_policy": "eligible",
       "proposed_targets": [
         "entries",
         "analysis.launch_tracker",
@@ -226,13 +204,35 @@
         "market_structure",
         "unbuilt"
       ],
-      "published_at": "2026-12-21T09:36:21+00:00",
+      "published_at": "2026-12-22T17:22:38+00:00",
       "review_status": "unreviewed",
-      "source_class": "trade_press",
-      "source_id": "dcd-news",
-      "source_name": "DatacenterDynamics news",
-      "title": "Lithuania to build \u20ac130 million AI supercomputer",
-      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/"
+      "source_class": "official_product",
+      "source_id": "runpod-blog",
+      "source_name": "Runpod blog",
+      "title": "Long-Running Inference Jobs on Serverless GPU Endpoints",
+      "url": "https://www.runpod.io/blog/long-running-serverless-inference"
+    },
+    {
+      "authority": "primary",
+      "candidate_id": "atlas-d4ea50d2363c8d79",
+      "lane": "finance",
+      "matched_terms": [
+        "exchange"
+      ],
+      "promotion_policy": "eligible",
+      "proposed_targets": [
+        "entries",
+        "literature",
+        "market_structure",
+        "unbuilt"
+      ],
+      "published_at": "2026-12-22T15:00:17+00:00",
+      "review_status": "unreviewed",
+      "source_class": "regulator",
+      "source_id": "cftc-press-releases",
+      "source_name": "Commodity Futures Trading Commission",
+      "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
     },
     {
       "authority": "primary",
@@ -279,125 +279,9 @@
       "source_name": "SF Compute news",
       "title": "Introducing standing orders on SF Compute",
       "url": "https://sfcompute.com/news/standing-orders"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-2d835c3bca6b95b1",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-14T11:53:21+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "Mount an S3 Bucket on GPU Pods Instead of Copying It",
-      "url": "https://www.runpod.io/blog/mount-s3-bucket-gpu"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-9a8db59aa4ff6976",
-      "lane": "compute",
-      "matched_terms": [
-        "gpu",
-        "gpu cloud"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-14T11:43:47+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "runpod-blog",
-      "source_name": "Runpod blog",
-      "title": "GPU Cloud vs On-Prem Clusters: A Cost Breakdown",
-      "url": "https://www.runpod.io/blog/gpu-cloud-vs-on-prem-cost-savings"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-44f182c1d8341341",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "sfcompute-news",
-      "source_name": "SF Compute news",
-      "title": "Customers earn more than they spend on SF Compute",
-      "url": "https://sfcompute.com/news/customer-resale-case-study"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-4490d0a3ecc7951a",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-10T11:40:16+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "github-dstack",
-      "source_name": "dstack releases",
-      "title": "0.22.11",
-      "url": "https://github.com/dstackai/dstack/releases/tag/0.22.11"
-    },
-    {
-      "authority": "primary",
-      "candidate_id": "atlas-104ff25e5275b019",
-      "lane": "compute",
-      "matched_terms": [
-        "compute"
-      ],
-      "promotion_policy": "eligible",
-      "proposed_targets": [
-        "entries",
-        "analysis.launch_tracker",
-        "literature",
-        "market_structure",
-        "unbuilt"
-      ],
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "review_status": "unreviewed",
-      "source_class": "official_product",
-      "source_id": "sfcompute-news",
-      "source_name": "SF Compute news",
-      "title": "How do you make a compute future?",
-      "url": "https://sfcompute.com/news/how-do-you-make-a-compute-future"
     }
   ],
-  "generated_at": "2026-12-21T21:39:58.240783+00:00",
+  "generated_at": "2026-12-28T23:22:15.748705+00:00",
   "publication_rule": "Collectors create evidence candidates only. Public atlas claims require review and a separate commit.",
   "schema_version": 1,
   "source_runs": [
@@ -417,7 +301,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 0,
+      "candidate_count": 1,
       "source_id": "cftc-press-releases",
       "status": "ok"
     },
@@ -442,12 +326,12 @@
       "status": "ok"
     },
     {
-      "candidate_count": 3,
+      "candidate_count": 1,
       "source_id": "sfcompute-news",
       "status": "ok"
     },
     {
-      "candidate_count": 2,
+      "candidate_count": 1,
       "source_id": "runpod-blog",
       "status": "ok"
     },
@@ -457,7 +341,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 3,
+      "candidate_count": 0,
       "source_id": "dcd-news",
       "status": "ok"
     },
@@ -472,7 +356,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 2,
+      "candidate_count": 3,
       "source_id": "github-dstack",
       "status": "ok"
     },
@@ -487,7 +371,7 @@
       "status": "ok"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 0,
       "source_id": "watch-azure-reservation-exchange",
       "status": "ok"
     },
